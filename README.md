@@ -2,6 +2,8 @@
 
 *H-JEPA temporal para anticipar convergencias entre conceptos científicos y tecnológicos.*
 
+> **Reporte:** [¿Hasta dónde llega la IA en cinco años? Proyección 2030 con evidencia](REPORTE_IA_2030.md)
+
 Prototipo **no generativo** para predecir qué conceptos científicos o tecnológicos
 se van a conectar en los próximos cinco años (el análogo de "imprenta → impresión 3D").
 Está pensado para usarse encima del grafo de OpenAlex de **arsmagna**.
@@ -166,6 +168,8 @@ tjepa/
   hjepa.py      H-JEPA de dos niveles (conceptos + clusters)
   hpipeline.py  entrenamiento y pastcasting del H-JEPA
   forecast.py   pronóstico hacia adelante (ranking de convergencias)
+  ai_projection.py  penetración de IA por subcampo: backtests y proyección 2030
+  plot_ia.py    gráfico de penetración por campo
   multiseed.py  evaluación con varias semillas
 outputs/        resultados en JSON
 ```
