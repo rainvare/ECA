@@ -1,7 +1,9 @@
-# tech-jepa — Temporal Graph JEPA para anticipar convergencias tecnológicas
+# ECA — En Cinco Años
+
+*H-JEPA temporal para anticipar convergencias entre conceptos científicos y tecnológicos.*
 
 Prototipo **no generativo** para predecir qué conceptos científicos o tecnológicos
-se van a conectar en los próximos años (el análogo de "imprenta → impresión 3D").
+se van a conectar en los próximos cinco años (el análogo de "imprenta → impresión 3D").
 Está pensado para usarse encima del grafo de OpenAlex de **arsmagna**.
 
 ## Idea
