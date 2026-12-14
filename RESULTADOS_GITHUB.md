@@ -1,6 +1,5 @@
 # Cruces IA × industria en GitHub y proyección de aplicación
 
-> **Estado:** prueba en la rama `uso-empresas`. Complementa `RESULTADOS_USO_EMPRESAS.md`.
 
 ## Pregunta
 

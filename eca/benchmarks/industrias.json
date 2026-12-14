@@ -1,0 +1,21 @@
+{
+  "Salud": {"subcampos": ["Health Informatics", "Radiology, Nuclear Medicine and Imaging", "Psychiatry and Mental health", "General Dentistry", "Emergency Medicine"], "nace": []},
+  "Finanzas y seguros": {"subcampos": ["General Economics, Econometrics and Finance", "Finance", "Accounting"], "nace": []},
+  "Cripto y web3": {"subcampos": ["Finance", "Computer Networks and Communications"], "nace": ["J62_J63"]},
+  "Educación": {"subcampos": ["Education", "Developmental and Educational Psychology"], "nace": []},
+  "Comercio y retail": {"subcampos": ["Marketing", "Management Science and Operations Research"], "nace": ["G47", "G46"]},
+  "Legal": {"subcampos": ["Law"], "nace": ["M69-M71"]},
+  "Inmobiliario y construcción": {"subcampos": ["Building and Construction", "Civil and Structural Engineering", "Urban Studies"], "nace": ["L68", "F"]},
+  "Logística y transporte": {"subcampos": ["Transportation", "Management Science and Operations Research"], "nace": ["H"]},
+  "Energía y clima": {"subcampos": ["Energy Engineering and Power Technology", "Renewable Energy, Sustainability and the Environment"], "nace": ["D35"]},
+  "Agro y alimentos": {"subcampos": ["Agronomy and Crop Science", "Food Science", "Nutrition and Dietetics"], "nace": ["C10-C12"]},
+  "Industria y manufactura": {"subcampos": ["Industrial and Manufacturing Engineering", "Control and Systems Engineering", "Safety, Risk, Reliability and Quality"], "nace": ["C26", "C27_C28", "C29_C30"]},
+  "Videojuegos": {"subcampos": ["Media Technology", "Human-Computer Interaction"], "nace": ["J58-J60"]},
+  "Medios y entretenimiento": {"subcampos": ["Communication", "Media Technology"], "nace": ["J58-J60"]},
+  "Marketing y ventas": {"subcampos": ["Marketing", "Strategy and Management"], "nace": ["M73-M75"]},
+  "Empleo y RR. HH.": {"subcampos": ["Organizational Behavior and Human Resource Management", "Applied Psychology"], "nace": ["N77-N82_X_N79"]},
+  "Gobierno y sector público": {"subcampos": ["Public Administration", "Sociology and Political Science"], "nace": []},
+  "Turismo y viajes": {"subcampos": ["Tourism, Leisure and Hospitality Management"], "nace": ["I55", "N79"]},
+  "Deporte y bienestar": {"subcampos": ["Physical Therapy, Sports Therapy and Rehabilitation", "Nutrition and Dietetics"], "nace": []},
+  "Ciencia e investigación": {"subcampos": ["Artificial Intelligence"], "nace": ["M72"]}
+}

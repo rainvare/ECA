@@ -1,0 +1,134 @@
+industria,aplicacion,pct,lift
+Agro y alimentos,Asistente / chatbot,0.179,0.82
+Agro y alimentos,Documentos y búsqueda (RAG/OCR),0.265,1.1
+Agro y alimentos,Agentes y automatización,0.142,0.77
+Agro y alimentos,Visión,0.074,3.41
+Agro y alimentos,Voz y audio,0.086,0.7
+Agro y alimentos,Predicción y analítica,0.352,1.27
+Agro y alimentos,Generación de contenido,0.056,0.89
+Ciencia e investigación,Asistente / chatbot,0.133,0.61
+Ciencia e investigación,Documentos y búsqueda (RAG/OCR),0.367,1.51
+Ciencia e investigación,Agentes y automatización,0.133,0.72
+Ciencia e investigación,Visión,0.067,3.07
+Ciencia e investigación,Voz y audio,0.133,1.07
+Ciencia e investigación,Predicción y analítica,0.367,1.32
+Ciencia e investigación,Generación de contenido,0.0,0.0
+Comercio y retail,Asistente / chatbot,0.385,1.76
+Comercio y retail,Documentos y búsqueda (RAG/OCR),0.231,0.95
+Comercio y retail,Agentes y automatización,0.185,1.0
+Comercio y retail,Visión,0.0,0.0
+Comercio y retail,Voz y audio,0.062,0.49
+Comercio y retail,Predicción y analítica,0.308,1.11
+Comercio y retail,Generación de contenido,0.092,1.47
+Cripto y web3,Asistente / chatbot,0.077,0.35
+Cripto y web3,Documentos y búsqueda (RAG/OCR),0.103,0.42
+Cripto y web3,Agentes y automatización,0.372,2.02
+Cripto y web3,Visión,0.013,0.59
+Cripto y web3,Voz y audio,0.026,0.21
+Cripto y web3,Predicción y analítica,0.295,1.06
+Cripto y web3,Generación de contenido,0.013,0.2
+Deporte y bienestar,Asistente / chatbot,0.288,1.32
+Deporte y bienestar,Documentos y búsqueda (RAG/OCR),0.136,0.56
+Deporte y bienestar,Agentes y automatización,0.051,0.28
+Deporte y bienestar,Visión,0.017,0.78
+Deporte y bienestar,Voz y audio,0.102,0.82
+Deporte y bienestar,Predicción y analítica,0.39,1.4
+Deporte y bienestar,Generación de contenido,0.068,1.08
+Educación,Asistente / chatbot,0.282,1.29
+Educación,Documentos y búsqueda (RAG/OCR),0.293,1.21
+Educación,Agentes y automatización,0.163,0.89
+Educación,Visión,0.02,0.94
+Educación,Voz y audio,0.228,1.83
+Educación,Predicción y analítica,0.129,0.46
+Educación,Generación de contenido,0.102,1.63
+Empleo y RR. HH.,Asistente / chatbot,0.223,1.02
+Empleo y RR. HH.,Documentos y búsqueda (RAG/OCR),0.298,1.23
+Empleo y RR. HH.,Agentes y automatización,0.191,1.04
+Empleo y RR. HH.,Visión,0.011,0.49
+Empleo y RR. HH.,Voz y audio,0.106,0.86
+Empleo y RR. HH.,Predicción y analítica,0.16,0.57
+Empleo y RR. HH.,Generación de contenido,0.021,0.34
+Energía y clima,Asistente / chatbot,0.409,1.88
+Energía y clima,Documentos y búsqueda (RAG/OCR),0.091,0.38
+Energía y clima,Agentes y automatización,0.227,1.23
+Energía y clima,Visión,0.0,0.0
+Energía y clima,Voz y audio,0.0,0.0
+Energía y clima,Predicción y analítica,0.727,2.62
+Energía y clima,Generación de contenido,0.045,0.72
+Finanzas y seguros,Asistente / chatbot,0.155,0.71
+Finanzas y seguros,Documentos y búsqueda (RAG/OCR),0.26,1.07
+Finanzas y seguros,Agentes y automatización,0.208,1.13
+Finanzas y seguros,Visión,0.014,0.64
+Finanzas y seguros,Voz y audio,0.025,0.2
+Finanzas y seguros,Predicción y analítica,0.374,1.35
+Finanzas y seguros,Generación de contenido,0.025,0.4
+Gobierno y sector público,Asistente / chatbot,0.133,0.61
+Gobierno y sector público,Documentos y búsqueda (RAG/OCR),0.333,1.38
+Gobierno y sector público,Agentes y automatización,0.267,1.45
+Gobierno y sector público,Visión,0.0,0.0
+Gobierno y sector público,Voz y audio,0.133,1.07
+Gobierno y sector público,Predicción y analítica,0.467,1.68
+Gobierno y sector público,Generación de contenido,0.0,0.0
+Industria y manufactura,Asistente / chatbot,0.116,0.53
+Industria y manufactura,Documentos y búsqueda (RAG/OCR),0.326,1.34
+Industria y manufactura,Agentes y automatización,0.186,1.01
+Industria y manufactura,Visión,0.07,3.21
+Industria y manufactura,Voz y audio,0.163,1.31
+Industria y manufactura,Predicción y analítica,0.395,1.42
+Industria y manufactura,Generación de contenido,0.047,0.74
+Inmobiliario y construcción,Asistente / chatbot,0.5,2.29
+Inmobiliario y construcción,Documentos y búsqueda (RAG/OCR),0.25,1.03
+Inmobiliario y construcción,Agentes y automatización,0.5,2.71
+Inmobiliario y construcción,Visión,0.0,0.0
+Inmobiliario y construcción,Voz y audio,0.0,0.0
+Inmobiliario y construcción,Predicción y analítica,0.0,0.0
+Inmobiliario y construcción,Generación de contenido,0.0,0.0
+Legal,Asistente / chatbot,0.375,1.72
+Legal,Documentos y búsqueda (RAG/OCR),0.5,2.06
+Legal,Agentes y automatización,0.25,1.36
+Legal,Visión,0.0,0.0
+Legal,Voz y audio,0.25,2.01
+Legal,Predicción y analítica,0.0,0.0
+Legal,Generación de contenido,0.125,1.99
+Logística y transporte,Asistente / chatbot,0.214,0.98
+Logística y transporte,Documentos y búsqueda (RAG/OCR),0.357,1.47
+Logística y transporte,Agentes y automatización,0.143,0.78
+Logística y transporte,Visión,0.0,0.0
+Logística y transporte,Voz y audio,0.0,0.0
+Logística y transporte,Predicción y analítica,0.429,1.54
+Logística y transporte,Generación de contenido,0.0,0.0
+Marketing y ventas,Asistente / chatbot,0.377,1.73
+Marketing y ventas,Documentos y búsqueda (RAG/OCR),0.23,0.95
+Marketing y ventas,Agentes y automatización,0.246,1.34
+Marketing y ventas,Visión,0.0,0.0
+Marketing y ventas,Voz y audio,0.098,0.79
+Marketing y ventas,Predicción y analítica,0.131,0.47
+Marketing y ventas,Generación de contenido,0.18,2.87
+Medios y entretenimiento,Asistente / chatbot,0.17,0.78
+Medios y entretenimiento,Documentos y búsqueda (RAG/OCR),0.217,0.9
+Medios y entretenimiento,Agentes y automatización,0.085,0.46
+Medios y entretenimiento,Visión,0.009,0.43
+Medios y entretenimiento,Voz y audio,0.321,2.58
+Medios y entretenimiento,Predicción y analítica,0.321,1.15
+Medios y entretenimiento,Generación de contenido,0.142,2.25
+Salud,Asistente / chatbot,0.284,1.3
+Salud,Documentos y búsqueda (RAG/OCR),0.245,1.01
+Salud,Agentes y automatización,0.176,0.96
+Salud,Visión,0.02,0.9
+Salud,Voz y audio,0.176,1.42
+Salud,Predicción y analítica,0.235,0.85
+Salud,Generación de contenido,0.01,0.16
+Turismo y viajes,Asistente / chatbot,0.389,1.78
+Turismo y viajes,Documentos y búsqueda (RAG/OCR),0.222,0.92
+Turismo y viajes,Agentes y automatización,0.222,1.21
+Turismo y viajes,Visión,0.0,0.0
+Turismo y viajes,Voz y audio,0.083,0.67
+Turismo y viajes,Predicción y analítica,0.389,1.4
+Turismo y viajes,Generación de contenido,0.111,1.77
+Videojuegos,Asistente / chatbot,0.152,0.7
+Videojuegos,Documentos y búsqueda (RAG/OCR),0.126,0.52
+Videojuegos,Agentes y automatización,0.192,1.04
+Videojuegos,Visión,0.02,0.92
+Videojuegos,Voz y audio,0.159,1.28
+Videojuegos,Predicción y analítica,0.172,0.62
+Videojuegos,Generación de contenido,0.073,1.16

@@ -1,0 +1,501 @@
+rank,subcampo_a,subcampo_b,campo_a,campo_b,entre_campos,prob,desvio_semillas,vecinos_comunes
+1,Analytical Chemistry,Applied Microbiology and Biotechnology,Chemistry,Immunology and Microbiology,True,0.5749,0.0755,30
+2,Epidemiology,Urology,Medicine,Medicine,False,0.5474,0.0874,25
+3,Conservation,General Social Sciences,Arts and Humanities,Social Sciences,True,0.5078,0.035,15
+4,Gender Studies,Life-span and Life-course Studies,Social Sciences,Social Sciences,False,0.5004,0.1982,17
+5,Language and Linguistics,Museology,Arts and Humanities,Arts and Humanities,False,0.4873,0.0632,13
+6,Endocrinology,Aging,"Biochemistry, Genetics and Molecular Biology","Biochemistry, Genetics and Molecular Biology",False,0.4819,0.0658,24
+7,Geriatrics and Gerontology,Medical Terminology,Medicine,Health Professions,True,0.4806,0.118,17
+8,Health,Leadership and Management,Social Sciences,Nursing,True,0.4805,0.0909,22
+9,Religious studies,Museology,Arts and Humanities,Arts and Humanities,False,0.4759,0.0248,15
+10,"Geography, Planning and Development",Conservation,Social Sciences,Arts and Humanities,True,0.4718,0.1205,20
+11,Communication,Conservation,Social Sciences,Arts and Humanities,True,0.4652,0.0895,15
+12,Analytical Chemistry,Biotechnology,Chemistry,"Biochemistry, Genetics and Molecular Biology",True,0.457,0.0601,25
+13,Language and Linguistics,Conservation,Arts and Humanities,Arts and Humanities,False,0.4425,0.067,10
+14,"Tourism, Leisure and Hospitality Management",General Social Sciences,"Business, Management and Accounting",Social Sciences,True,0.4406,0.0785,19
+15,Automotive Engineering,Statistical and Nonlinear Physics,Engineering,Physics and Astronomy,True,0.4329,0.0999,19
+16,Health,Medical Terminology,Social Sciences,Health Professions,True,0.4312,0.0567,16
+17,Civil and Structural Engineering,Metals and Alloys,Engineering,Materials Science,True,0.4281,0.0314,22
+18,Reproductive Medicine,Immunology and Allergy,Medicine,Medicine,False,0.4279,0.1388,19
+19,Metals and Alloys,Ocean Engineering,Materials Science,Engineering,True,0.4273,0.0581,22
+20,Applied Microbiology and Biotechnology,Filtration and Separation,Immunology and Microbiology,Chemical Engineering,True,0.4269,0.0975,19
+21,Biochemistry,Molecular Medicine,"Biochemistry, Genetics and Molecular Biology","Biochemistry, Genetics and Molecular Biology",False,0.4244,0.035,32
+22,Applied Psychology,Medical Terminology,Psychology,Health Professions,True,0.4144,0.0848,16
+23,Obstetrics and Gynecology,Geriatrics and Gerontology,Medicine,Medicine,False,0.414,0.0848,21
+24,Applied Mathematics,Instrumentation,Mathematics,Physics and Astronomy,True,0.4138,0.0415,17
+25,Political Science and International Relations,Museology,Social Sciences,Arts and Humanities,True,0.412,0.0311,14
+26,Computer Graphics and Computer-Aided Design,Conservation,Computer Science,Arts and Humanities,True,0.4119,0.1022,15
+27,Museology,General Social Sciences,Arts and Humanities,Social Sciences,True,0.4119,0.0192,14
+28,Political Science and International Relations,Visual Arts and Performing Arts,Social Sciences,Arts and Humanities,True,0.4062,0.0629,15
+29,"Public Health, Environmental and Occupational Health",Dermatology,Medicine,Medicine,False,0.4037,0.0482,33
+30,Law,"Tourism, Leisure and Hospitality Management",Social Sciences,"Business, Management and Accounting",True,0.4019,0.1303,18
+31,Biomedical Engineering,Automotive Engineering,Engineering,Engineering,False,0.401,0.02,19
+32,Classics,Conservation,Arts and Humanities,Arts and Humanities,False,0.4008,0.0668,9
+33,Pulmonary and Respiratory Medicine,Geriatrics and Gerontology,Medicine,Medicine,False,0.4002,0.0347,28
+34,"Atomic and Molecular Physics, and Optics",Control and Systems Engineering,Physics and Astronomy,Engineering,True,0.3991,0.0125,24
+35,Microbiology (medical),Immunology and Allergy,Medicine,Medicine,False,0.3984,0.0334,17
+36,Transportation,Management Information Systems,Social Sciences,"Business, Management and Accounting",True,0.3979,0.1011,17
+37,"Electronic, Optical and Magnetic Materials",Fluid Flow and Transfer Processes,Materials Science,Chemical Engineering,True,0.3979,0.1128,20
+38,Dermatology,Medical Laboratory Technology,Medicine,Health Professions,True,0.3978,0.0807,36
+39,Computer Vision and Pattern Recognition,Atmospheric Science,Computer Science,Earth and Planetary Sciences,True,0.3977,0.0399,16
+40,Transportation,Computer Graphics and Computer-Aided Design,Social Sciences,Computer Science,True,0.3975,0.0462,22
+41,Nuclear and High Energy Physics,Computational Mechanics,Physics and Astronomy,Engineering,True,0.3971,0.1015,16
+42,Obstetrics and Gynecology,Transplantation,Medicine,Medicine,False,0.3956,0.0507,19
+43,"Public Health, Environmental and Occupational Health",Immunology,Medicine,Immunology and Microbiology,True,0.3937,0.0299,34
+44,Anesthesiology and Pain Medicine,Family Practice,Medicine,Medicine,False,0.3916,0.0773,23
+45,Oncology,Pharmacy,Medicine,Health Professions,True,0.3887,0.0972,30
+46,Spectroscopy,Molecular Medicine,Chemistry,"Biochemistry, Genetics and Molecular Biology",True,0.3791,0.0394,20
+47,Applied Psychology,General Social Sciences,Psychology,Social Sciences,True,0.3779,0.0283,18
+48,Obstetrics and Gynecology,Emergency Medicine,Medicine,Medicine,False,0.3768,0.0372,26
+49,Sensory Systems,Molecular Medicine,Neuroscience,"Biochemistry, Genetics and Molecular Biology",True,0.3755,0.0737,24
+50,Research and Theory,Medical Laboratory Technology,Nursing,Health Professions,True,0.3745,0.1015,27
+51,Organizational Behavior and Human Resource Management,Conservation,"Business, Management and Accounting",Arts and Humanities,True,0.373,0.1215,11
+52,Gastroenterology,Pharmacy,Medicine,Health Professions,True,0.3728,0.0409,25
+53,Hematology,Geriatrics and Gerontology,Medicine,Medicine,False,0.3727,0.0479,22
+54,Cancer Research,Pharmaceutical Science,"Biochemistry, Genetics and Molecular Biology","Pharmacology, Toxicology and Pharmaceutics",True,0.3717,0.0639,33
+55,"Atomic and Molecular Physics, and Optics",Ocean Engineering,Physics and Astronomy,Engineering,True,0.3713,0.0707,20
+56,Literature and Literary Theory,Urban Studies,Arts and Humanities,Social Sciences,True,0.371,0.0916,13
+57,Materials Chemistry,Ocean Engineering,Materials Science,Engineering,True,0.3693,0.0596,24
+58,"Geography, Planning and Development",Communication,Social Sciences,Social Sciences,False,0.3681,0.0579,21
+59,Complementary and alternative medicine,Developmental Neuroscience,Medicine,Neuroscience,True,0.367,0.1306,29
+60,Obstetrics and Gynecology,Family Practice,Medicine,Medicine,False,0.3669,0.0636,21
+61,Civil and Structural Engineering,"Renewable Energy, Sustainability and the Environment",Engineering,Energy,True,0.3669,0.0309,31
+62,Leadership and Management,Medical Terminology,Nursing,Health Professions,True,0.3666,0.0487,14
+63,Aquatic Science,Horticulture,Agricultural and Biological Sciences,Agricultural and Biological Sciences,False,0.3664,0.1066,13
+64,Environmental Engineering,Physical and Theoretical Chemistry,Environmental Science,Chemistry,True,0.3653,0.0546,19
+65,Pharmacology,Immunology and Allergy,"Pharmacology, Toxicology and Pharmaceutics",Medicine,True,0.3653,0.03,31
+66,Cultural Studies,General Social Sciences,Social Sciences,Social Sciences,False,0.3646,0.1079,18
+67,Strategy and Management,"Geography, Planning and Development","Business, Management and Accounting",Social Sciences,True,0.3643,0.0668,18
+68,Political Science and International Relations,"Tourism, Leisure and Hospitality Management",Social Sciences,"Business, Management and Accounting",True,0.364,0.1027,18
+69,Gender Studies,Public Administration,Social Sciences,Social Sciences,False,0.3618,0.1303,20
+70,Pharmacology (medical),Medical Laboratory Technology,Medicine,Health Professions,True,0.3615,0.057,40
+71,Rheumatology,Clinical Biochemistry,Medicine,"Biochemistry, Genetics and Molecular Biology",True,0.3606,0.0667,26
+72,Epidemiology,"Issues, ethics and legal aspects",Medicine,Nursing,True,0.3592,0.0219,17
+73,Infectious Diseases,Cancer Research,Medicine,"Biochemistry, Genetics and Molecular Biology",True,0.3589,0.0379,34
+74,Toxicology,Virology,"Pharmacology, Toxicology and Pharmaceutics",Immunology and Microbiology,True,0.3582,0.0577,24
+75,Conservation,General Arts and Humanities,Arts and Humanities,Arts and Humanities,False,0.3569,0.0986,14
+76,Small Animals,Molecular Medicine,Veterinary,"Biochemistry, Genetics and Molecular Biology",True,0.3561,0.027,31
+77,Hepatology,Neurology,Medicine,Neuroscience,True,0.3561,0.0549,30
+78,Polymers and Plastics,Environmental Engineering,Materials Science,Environmental Science,True,0.3559,0.0336,28
+79,Polymers and Plastics,Ocean Engineering,Materials Science,Engineering,True,0.3539,0.0563,21
+80,Religious studies,Communication,Arts and Humanities,Social Sciences,True,0.3533,0.0171,18
+81,Molecular Biology,"Radiology, Nuclear Medicine and Imaging","Biochemistry, Genetics and Molecular Biology",Medicine,True,0.3516,0.0224,32
+82,Rheumatology,Geriatrics and Gerontology,Medicine,Medicine,False,0.35,0.0552,24
+83,Communication,General Psychology,Social Sciences,Psychology,True,0.349,0.0765,15
+84,Internal Medicine,"Issues, ethics and legal aspects",Medicine,Nursing,True,0.3488,0.0461,19
+85,Materials Chemistry,Building and Construction,Materials Science,Engineering,True,0.3486,0.1262,20
+86,Physical and Theoretical Chemistry,Biotechnology,Chemistry,"Biochemistry, Genetics and Molecular Biology",True,0.3486,0.0736,18
+87,Information Systems and Management,Theoretical Computer Science,Decision Sciences,Mathematics,True,0.3481,0.1258,11
+88,Biotechnology,Physiology,"Biochemistry, Genetics and Molecular Biology","Biochemistry, Genetics and Molecular Biology",False,0.3476,0.1112,18
+89,Clinical Biochemistry,Molecular Medicine,"Biochemistry, Genetics and Molecular Biology","Biochemistry, Genetics and Molecular Biology",False,0.347,0.0412,22
+90,Geochemistry and Petrology,Process Chemistry and Technology,Earth and Planetary Sciences,Chemical Engineering,True,0.3464,0.0861,19
+91,Immunology and Allergy,Aging,Medicine,"Biochemistry, Genetics and Molecular Biology",True,0.3457,0.0228,18
+92,Literature and Literary Theory,"Tourism, Leisure and Hospitality Management",Arts and Humanities,"Business, Management and Accounting",True,0.3457,0.1015,13
+93,"Public Health, Environmental and Occupational Health",Small Animals,Medicine,Veterinary,True,0.3456,0.0865,38
+94,Gender Studies,Conservation,Social Sciences,Arts and Humanities,True,0.3454,0.0607,15
+95,Management Information Systems,Theoretical Computer Science,"Business, Management and Accounting",Mathematics,True,0.3447,0.0977,11
+96,Analytical Chemistry,Agronomy and Crop Science,Chemistry,Agricultural and Biological Sciences,True,0.3437,0.1235,23
+97,Nature and Landscape Conservation,Horticulture,Environmental Science,Agricultural and Biological Sciences,True,0.3432,0.0774,12
+98,Geriatrics and Gerontology,Medical Laboratory Technology,Medicine,Health Professions,True,0.3431,0.0383,24
+99,Building and Construction,Fluid Flow and Transfer Processes,Engineering,Chemical Engineering,True,0.343,0.0582,19
+100,Environmental Engineering,"Surfaces, Coatings and Films",Environmental Science,Materials Science,True,0.3423,0.0351,21
+101,Geochemistry and Petrology,Physical and Theoretical Chemistry,Earth and Planetary Sciences,Chemistry,True,0.3418,0.0676,15
+102,Linguistics and Language,General Psychology,Social Sciences,Psychology,True,0.3412,0.0555,12
+103,Management Science and Operations Research,"Geography, Planning and Development",Decision Sciences,Social Sciences,True,0.3405,0.095,17
+104,Biomedical Engineering,"Statistics, Probability and Uncertainty",Engineering,Decision Sciences,True,0.3401,0.0718,17
+105,Nutrition and Dietetics,Toxicology,Nursing,"Pharmacology, Toxicology and Pharmaceutics",True,0.3393,0.1063,26
+106,Critical Care and Intensive Care Medicine,Pharmacy,Medicine,Health Professions,True,0.339,0.1159,26
+107,Civil and Structural Engineering,"Atomic and Molecular Physics, and Optics",Engineering,Physics and Astronomy,True,0.339,0.0441,19
+108,Nephrology,Neurology,Medicine,Neuroscience,True,0.3389,0.0388,31
+109,Microbiology (medical),Pharmaceutical Science,Medicine,"Pharmacology, Toxicology and Pharmaceutics",True,0.3386,0.096,22
+110,Ophthalmology,Rehabilitation,Medicine,Medicine,False,0.3385,0.0543,28
+111,"Tourism, Leisure and Hospitality Management",Conservation,"Business, Management and Accounting",Arts and Humanities,True,0.3375,0.1277,14
+112,Cognitive Neuroscience,Biophysics,Neuroscience,"Biochemistry, Genetics and Molecular Biology",True,0.3371,0.0668,16
+113,Nephrology,Anesthesiology and Pain Medicine,Medicine,Medicine,False,0.3367,0.0807,28
+114,Water Science and Technology,Fluid Flow and Transfer Processes,Environmental Science,Chemical Engineering,True,0.3365,0.0541,23
+115,Psychiatry and Mental health,Obstetrics and Gynecology,Medicine,Medicine,False,0.3365,0.024,24
+116,Urology,Family Practice,Medicine,Medicine,False,0.3363,0.0578,20
+117,Complementary and alternative medicine,Equine,Medicine,Veterinary,True,0.3363,0.0724,29
+118,Genetics,Anatomy,"Biochemistry, Genetics and Molecular Biology",Medicine,True,0.3361,0.1129,35
+119,Political Science and International Relations,Marketing,Social Sciences,"Business, Management and Accounting",True,0.3357,0.0973,18
+120,Gastroenterology,Biochemistry,Medicine,"Biochemistry, Genetics and Molecular Biology",True,0.3354,0.1906,29
+121,"Radiology, Nuclear Medicine and Imaging",Cell Biology,Medicine,"Biochemistry, Genetics and Molecular Biology",True,0.3353,0.017,28
+122,Hepatology,Aging,Medicine,"Biochemistry, Genetics and Molecular Biology",True,0.3352,0.0767,22
+123,Surgery,Research and Theory,Medicine,Nursing,True,0.3351,0.0945,26
+124,Immunology,Urology,Immunology and Microbiology,Medicine,True,0.335,0.0592,28
+125,Law,General Decision Sciences,Social Sciences,Decision Sciences,True,0.334,0.0926,17
+126,Epidemiology,Gastroenterology,Medicine,Medicine,False,0.3336,0.05,33
+127,Animal Science and Zoology,Pharmacology (medical),Agricultural and Biological Sciences,Medicine,True,0.3336,0.1508,31
+128,Materials Chemistry,Instrumentation,Materials Science,Physics and Astronomy,True,0.3331,0.0704,22
+129,Building and Construction,Automotive Engineering,Engineering,Engineering,False,0.3321,0.0514,17
+130,Archeology (arts and humanities),Music,Arts and Humanities,Arts and Humanities,False,0.332,0.091,13
+131,Family Practice,"Issues, ethics and legal aspects",Medicine,Nursing,True,0.332,0.1823,19
+132,Emergency Medicine,Medical Terminology,Medicine,Health Professions,True,0.3319,0.1065,15
+133,Urology,Pharmacy,Medicine,Health Professions,True,0.3317,0.0498,21
+134,Cultural Studies,Library and Information Sciences,Social Sciences,Social Sciences,False,0.3316,0.0627,16
+135,Oncology,Aging,Medicine,"Biochemistry, Genetics and Molecular Biology",True,0.3314,0.0724,25
+136,Infectious Diseases,Cell Biology,Medicine,"Biochemistry, Genetics and Molecular Biology",True,0.3313,0.0418,33
+137,"Radiology, Nuclear Medicine and Imaging",Complementary and alternative medicine,Medicine,Medicine,False,0.3312,0.0387,33
+138,Cell Biology,Pathology and Forensic Medicine,"Biochemistry, Genetics and Molecular Biology",Medicine,True,0.331,0.0513,28
+139,Psychiatry and Mental health,Nephrology,Medicine,Medicine,False,0.3306,0.0624,31
+140,Immunology and Allergy,Molecular Medicine,Medicine,"Biochemistry, Genetics and Molecular Biology",True,0.3302,0.0158,22
+141,Spectroscopy,Biotechnology,Chemistry,"Biochemistry, Genetics and Molecular Biology",True,0.33,0.0989,18
+142,Nutrition and Dietetics,Physiology,Nursing,"Biochemistry, Genetics and Molecular Biology",True,0.3298,0.0345,22
+143,Fuel Technology,Nuclear Energy and Engineering,Energy,Energy,False,0.3292,0.112,16
+144,Education,History,Social Sciences,Arts and Humanities,True,0.3287,0.0202,22
+145,Rheumatology,Critical Care and Intensive Care Medicine,Medicine,Medicine,False,0.3284,0.0442,32
+146,Statistical and Nonlinear Physics,Instrumentation,Physics and Astronomy,Physics and Astronomy,False,0.3283,0.0161,25
+147,Emergency Medicine,"Issues, ethics and legal aspects",Medicine,Nursing,True,0.3282,0.0356,18
+148,Acoustics and Ultrasonics,General Materials Science,Physics and Astronomy,Materials Science,True,0.3281,0.0932,19
+149,Animal Science and Zoology,Horticulture,Agricultural and Biological Sciences,Agricultural and Biological Sciences,False,0.3276,0.0645,15
+150,Marketing,General Social Sciences,"Business, Management and Accounting",Social Sciences,True,0.3265,0.0634,19
+151,"General Economics, Econometrics and Finance",Public Administration,"Economics, Econometrics and Finance",Social Sciences,True,0.3259,0.0535,17
+152,General Social Sciences,General Decision Sciences,Social Sciences,Decision Sciences,True,0.3251,0.0395,14
+153,Biochemistry (medical),Physiology,Medicine,"Biochemistry, Genetics and Molecular Biology",True,0.3251,0.0966,25
+154,Materials Chemistry,Pollution,Materials Science,Environmental Science,True,0.3245,0.0915,25
+155,Hematology,Pharmaceutical Science,Medicine,"Pharmacology, Toxicology and Pharmaceutics",True,0.3238,0.0591,24
+156,Small Animals,Complementary and Manual Therapy,Veterinary,Health Professions,True,0.3234,0.1194,21
+157,History,Urban Studies,Arts and Humanities,Social Sciences,True,0.3231,0.0434,16
+158,Education,Law,Social Sciences,Social Sciences,False,0.3225,0.0278,24
+159,Infectious Diseases,Pharmaceutical Science,Medicine,"Pharmacology, Toxicology and Pharmaceutics",True,0.3224,0.0403,27
+160,Health Information Management,Emergency Medical Services,Health Professions,Health Professions,False,0.322,0.0497,15
+161,"Public Health, Environmental and Occupational Health",Gastroenterology,Medicine,Medicine,False,0.3211,0.0251,36
+162,Toxicology,Aging,"Pharmacology, Toxicology and Pharmaceutics","Biochemistry, Genetics and Molecular Biology",True,0.3208,0.0781,24
+163,Finance,"Geography, Planning and Development","Economics, Econometrics and Finance",Social Sciences,True,0.3208,0.0138,15
+164,Clinical Neurology,Geriatrics and Gerontology,Medicine,Medicine,False,0.3194,0.0612,30
+165,Surgery,General Health Professions,Medicine,Health Professions,True,0.3188,0.0344,27
+166,Museology,Demography,Arts and Humanities,Social Sciences,True,0.3188,0.0747,13
+167,Materials Chemistry,Automotive Engineering,Materials Science,Engineering,True,0.3186,0.0354,17
+168,Biomaterials,Biochemistry (medical),Materials Science,Medicine,True,0.3185,0.0589,20
+169,Gastroenterology,Clinical Biochemistry,Medicine,"Biochemistry, Genetics and Molecular Biology",True,0.3181,0.0352,30
+170,Analytical Chemistry,Ocean Engineering,Chemistry,Engineering,True,0.3177,0.0832,19
+171,Nephrology,"Issues, ethics and legal aspects",Medicine,Nursing,True,0.3176,0.0586,18
+172,Sociology and Political Science,Strategy and Management,Social Sciences,"Business, Management and Accounting",True,0.3176,0.0924,22
+173,Pathology and Forensic Medicine,Pharmaceutical Science,Medicine,"Pharmacology, Toxicology and Pharmaceutics",True,0.3175,0.0652,21
+174,Genetics,Biochemistry (medical),"Biochemistry, Genetics and Molecular Biology",Medicine,True,0.3174,0.1325,30
+175,Oncology,Health Information Management,Medicine,Health Professions,True,0.3174,0.0736,23
+176,Industrial and Manufacturing Engineering,Statistical and Nonlinear Physics,Engineering,Physics and Astronomy,True,0.3173,0.0617,21
+177,Gender Studies,"Tourism, Leisure and Hospitality Management",Social Sciences,"Business, Management and Accounting",True,0.3172,0.033,17
+178,Fluid Flow and Transfer Processes,Waste Management and Disposal,Chemical Engineering,Environmental Science,True,0.3171,0.0748,17
+179,Immunology,"Radiology, Nuclear Medicine and Imaging",Immunology and Microbiology,Medicine,True,0.3168,0.0553,29
+180,Fluid Flow and Transfer Processes,General Engineering,Chemical Engineering,Engineering,True,0.3164,0.0348,18
+181,Critical Care and Intensive Care Medicine,Medical Terminology,Medicine,Health Professions,True,0.3163,0.0605,15
+182,Music,"Geography, Planning and Development",Arts and Humanities,Social Sciences,True,0.3158,0.0687,15
+183,Sensory Systems,Endocrinology,Neuroscience,"Biochemistry, Genetics and Molecular Biology",True,0.3155,0.0929,22
+184,Pulmonary and Respiratory Medicine,Endocrinology,Medicine,"Biochemistry, Genetics and Molecular Biology",True,0.3152,0.0251,30
+185,Immunology,Biophysics,Immunology and Microbiology,"Biochemistry, Genetics and Molecular Biology",True,0.315,0.0383,25
+186,"Endocrinology, Diabetes and Metabolism","Issues, ethics and legal aspects",Medicine,Nursing,True,0.3146,0.0951,19
+187,Geophysics,Media Technology,Earth and Planetary Sciences,Engineering,True,0.3144,0.1884,13
+188,Mechanics of Materials,"Electronic, Optical and Magnetic Materials",Engineering,Materials Science,True,0.3144,0.0395,14
+189,Geochemistry and Petrology,Ocean Engineering,Earth and Planetary Sciences,Engineering,True,0.3141,0.036,20
+190,Information Systems,"Geography, Planning and Development",Computer Science,Social Sciences,True,0.3139,0.0046,12
+191,Mechanical Engineering,Environmental Engineering,Engineering,Environmental Science,True,0.3139,0.018,21
+192,"Renewable Energy, Sustainability and the Environment",Mechanics of Materials,Energy,Engineering,True,0.313,0.064,22
+193,Philosophy,Museology,Arts and Humanities,Arts and Humanities,False,0.3127,0.1006,14
+194,Religious studies,Library and Information Sciences,Arts and Humanities,Social Sciences,True,0.3123,0.0155,15
+195,Atmospheric Science,Mechanics of Materials,Earth and Planetary Sciences,Engineering,True,0.3118,0.0723,16
+196,Software,Statistical and Nonlinear Physics,Computer Science,Physics and Astronomy,True,0.3112,0.1233,15
+197,Organizational Behavior and Human Resource Management,Urban Studies,"Business, Management and Accounting",Social Sciences,True,0.3112,0.0288,17
+198,Applied Microbiology and Biotechnology,Biochemistry (medical),Immunology and Microbiology,Medicine,True,0.3104,0.0619,17
+199,Physiology,Molecular Medicine,"Biochemistry, Genetics and Molecular Biology","Biochemistry, Genetics and Molecular Biology",False,0.3103,0.0864,24
+200,Communication,Public Administration,Social Sciences,Social Sciences,False,0.3102,0.0499,17
+201,Urology,Hepatology,Medicine,Medicine,False,0.3102,0.0431,26
+202,Computer Networks and Communications,Conservation,Computer Science,Arts and Humanities,True,0.3096,0.1554,7
+203,Immunology,Endocrine and Autonomic Systems,Immunology and Microbiology,Neuroscience,True,0.3093,0.0916,32
+204,Animal Science and Zoology,Nature and Landscape Conservation,Agricultural and Biological Sciences,Environmental Science,True,0.3093,0.1323,16
+205,Software,Signal Processing,Computer Science,Computer Science,False,0.3092,0.0509,13
+206,"General Economics, Econometrics and Finance",Urban Studies,"Economics, Econometrics and Finance",Social Sciences,True,0.309,0.0438,16
+207,Endocrine and Autonomic Systems,Periodontics,Neuroscience,Dentistry,True,0.3087,0.0084,19
+208,Nephrology,Aging,Medicine,"Biochemistry, Genetics and Molecular Biology",True,0.3084,0.1129,24
+209,Aerospace Engineering,Building and Construction,Engineering,Engineering,False,0.3078,0.0246,17
+210,Complementary and alternative medicine,Otorhinolaryngology,Medicine,Medicine,False,0.3076,0.0735,28
+211,Endocrinology,Equine,"Biochemistry, Genetics and Molecular Biology",Veterinary,True,0.3076,0.0761,23
+212,Reproductive Medicine,Microbiology (medical),Medicine,Medicine,False,0.3075,0.063,19
+213,Structural Biology,Biological Psychiatry,"Biochemistry, Genetics and Molecular Biology",Neuroscience,True,0.3069,0.1271,11
+214,Astronomy and Astrophysics,Geology,Physics and Astronomy,Earth and Planetary Sciences,True,0.3069,0.0923,11
+215,Organizational Behavior and Human Resource Management,"General Economics, Econometrics and Finance","Business, Management and Accounting","Economics, Econometrics and Finance",True,0.3069,0.0574,17
+216,Immunology,Equine,Immunology and Microbiology,Veterinary,True,0.3069,0.1032,29
+217,Business and International Management,General Decision Sciences,"Business, Management and Accounting",Decision Sciences,True,0.3063,0.0851,15
+218,Demography,Public Administration,Social Sciences,Social Sciences,False,0.305,0.0672,18
+219,Philosophy,Library and Information Sciences,Arts and Humanities,Social Sciences,True,0.3047,0.1286,18
+220,Internal Medicine,Health Informatics,Medicine,Medicine,False,0.3047,0.0699,19
+221,Communication,Urban Studies,Social Sciences,Social Sciences,False,0.3046,0.0869,17
+222,Polymers and Plastics,Biophysics,Materials Science,"Biochemistry, Genetics and Molecular Biology",True,0.304,0.0206,19
+223,Law,Museology,Social Sciences,Arts and Humanities,True,0.3039,0.0814,10
+224,Inorganic Chemistry,Pollution,Chemistry,Environmental Science,True,0.3034,0.066,15
+225,Economics and Econometrics,Waste Management and Disposal,"Economics, Econometrics and Finance",Environmental Science,True,0.3028,0.1189,13
+226,Organic Chemistry,Metals and Alloys,Chemistry,Materials Science,True,0.3028,0.0282,24
+227,Immunology and Allergy,Endocrinology,Medicine,"Biochemistry, Genetics and Molecular Biology",True,0.3028,0.0426,21
+228,History,Linguistics and Language,Arts and Humanities,Social Sciences,True,0.3024,0.0399,13
+229,Emergency Medicine,Transplantation,Medicine,Medicine,False,0.3022,0.0452,22
+230,Signal Processing,Discrete Mathematics and Combinatorics,Computer Science,Mathematics,True,0.302,0.065,16
+231,Instrumentation,Computational Mathematics,Physics and Astronomy,Mathematics,True,0.3019,0.1169,15
+232,Aquatic Science,Pollution,Agricultural and Biological Sciences,Environmental Science,True,0.3018,0.1108,16
+233,Building and Construction,Ocean Engineering,Engineering,Engineering,False,0.3016,0.0969,22
+234,Condensed Matter Physics,Discrete Mathematics and Combinatorics,Physics and Astronomy,Mathematics,True,0.3007,0.0656,9
+235,"Electronic, Optical and Magnetic Materials",Filtration and Separation,Materials Science,Chemical Engineering,True,0.2996,0.0602,16
+236,Language and Linguistics,History and Philosophy of Science,Arts and Humanities,Arts and Humanities,False,0.299,0.0551,15
+237,"Public Health, Environmental and Occupational Health",Rheumatology,Medicine,Medicine,False,0.2983,0.0458,31
+238,Nuclear and High Energy Physics,Computational Mathematics,Physics and Astronomy,Mathematics,True,0.2979,0.0516,12
+239,Law,Visual Arts and Performing Arts,Social Sciences,Arts and Humanities,True,0.2977,0.0851,13
+240,Obstetrics and Gynecology,Clinical Biochemistry,Medicine,"Biochemistry, Genetics and Molecular Biology",True,0.2977,0.0917,19
+241,Obstetrics and Gynecology,Pharmacy,Medicine,Health Professions,True,0.2971,0.0708,17
+242,Signal Processing,Biophysics,Computer Science,"Biochemistry, Genetics and Molecular Biology",True,0.2971,0.1768,12
+243,"Atomic and Molecular Physics, and Optics",Automotive Engineering,Physics and Astronomy,Engineering,True,0.297,0.0163,19
+244,Oncology,Periodontics,Medicine,Dentistry,True,0.297,0.0331,28
+245,Spectroscopy,Biochemistry (medical),Chemistry,Medicine,True,0.297,0.0369,19
+246,Accounting,Transportation,"Business, Management and Accounting",Social Sciences,True,0.2966,0.0495,12
+247,Genetics,Molecular Medicine,"Biochemistry, Genetics and Molecular Biology","Biochemistry, Genetics and Molecular Biology",False,0.2966,0.0662,29
+248,Artificial Intelligence,Library and Information Sciences,Computer Science,Social Sciences,True,0.2962,0.0334,21
+249,Computational Mechanics,Geophysics,Engineering,Earth and Planetary Sciences,True,0.2961,0.0585,26
+250,Aerospace Engineering,Fuel Technology,Engineering,Energy,True,0.296,0.0173,22
+251,Spectroscopy,Media Technology,Chemistry,Engineering,True,0.2959,0.0745,11
+252,Museology,Linguistics and Language,Arts and Humanities,Social Sciences,True,0.2953,0.0838,9
+253,Education,Anthropology,Social Sciences,Social Sciences,False,0.2953,0.1181,25
+254,Complementary and alternative medicine,Anatomy,Medicine,Medicine,False,0.2952,0.0308,32
+255,Electrical and Electronic Engineering,Fuel Technology,Engineering,Energy,True,0.2952,0.042,28
+256,Visual Arts and Performing Arts,Linguistics and Language,Arts and Humanities,Social Sciences,True,0.295,0.0371,14
+257,Materials Chemistry,Industrial and Manufacturing Engineering,Materials Science,Engineering,True,0.295,0.1035,24
+258,Critical Care and Intensive Care Medicine,Endocrinology,Medicine,"Biochemistry, Genetics and Molecular Biology",True,0.2948,0.0338,23
+259,Religious studies,Archeology,Arts and Humanities,Social Sciences,True,0.2947,0.0412,8
+260,Strategy and Management,General Decision Sciences,"Business, Management and Accounting",Decision Sciences,True,0.2947,0.0717,18
+261,"Safety, Risk, Reliability and Quality",Statistical and Nonlinear Physics,Engineering,Physics and Astronomy,True,0.2947,0.0649,24
+262,Rheumatology,Neurology,Medicine,Neuroscience,True,0.2946,0.0419,32
+263,Organic Chemistry,"Health, Toxicology and Mutagenesis",Chemistry,Environmental Science,True,0.2945,0.0313,25
+264,Computational Mechanics,General Materials Science,Engineering,Materials Science,True,0.2944,0.0255,21
+265,Sociology and Political Science,Information Systems,Social Sciences,Computer Science,True,0.294,0.1134,14
+266,Food Science,Aging,Agricultural and Biological Sciences,"Biochemistry, Genetics and Molecular Biology",True,0.2935,0.0282,20
+267,Developmental and Educational Psychology,Medical Terminology,Psychology,Health Professions,True,0.2935,0.0796,12
+268,Epidemiology,Leadership and Management,Medicine,Nursing,True,0.2927,0.0397,15
+269,Complementary and alternative medicine,Endocrinology,Medicine,"Biochemistry, Genetics and Molecular Biology",True,0.2927,0.0292,32
+270,"Endocrinology, Diabetes and Metabolism",Emergency Medicine,Medicine,Medicine,False,0.2924,0.0457,36
+271,"Management, Monitoring, Policy and Law",Business and International Management,Environmental Science,"Business, Management and Accounting",True,0.2923,0.0588,18
+272,Cardiology and Cardiovascular Medicine,Dermatology,Medicine,Medicine,False,0.2923,0.0884,42
+273,Surgery,Cognitive Neuroscience,Medicine,Neuroscience,True,0.2922,0.0213,17
+274,Music,Computer Science Applications,Arts and Humanities,Computer Science,True,0.2922,0.0106,9
+275,Epidemiology,Nephrology,Medicine,Medicine,False,0.292,0.0577,30
+276,Law,Information Systems and Management,Social Sciences,Decision Sciences,True,0.292,0.0241,20
+277,Epidemiology,Dermatology,Medicine,Medicine,False,0.2919,0.0484,25
+278,Industrial and Manufacturing Engineering,Analytical Chemistry,Engineering,Chemistry,True,0.2918,0.095,22
+279,Periodontics,Sensory Systems,Dentistry,Neuroscience,True,0.2915,0.0132,19
+280,Aerospace Engineering,Spectroscopy,Engineering,Chemistry,True,0.2914,0.1326,14
+281,Developmental and Educational Psychology,Organizational Behavior and Human Resource Management,Psychology,"Business, Management and Accounting",True,0.2914,0.1365,18
+282,Gastroenterology,Research and Theory,Medicine,Nursing,True,0.2914,0.0246,22
+283,Theoretical Computer Science,Computational Mathematics,Mathematics,Mathematics,False,0.2912,0.01,15
+284,Atmospheric Science,Acoustics and Ultrasonics,Earth and Planetary Sciences,Physics and Astronomy,True,0.291,0.0348,17
+285,Geochemistry and Petrology,Forestry,Earth and Planetary Sciences,Agricultural and Biological Sciences,True,0.2907,0.0349,18
+286,Law,Life-span and Life-course Studies,Social Sciences,Social Sciences,False,0.2906,0.0105,16
+287,Inorganic Chemistry,Applied Microbiology and Biotechnology,Chemistry,Immunology and Microbiology,True,0.2906,0.0889,13
+288,Immunology and Allergy,Physiology,Medicine,"Biochemistry, Genetics and Molecular Biology",True,0.2902,0.0355,19
+289,Urology,Emergency Medicine,Medicine,Medicine,False,0.2901,0.0432,23
+290,Biophysics,Molecular Medicine,"Biochemistry, Genetics and Molecular Biology","Biochemistry, Genetics and Molecular Biology",False,0.2899,0.0782,20
+291,Geochemistry and Petrology,Fluid Flow and Transfer Processes,Earth and Planetary Sciences,Chemical Engineering,True,0.2895,0.032,19
+292,Artificial Intelligence,"Geography, Planning and Development",Computer Science,Social Sciences,True,0.2894,0.087,13
+293,Immunology,Nutrition and Dietetics,Immunology and Microbiology,Nursing,True,0.2891,0.0385,35
+294,Dermatology,Geriatrics and Gerontology,Medicine,Medicine,False,0.2889,0.0549,22
+295,Otorhinolaryngology,Clinical Biochemistry,Medicine,"Biochemistry, Genetics and Molecular Biology",True,0.2889,0.0413,18
+296,Software,Computational Mathematics,Computer Science,Mathematics,True,0.2889,0.0946,11
+297,Literature and Literary Theory,Archeology,Arts and Humanities,Social Sciences,True,0.2884,0.0664,9
+298,Statistics and Probability,Transportation,Mathematics,Social Sciences,True,0.2878,0.0849,17
+299,Geriatrics and Gerontology,Small Animals,Medicine,Veterinary,True,0.2876,0.0357,23
+300,Endocrinology,Molecular Medicine,"Biochemistry, Genetics and Molecular Biology","Biochemistry, Genetics and Molecular Biology",False,0.2876,0.0512,26
+301,Genetics,Complementary and alternative medicine,"Biochemistry, Genetics and Molecular Biology",Medicine,True,0.2873,0.0619,38
+302,Urology,Cell Biology,Medicine,"Biochemistry, Genetics and Molecular Biology",True,0.2873,0.0383,24
+303,Computer Vision and Pattern Recognition,Building and Construction,Computer Science,Engineering,True,0.2872,0.1362,14
+304,Statistics and Probability,Conservation,Mathematics,Arts and Humanities,True,0.2861,0.114,11
+305,Anesthesiology and Pain Medicine,Complementary and Manual Therapy,Medicine,Health Professions,True,0.2861,0.0834,15
+306,Critical Care and Intensive Care Medicine,Genetics (clinical),Medicine,Medicine,False,0.2859,0.045,27
+307,Infectious Diseases,Health Information Management,Medicine,Health Professions,True,0.2858,0.0666,22
+308,Marketing,Conservation,"Business, Management and Accounting",Arts and Humanities,True,0.2858,0.0309,13
+309,Water Science and Technology,"Electronic, Optical and Magnetic Materials",Environmental Science,Materials Science,True,0.2856,0.0318,12
+310,Communication,General Arts and Humanities,Social Sciences,Arts and Humanities,True,0.2855,0.0372,16
+311,Computer Vision and Pattern Recognition,Architecture,Computer Science,Engineering,True,0.2855,0.0495,11
+312,Water Science and Technology,Forestry,Environmental Science,Agricultural and Biological Sciences,True,0.2854,0.0909,19
+313,Toxicology,Periodontics,"Pharmacology, Toxicology and Pharmaceutics",Dentistry,True,0.2854,0.0197,23
+314,Transportation,Theoretical Computer Science,Social Sciences,Mathematics,True,0.2853,0.108,13
+315,Epidemiology,Small Animals,Medicine,Veterinary,True,0.2853,0.0427,30
+316,Library and Information Sciences,Social Psychology,Social Sciences,Psychology,True,0.2852,0.0459,22
+317,Law,Applied Psychology,Social Sciences,Psychology,True,0.2852,0.0185,14
+318,Atmospheric Science,Radiation,Earth and Planetary Sciences,Physics and Astronomy,True,0.285,0.0701,11
+319,Statistical and Nonlinear Physics,Computer Science Applications,Physics and Astronomy,Computer Science,True,0.2845,0.026,15
+320,Political Science and International Relations,Business and International Management,Social Sciences,"Business, Management and Accounting",True,0.2843,0.0084,14
+321,"Surfaces, Coatings and Films",Process Chemistry and Technology,Materials Science,Chemical Engineering,True,0.2843,0.093,17
+322,Molecular Biology,Equine,"Biochemistry, Genetics and Molecular Biology",Veterinary,True,0.2842,0.0717,31
+323,Instrumentation,Theoretical Computer Science,Physics and Astronomy,Mathematics,True,0.2841,0.0407,10
+324,"Physical Therapy, Sports Therapy and Rehabilitation",Health Informatics,Health Professions,Medicine,True,0.2839,0.0637,17
+325,Nephrology,Health Informatics,Medicine,Medicine,False,0.2834,0.0436,17
+326,Anthropology,Communication,Social Sciences,Social Sciences,False,0.2834,0.0707,19
+327,Pulmonary and Respiratory Medicine,Periodontics,Medicine,Dentistry,True,0.2826,0.0652,27
+328,Infectious Diseases,Reproductive Medicine,Medicine,Medicine,False,0.2825,0.0706,25
+329,Water Science and Technology,Building and Construction,Environmental Science,Engineering,True,0.2824,0.0574,18
+330,Nutrition and Dietetics,Geriatrics and Gerontology,Nursing,Medicine,True,0.2823,0.0117,19
+331,Cultural Studies,Classics,Social Sciences,Arts and Humanities,True,0.2822,0.1901,12
+332,Political Science and International Relations,Accounting,Social Sciences,"Business, Management and Accounting",True,0.2822,0.0147,12
+333,Language and Linguistics,Clinical Psychology,Arts and Humanities,Psychology,True,0.2817,0.0625,13
+334,Inorganic Chemistry,Biomaterials,Chemistry,Materials Science,True,0.2817,0.0719,17
+335,Pathology and Forensic Medicine,Microbiology (medical),Medicine,Medicine,False,0.2814,0.086,18
+336,Ocean Engineering,Computational Mathematics,Engineering,Mathematics,True,0.2809,0.1157,14
+337,Endocrine and Autonomic Systems,Immunology and Allergy,Neuroscience,Medicine,True,0.2804,0.074,16
+338,Ocean Engineering,Process Chemistry and Technology,Engineering,Chemical Engineering,True,0.28,0.0847,19
+339,"Safety, Risk, Reliability and Quality",Modeling and Simulation,Engineering,Mathematics,True,0.28,0.0537,14
+340,Physiology (medical),Reproductive Medicine,Medicine,Medicine,False,0.2798,0.0486,33
+341,Management Science and Operations Research,Computational Mathematics,Decision Sciences,Mathematics,True,0.2795,0.0591,18
+342,Spectroscopy,Endocrinology,Chemistry,"Biochemistry, Genetics and Molecular Biology",True,0.2792,0.0797,16
+343,Fuel Technology,Biomaterials,Energy,Materials Science,True,0.2791,0.0449,23
+344,Hematology,Family Practice,Medicine,Medicine,False,0.2787,0.0273,22
+345,"Atomic and Molecular Physics, and Optics",Environmental Engineering,Physics and Astronomy,Environmental Science,True,0.2787,0.058,18
+346,Artificial Intelligence,"Atomic and Molecular Physics, and Optics",Computer Science,Physics and Astronomy,True,0.2785,0.117,20
+347,Nephrology,Developmental Biology,Medicine,"Biochemistry, Genetics and Molecular Biology",True,0.2785,0.0894,18
+348,Epidemiology,Immunology and Allergy,Medicine,Medicine,False,0.2785,0.0112,20
+349,Parasitology,Biochemistry (medical),Immunology and Microbiology,Medicine,True,0.2784,0.0486,21
+350,Visual Arts and Performing Arts,General Social Sciences,Arts and Humanities,Social Sciences,True,0.2783,0.088,15
+351,Aerospace Engineering,Computer Graphics and Computer-Aided Design,Engineering,Computer Science,True,0.2781,0.0437,20
+352,Cancer Research,Equine,"Biochemistry, Genetics and Molecular Biology",Veterinary,True,0.2781,0.049,24
+353,Nephrology,Pharmaceutical Science,Medicine,"Pharmacology, Toxicology and Pharmaceutics",True,0.278,0.0787,24
+354,Global and Planetary Change,Ocean Engineering,Environmental Science,Engineering,True,0.278,0.0641,21
+355,Philosophy,Conservation,Arts and Humanities,Arts and Humanities,False,0.2778,0.0884,13
+356,Pharmacology,Biophysics,"Pharmacology, Toxicology and Pharmaceutics","Biochemistry, Genetics and Molecular Biology",True,0.2777,0.0735,23
+357,Nephrology,Otorhinolaryngology,Medicine,Medicine,False,0.2774,0.0108,25
+358,Sociology and Political Science,Language and Linguistics,Social Sciences,Arts and Humanities,True,0.2774,0.0528,16
+359,Health Information Management,Small Animals,Health Professions,Veterinary,True,0.277,0.0356,22
+360,Hematology,Pharmacy,Medicine,Health Professions,True,0.2769,0.0676,21
+361,Political Science and International Relations,Language and Linguistics,Social Sciences,Arts and Humanities,True,0.2768,0.0417,11
+362,Geochemistry and Petrology,Instrumentation,Earth and Planetary Sciences,Physics and Astronomy,True,0.2767,0.0465,16
+363,Industrial and Manufacturing Engineering,Energy Engineering and Power Technology,Engineering,Energy,True,0.2766,0.0681,16
+364,Endocrinology,Biological Psychiatry,"Biochemistry, Genetics and Molecular Biology",Neuroscience,True,0.2764,0.0518,25
+365,Social Psychology,General Social Sciences,Psychology,Social Sciences,True,0.2763,0.0813,19
+366,Global and Planetary Change,Waste Management and Disposal,Environmental Science,Environmental Science,False,0.2761,0.0385,16
+367,Applied Psychology,"Issues, ethics and legal aspects",Psychology,Nursing,True,0.276,0.0216,15
+368,Process Chemistry and Technology,Electrochemistry,Chemical Engineering,Chemistry,True,0.2759,0.052,16
+369,Sociology and Political Science,Human-Computer Interaction,Social Sciences,Computer Science,True,0.2757,0.0734,17
+370,Biomaterials,Environmental Chemistry,Materials Science,Environmental Science,True,0.2754,0.0523,17
+371,"Tourism, Leisure and Hospitality Management",Management Information Systems,"Business, Management and Accounting","Business, Management and Accounting",False,0.2754,0.0696,13
+372,Surgery,Immunology,Medicine,Immunology and Microbiology,True,0.2754,0.0847,35
+373,Computer Vision and Pattern Recognition,Software,Computer Science,Computer Science,False,0.2753,0.0678,14
+374,Toxicology,Pharmaceutical Science,"Pharmacology, Toxicology and Pharmaceutics","Pharmacology, Toxicology and Pharmaceutics",False,0.2752,0.048,27
+375,Microbiology,Immunology and Allergy,Immunology and Microbiology,Medicine,True,0.275,0.0386,16
+376,Neurology,Family Practice,Neuroscience,Medicine,True,0.2748,0.0457,18
+377,Epidemiology,Pharmacology,Medicine,"Pharmacology, Toxicology and Pharmaceutics",True,0.2747,0.05,29
+378,Oncology,Sensory Systems,Medicine,Neuroscience,True,0.2746,0.0592,27
+379,Demography,General Decision Sciences,Social Sciences,Decision Sciences,True,0.2745,0.062,11
+380,Health,Health Informatics,Social Sciences,Medicine,True,0.2745,0.082,12
+381,General Psychology,Medical Terminology,Psychology,Health Professions,True,0.2745,0.1452,8
+382,Geophysics,Fluid Flow and Transfer Processes,Earth and Planetary Sciences,Chemical Engineering,True,0.2742,0.036,23
+383,Urology,Periodontics,Medicine,Dentistry,True,0.2741,0.0414,20
+384,Building and Construction,Filtration and Separation,Engineering,Chemical Engineering,True,0.274,0.0922,18
+385,Pharmacology (medical),Anatomy,Medicine,Medicine,False,0.2739,0.0259,30
+386,Ophthalmology,Drug Discovery,Medicine,"Pharmacology, Toxicology and Pharmaceutics",True,0.2738,0.0742,27
+387,Hematology,Sensory Systems,Medicine,Neuroscience,True,0.2735,0.027,23
+388,Library and Information Sciences,Health Information Management,Social Sciences,Health Professions,True,0.2733,0.0532,17
+389,"Public Health, Environmental and Occupational Health",Clinical Neurology,Medicine,Medicine,False,0.273,0.0462,37
+390,Rheumatology,Emergency Medicine,Medicine,Medicine,False,0.2729,0.0356,30
+391,Visual Arts and Performing Arts,Health,Arts and Humanities,Social Sciences,True,0.2728,0.1027,11
+392,Civil and Structural Engineering,Energy Engineering and Power Technology,Engineering,Energy,True,0.2728,0.0731,16
+393,Complementary and alternative medicine,Physiology,Medicine,"Biochemistry, Genetics and Molecular Biology",True,0.2724,0.0286,28
+394,Genetics,Medical Laboratory Technology,"Biochemistry, Genetics and Molecular Biology",Health Professions,True,0.2723,0.1087,34
+395,Public Administration,Business and International Management,Social Sciences,"Business, Management and Accounting",True,0.2721,0.1041,16
+396,Education,Urban Studies,Social Sciences,Social Sciences,False,0.272,0.0751,21
+397,General Dentistry,Equine,Dentistry,Veterinary,True,0.2719,0.0796,17
+398,Endocrinology,Clinical Biochemistry,"Biochemistry, Genetics and Molecular Biology","Biochemistry, Genetics and Molecular Biology",False,0.2719,0.0061,22
+399,Management Science and Operations Research,General Social Sciences,Decision Sciences,Social Sciences,True,0.2707,0.0157,15
+400,Political Science and International Relations,Information Systems,Social Sciences,Computer Science,True,0.2701,0.0765,10
+401,Management of Technology and Innovation,Transportation,"Business, Management and Accounting",Social Sciences,True,0.2699,0.0725,20
+402,Ophthalmology,"Physical Therapy, Sports Therapy and Rehabilitation",Medicine,Health Professions,True,0.2697,0.0442,23
+403,Demography,Applied Psychology,Social Sciences,Psychology,True,0.2694,0.0045,13
+404,"Geography, Planning and Development",Library and Information Sciences,Social Sciences,Social Sciences,False,0.2694,0.0279,17
+405,Immunology,Sensory Systems,Immunology and Microbiology,Neuroscience,True,0.2693,0.0746,28
+406,Genetics (clinical),Transplantation,Medicine,Medicine,False,0.2691,0.0837,19
+407,Pulmonary and Respiratory Medicine,Aging,Medicine,"Biochemistry, Genetics and Molecular Biology",True,0.2691,0.1007,21
+408,General Arts and Humanities,General Psychology,Arts and Humanities,Psychology,True,0.2691,0.0896,12
+409,Biomedical Engineering,Media Technology,Engineering,Engineering,False,0.2688,0.0558,19
+410,Complementary and alternative medicine,Pathology and Forensic Medicine,Medicine,Medicine,False,0.2687,0.0738,29
+411,Marketing,Software,"Business, Management and Accounting",Computer Science,True,0.2687,0.0613,13
+412,Small Animals,Endocrine and Autonomic Systems,Veterinary,Neuroscience,True,0.2687,0.055,27
+413,Hepatology,Equine,Medicine,Veterinary,True,0.2686,0.0274,22
+414,Molecular Biology,Surgery,"Biochemistry, Genetics and Molecular Biology",Medicine,True,0.2685,0.0381,36
+415,"Renewable Energy, Sustainability and the Environment","Safety, Risk, Reliability and Quality",Energy,Engineering,True,0.2685,0.0566,23
+416,"Pediatrics, Perinatology and Child Health",Emergency Medical Services,Medicine,Health Professions,True,0.2684,0.0475,18
+417,Toxicology,Emergency Medical Services,"Pharmacology, Toxicology and Pharmaceutics",Health Professions,True,0.268,0.0911,14
+418,Physical and Theoretical Chemistry,General Materials Science,Chemistry,Materials Science,True,0.2679,0.0541,17
+419,Physiology (medical),Toxicology,Medicine,"Pharmacology, Toxicology and Pharmaceutics",True,0.2678,0.0803,34
+420,Obstetrics and Gynecology,Rheumatology,Medicine,Medicine,False,0.2678,0.0351,27
+421,Psychiatry and Mental health,Small Animals,Medicine,Veterinary,True,0.2677,0.0347,29
+422,Oncology,Nutrition and Dietetics,Medicine,Nursing,True,0.2674,0.0915,30
+423,Electrical and Electronic Engineering,Applied Mathematics,Engineering,Mathematics,True,0.2673,0.0353,18
+424,Cellular and Molecular Neuroscience,Small Animals,Neuroscience,Veterinary,True,0.2671,0.0181,28
+425,Pathology and Forensic Medicine,Aging,Medicine,"Biochemistry, Genetics and Molecular Biology",True,0.2671,0.0601,16
+426,Otorhinolaryngology,Complementary and Manual Therapy,Medicine,Health Professions,True,0.2668,0.0955,10
+427,Media Technology,Theoretical Computer Science,Engineering,Mathematics,True,0.2666,0.0819,10
+428,Pulmonary and Respiratory Medicine,Reproductive Medicine,Medicine,Medicine,False,0.2665,0.0721,29
+429,"Public Health, Environmental and Occupational Health",Hepatology,Medicine,Medicine,False,0.266,0.0662,30
+430,Modeling and Simulation,"Issues, ethics and legal aspects",Mathematics,Nursing,True,0.266,0.0723,10
+431,Civil and Structural Engineering,Applied Mathematics,Engineering,Mathematics,True,0.2658,0.0656,11
+432,Hepatology,Physiology,Medicine,"Biochemistry, Genetics and Molecular Biology",True,0.2654,0.0347,24
+433,Metals and Alloys,Spectroscopy,Materials Science,Chemistry,True,0.2653,0.0355,18
+434,Civil and Structural Engineering,"Surfaces, Coatings and Films",Engineering,Materials Science,True,0.2653,0.0436,18
+435,"Endocrinology, Diabetes and Metabolism",Emergency Medical Services,Medicine,Health Professions,True,0.2653,0.0712,13
+436,Critical Care and Intensive Care Medicine,Transplantation,Medicine,Medicine,False,0.2652,0.0556,21
+437,Immunology and Allergy,Anatomy,Medicine,Medicine,False,0.2649,0.0807,18
+438,Biomedical Engineering,Pathology and Forensic Medicine,Engineering,Medicine,True,0.2648,0.0284,22
+439,Toxicology,Family Practice,"Pharmacology, Toxicology and Pharmaceutics",Medicine,True,0.2647,0.033,26
+440,Structural Biology,Molecular Medicine,"Biochemistry, Genetics and Molecular Biology","Biochemistry, Genetics and Molecular Biology",False,0.2647,0.0689,15
+441,Artificial Intelligence,"General Economics, Econometrics and Finance",Computer Science,"Economics, Econometrics and Finance",True,0.2646,0.0549,12
+442,Hepatology,Reproductive Medicine,Medicine,Medicine,False,0.2646,0.0613,26
+443,Inorganic Chemistry,Fluid Flow and Transfer Processes,Chemistry,Chemical Engineering,True,0.2646,0.0438,18
+444,Rheumatology,Otorhinolaryngology,Medicine,Medicine,False,0.2645,0.053,30
+445,Biochemistry,Pharmaceutical Science,"Biochemistry, Genetics and Molecular Biology","Pharmacology, Toxicology and Pharmaceutics",True,0.2645,0.0366,25
+446,Gastroenterology,Endocrinology,Medicine,"Biochemistry, Genetics and Molecular Biology",True,0.2644,0.0424,35
+447,Complementary and alternative medicine,Health Information Management,Medicine,Health Professions,True,0.2644,0.0444,25
+448,Clinical Neurology,General Health Professions,Medicine,Health Professions,True,0.2641,0.0689,25
+449,Philosophy,Gender Studies,Arts and Humanities,Social Sciences,True,0.2636,0.0657,23
+450,Food Science,Structural Biology,Agricultural and Biological Sciences,"Biochemistry, Genetics and Molecular Biology",True,0.2636,0.0147,21
+451,Cardiology and Cardiovascular Medicine,Oral Surgery,Medicine,Dentistry,True,0.2634,0.0203,23
+452,Biotechnology,Endocrinology,"Biochemistry, Genetics and Molecular Biology","Biochemistry, Genetics and Molecular Biology",False,0.2633,0.0429,18
+453,Environmental Engineering,Acoustics and Ultrasonics,Environmental Science,Physics and Astronomy,True,0.2631,0.0207,22
+454,Urology,"Issues, ethics and legal aspects",Medicine,Nursing,True,0.2631,0.0884,13
+455,Information Systems,Communication,Computer Science,Social Sciences,True,0.2629,0.0711,15
+456,Critical Care and Intensive Care Medicine,Otorhinolaryngology,Medicine,Medicine,False,0.2626,0.0215,25
+457,Hematology,Equine,Medicine,Veterinary,True,0.2622,0.0398,21
+458,Ceramics and Composites,Catalysis,Materials Science,Chemical Engineering,True,0.262,0.0625,10
+459,Electrical and Electronic Engineering,Nuclear Energy and Engineering,Engineering,Energy,True,0.2619,0.0805,20
+460,Computational Mechanics,Signal Processing,Engineering,Computer Science,True,0.2619,0.0321,19
+461,Environmental Engineering,Instrumentation,Environmental Science,Physics and Astronomy,True,0.2617,0.0308,18
+462,Ophthalmology,Urology,Medicine,Medicine,False,0.2616,0.0683,33
+463,Oncology,Endocrine and Autonomic Systems,Medicine,Neuroscience,True,0.2613,0.1071,29
+464,Computer Vision and Pattern Recognition,Space and Planetary Science,Computer Science,Earth and Planetary Sciences,True,0.2611,0.1108,12
+465,Cancer Research,Emergency Medicine,"Biochemistry, Genetics and Molecular Biology",Medicine,True,0.2611,0.0444,25
+466,Cardiology and Cardiovascular Medicine,Pharmaceutical Science,Medicine,"Pharmacology, Toxicology and Pharmaceutics",True,0.2611,0.0535,26
+467,Rheumatology,Research and Theory,Medicine,Nursing,True,0.261,0.0538,20
+468,Automotive Engineering,"Surfaces, Coatings and Films",Engineering,Materials Science,True,0.2608,0.0592,15
+469,Applied Psychology,Geriatrics and Gerontology,Psychology,Medicine,True,0.2607,0.0542,16
+470,Nutrition and Dietetics,Cancer Research,Nursing,"Biochemistry, Genetics and Molecular Biology",True,0.2607,0.0629,29
+471,Obstetrics and Gynecology,Complementary and Manual Therapy,Medicine,Health Professions,True,0.2605,0.0816,15
+472,Management Information Systems,General Social Sciences,"Business, Management and Accounting",Social Sciences,True,0.26,0.0402,15
+473,Nutrition and Dietetics,Medical Laboratory Technology,Nursing,Health Professions,True,0.2598,0.0267,23
+474,Finance,General Social Sciences,"Economics, Econometrics and Finance",Social Sciences,True,0.2597,0.0467,14
+475,Biochemistry (medical),Developmental Neuroscience,Medicine,Neuroscience,True,0.2596,0.0665,20
+476,Oncology,Cellular and Molecular Neuroscience,Medicine,Neuroscience,True,0.2596,0.0249,32
+477,Experimental and Cognitive Psychology,Medical Terminology,Psychology,Health Professions,True,0.2594,0.1321,14
+478,Gender Studies,Human-Computer Interaction,Social Sciences,Computer Science,True,0.2593,0.0288,15
+479,Condensed Matter Physics,Space and Planetary Science,Physics and Astronomy,Earth and Planetary Sciences,True,0.2592,0.034,13
+480,Cellular and Molecular Neuroscience,Dermatology,Neuroscience,Medicine,True,0.259,0.0097,25
+481,Animal Science and Zoology,Aging,Agricultural and Biological Sciences,"Biochemistry, Genetics and Molecular Biology",True,0.2586,0.0542,18
+482,Hepatology,Microbiology (medical),Medicine,Medicine,False,0.2584,0.0299,21
+483,"Renewable Energy, Sustainability and the Environment",Ceramics and Composites,Energy,Materials Science,True,0.2584,0.0767,19
+484,Control and Systems Engineering,Condensed Matter Physics,Engineering,Physics and Astronomy,True,0.2583,0.0326,15
+485,Economics and Econometrics,Information Systems and Management,"Economics, Econometrics and Finance",Decision Sciences,True,0.2582,0.0595,19
+486,Global and Planetary Change,Pollution,Environmental Science,Environmental Science,False,0.2581,0.0606,21
+487,Molecular Biology,Urology,"Biochemistry, Genetics and Molecular Biology",Medicine,True,0.2579,0.0778,27
+488,Space and Planetary Science,Signal Processing,Earth and Planetary Sciences,Computer Science,True,0.2579,0.0756,9
+489,"Renewable Energy, Sustainability and the Environment",Biomaterials,Energy,Materials Science,True,0.2578,0.0342,23
+490,Physiology (medical),Pathology and Forensic Medicine,Medicine,Medicine,False,0.2578,0.0741,30
+491,"Radiology, Nuclear Medicine and Imaging",General Dentistry,Medicine,Dentistry,True,0.2576,0.0739,15
+492,Hematology,Molecular Medicine,Medicine,"Biochemistry, Genetics and Molecular Biology",True,0.2573,0.0252,24
+493,Computer Networks and Communications,General Engineering,Computer Science,Engineering,True,0.2573,0.0462,12
+494,Pulmonary and Respiratory Medicine,Cellular and Molecular Neuroscience,Medicine,Neuroscience,True,0.2572,0.0778,28
+495,Computer Vision and Pattern Recognition,Environmental Engineering,Computer Science,Environmental Science,True,0.2572,0.0299,16
+496,Control and Systems Engineering,Algebra and Number Theory,Engineering,Mathematics,True,0.2572,0.0916,12
+497,"Surfaces, Coatings and Films",Acoustics and Ultrasonics,Materials Science,Physics and Astronomy,True,0.2572,0.0091,19
+498,"Pediatrics, Perinatology and Child Health",Otorhinolaryngology,Medicine,Medicine,False,0.2571,0.0548,25
+499,Virology,Molecular Medicine,Immunology and Microbiology,"Biochemistry, Genetics and Molecular Biology",True,0.2569,0.0157,17
+500,Cancer Research,Microbiology (medical),"Biochemistry, Genetics and Molecular Biology",Medicine,True,0.2565,0.035,24

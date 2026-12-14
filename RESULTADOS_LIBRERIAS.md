@@ -1,6 +1,5 @@
 # IA en el producto medida por librerías
 
-> **Estado:** prueba en la rama `uso-empresas`. Complementa `RESULTADOS_GITHUB.md`.
 
 ## Qué se midió
 

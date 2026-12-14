@@ -1,6 +1,5 @@
 # Implementaciones posibles de IA por industria (con evidencia)
 
-> **Rama `uso-empresas`.** Traduce los análisis anteriores a implementaciones concretas.
 
 ## Cómo se armó
 

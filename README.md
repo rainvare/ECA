@@ -2,7 +2,24 @@
 
 *H-JEPA temporal para anticipar convergencias entre conceptos científicos y tecnológicos.*
 
-> **Reporte:** [¿Hasta dónde llega la IA en cinco años? Proyección 2030 con evidencia](REPORTE_IA_2030.md)
+## Contenido
+
+| | |
+|---|---|
+| **Dashboard** | [`docs/index.html`](docs/index.html): investigación, resultados y pronósticos en una página. Se publica con GitHub Pages (Settings → Pages → rama `main`, carpeta `/docs`) |
+| **Librería `eca`** | [LIBRERIA.md](LIBRERIA.md): proyectá la adopción de IA en tu organización, compará con tu sector, encontrá implementaciones; conecta con la API de IA de tu organización y funciona como servidor MCP |
+| **Pronóstico 2030** | [REPORTE_IA_2030.md](REPORTE_IA_2030.md): IA en la investigación por disciplina, con backtests |
+| **Implementaciones** | [IMPLEMENTACIONES_IA.md](IMPLEMENTACIONES_IA.md): catálogo por industria (maduras, oportunidades, tempranas) |
+| **GitHub** | [RESULTADOS_GITHUB.md](RESULTADOS_GITHUB.md) y [RESULTADOS_LIBRERIAS.md](RESULTADOS_LIBRERIAS.md): qué IA se construye en cada industria |
+| **Pruebas negativas** | [RESULTADOS_USO_EMPRESAS.md](RESULTADOS_USO_EMPRESAS.md): la investigación no anticipa la adopción empresarial |
+
+```bash
+pip install -e ".[mcp]"        # librería eca + servidor MCP
+pytest -q tests                # tests
+python -m tjepa.construir_dashboard   # regenera docs/index.html
+```
+
+El resto de este README documenta el modelo H-JEPA (paquete `tjepa`, requiere `pip install -e ".[investigacion]"`).
 
 Prototipo **no generativo** para predecir qué conceptos científicos o tecnológicos
 se van a conectar en los próximos cinco años (el análogo de "imprenta → impresión 3D").

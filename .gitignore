@@ -3,3 +3,5 @@ __pycache__/
 *.pyc
 *.log
 data/github/prs_light.parquet
+.pytest_cache/
+*.egg-info/

@@ -1,0 +1,4 @@
+Clasificación automática de facturas y conciliación bancaria del área contable
+Chatbot para responder consultas de clientes sobre el estado de sus pedidos en la tienda online
+Pronóstico de demanda para el depósito y la flota de distribución (supply chain)
+Revisión de contratos de proveedores por el equipo legal con búsqueda en documentos

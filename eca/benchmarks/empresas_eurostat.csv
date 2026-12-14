@@ -1,0 +1,3326 @@
+pais,nace,sector,anio,pct_empresas_ia
+AL,C10-S951_X_K,Total (sin finanzas),2021,3.67
+AL,C10-S951_X_K,Total (sin finanzas),2024,8.91
+AL,C10-S951_X_K,Total (sin finanzas),2025,8.99
+AL,F,Construcción,2024,5.3
+AL,F,Construcción,2025,2.74
+AL,H,Transporte y almacenamiento,2024,10.39
+AL,H,Transporte y almacenamiento,2025,8.98
+AL,L68,Inmobiliario,2024,11.09
+AL,L68,Inmobiliario,2025,21.28
+AT,C10-C12,"Alimentos, bebidas y tabaco",2021,5.51
+AT,C10-C12,"Alimentos, bebidas y tabaco",2023,7.02
+AT,C10-C12,"Alimentos, bebidas y tabaco",2024,13.48
+AT,C10-C12,"Alimentos, bebidas y tabaco",2025,22.65
+AT,C10-S951_X_K,Total (sin finanzas),2021,8.83
+AT,C10-S951_X_K,Total (sin finanzas),2023,10.79
+AT,C10-S951_X_K,Total (sin finanzas),2024,20.27
+AT,C10-S951_X_K,Total (sin finanzas),2025,29.95
+AT,C13-C15,Textil y confección,2021,2.01
+AT,C13-C15,Textil y confección,2023,9.11
+AT,C16-C18,"Madera, papel e imprenta",2021,3.54
+AT,C16-C18,"Madera, papel e imprenta",2023,12.32
+AT,C16-C18,"Madera, papel e imprenta",2024,14.24
+AT,C16-C18,"Madera, papel e imprenta",2025,27.16
+AT,C20,Química,2021,8.93
+AT,C20,Química,2023,15.43
+AT,C22_C23,"Caucho, plástico y minerales",2021,9.52
+AT,C22_C23,"Caucho, plástico y minerales",2023,8.6
+AT,C22_C23,"Caucho, plástico y minerales",2024,13.57
+AT,C22_C23,"Caucho, plástico y minerales",2025,23.77
+AT,C24_C25,Metales,2021,12.8
+AT,C24_C25,Metales,2023,13.54
+AT,C24_C25,Metales,2024,19.9
+AT,C24_C25,Metales,2025,29.62
+AT,C26,Electrónica,2023,35.35
+AT,C26,Electrónica,2024,43.82
+AT,C27_C28,Maquinaria y equipos eléctricos,2021,18.96
+AT,C27_C28,Maquinaria y equipos eléctricos,2023,21.66
+AT,C27_C28,Maquinaria y equipos eléctricos,2024,35.02
+AT,C27_C28,Maquinaria y equipos eléctricos,2025,46.14
+AT,C29_C30,Vehículos y transporte,2021,11.25
+AT,C29_C30,Vehículos y transporte,2023,16.85
+AT,C31-C33,Muebles y reparación,2021,5.8
+AT,C31-C33,Muebles y reparación,2023,7.37
+AT,C31-C33,Muebles y reparación,2024,28.32
+AT,C31-C33,Muebles y reparación,2025,34.86
+AT,D35,Energía,2023,29.51
+AT,E,Agua y residuos,2021,5.33
+AT,E,Agua y residuos,2023,7.16
+AT,E,Agua y residuos,2024,17.77
+AT,F,Construcción,2021,3.12
+AT,F,Construcción,2023,4.28
+AT,F,Construcción,2024,7.35
+AT,F,Construcción,2025,14.89
+AT,G45,Comercio automotor,2021,4.73
+AT,G45,Comercio automotor,2023,7.11
+AT,G45,Comercio automotor,2024,12.31
+AT,G45,Comercio automotor,2025,16.2
+AT,G46,Comercio mayorista,2021,9.35
+AT,G46,Comercio mayorista,2023,12.73
+AT,G46,Comercio mayorista,2024,20.75
+AT,G46,Comercio mayorista,2025,38.17
+AT,G47,Comercio minorista,2021,5.7
+AT,G47,Comercio minorista,2023,5.09
+AT,G47,Comercio minorista,2024,12.61
+AT,G47,Comercio minorista,2025,20.86
+AT,H,Transporte y almacenamiento,2021,6.98
+AT,H,Transporte y almacenamiento,2023,8.31
+AT,H,Transporte y almacenamiento,2024,13.48
+AT,H,Transporte y almacenamiento,2025,19.37
+AT,I55,Alojamiento,2021,3.52
+AT,I55,Alojamiento,2023,6.61
+AT,I55,Alojamiento,2024,29.35
+AT,I55,Alojamiento,2025,34.11
+AT,J58-J60,Edición y medios,2021,3.3
+AT,J62_J63,Programación y servicios de información,2023,39.97
+AT,J62_J63,Programación y servicios de información,2024,62.84
+AT,J62_J63,Programación y servicios de información,2025,83.85
+AT,L68,Inmobiliario,2021,5.51
+AT,L68,Inmobiliario,2023,10.02
+AT,L68,Inmobiliario,2024,24.54
+AT,M69-M71,"Legal, contable, consultoría e ingeniería",2021,21.4
+AT,M69-M71,"Legal, contable, consultoría e ingeniería",2023,24.47
+AT,M69-M71,"Legal, contable, consultoría e ingeniería",2024,34.0
+AT,M69-M71,"Legal, contable, consultoría e ingeniería",2025,50.63
+AT,N77-N82_X_N79,Servicios administrativos y de apoyo,2021,5.67
+AT,N77-N82_X_N79,Servicios administrativos y de apoyo,2023,6.65
+AT,N77-N82_X_N79,Servicios administrativos y de apoyo,2024,17.87
+AT,N77-N82_X_N79,Servicios administrativos y de apoyo,2025,23.77
+BA,C10-S951_X_K,Total (sin finanzas),2021,2.07
+BA,C10-S951_X_K,Total (sin finanzas),2023,5.34
+BA,C10-S951_X_K,Total (sin finanzas),2024,6.36
+BA,C10-S951_X_K,Total (sin finanzas),2025,10.78
+BA,C13-C15,Textil y confección,2023,2.35
+BA,C19,Refinación de petróleo,2021,0.0
+BA,C19,Refinación de petróleo,2023,0.0
+BA,C19,Refinación de petróleo,2024,0.0
+BA,C21,Farmacéutica,2021,0.0
+BA,C21,Farmacéutica,2023,0.0
+BA,C21,Farmacéutica,2024,0.0
+BA,C26,Electrónica,2023,0.0
+BA,C26,Electrónica,2024,0.0
+BA,C26,Electrónica,2025,23.68
+BA,C27_C28,Maquinaria y equipos eléctricos,2021,4.44
+BA,C27_C28,Maquinaria y equipos eléctricos,2024,13.23
+BA,C27_C28,Maquinaria y equipos eléctricos,2025,11.88
+BA,D35,Energía,2024,0.0
+BA,E,Agua y residuos,2021,0.0
+BA,E,Agua y residuos,2024,0.0
+BA,G45,Comercio automotor,2021,0.0
+BA,G46,Comercio mayorista,2025,12.61
+BA,J58-J60,Edición y medios,2025,31.05
+BA,J61,Telecomunicaciones,2021,0.0
+BA,J61,Telecomunicaciones,2023,25.86
+BA,J61,Telecomunicaciones,2024,35.19
+BA,J61,Telecomunicaciones,2025,18.1
+BA,J62_J63,Programación y servicios de información,2025,44.35
+BA,L68,Inmobiliario,2021,0.0
+BA,M72,Investigación y desarrollo,2021,0.0
+BA,M72,Investigación y desarrollo,2025,37.5
+BA,N79,Agencias de viajes,2021,0.0
+BE,C10-C12,"Alimentos, bebidas y tabaco",2021,8.91
+BE,C10-C12,"Alimentos, bebidas y tabaco",2023,9.71
+BE,C10-C12,"Alimentos, bebidas y tabaco",2024,18.73
+BE,C10-S951_X_K,Total (sin finanzas),2021,10.32
+BE,C10-S951_X_K,Total (sin finanzas),2023,13.81
+BE,C10-S951_X_K,Total (sin finanzas),2024,24.71
+BE,C10-S951_X_K,Total (sin finanzas),2025,34.54
+BE,C13-C15,Textil y confección,2021,5.48
+BE,C19,Refinación de petróleo,2024,83.33
+BE,C19,Refinación de petróleo,2025,100.0
+BE,C21,Farmacéutica,2021,15.92
+BE,C21,Farmacéutica,2023,17.52
+BE,C21,Farmacéutica,2024,27.23
+BE,C21,Farmacéutica,2025,48.47
+BE,C22_C23,"Caucho, plástico y minerales",2021,3.03
+BE,C22_C23,"Caucho, plástico y minerales",2023,12.11
+BE,C24_C25,Metales,2021,3.08
+BE,C24_C25,Metales,2023,7.05
+BE,C26,Electrónica,2021,17.67
+BE,C29_C30,Vehículos y transporte,2021,9.55
+BE,D35,Energía,2025,90.48
+BE,E,Agua y residuos,2021,8.83
+BE,F,Construcción,2021,8.3
+BE,F,Construcción,2023,5.17
+BE,F,Construcción,2024,11.08
+BE,F,Construcción,2025,20.25
+BE,G45,Comercio automotor,2021,6.37
+BE,G45,Comercio automotor,2023,3.98
+BE,G45,Comercio automotor,2024,12.1
+BE,G46,Comercio mayorista,2021,10.33
+BE,G46,Comercio mayorista,2023,13.98
+BE,G46,Comercio mayorista,2024,28.98
+BE,G46,Comercio mayorista,2025,41.11
+BE,G47,Comercio minorista,2021,6.0
+BE,G47,Comercio minorista,2023,7.7
+BE,G47,Comercio minorista,2024,17.69
+BE,G47,Comercio minorista,2025,24.49
+BE,H,Transporte y almacenamiento,2021,5.69
+BE,H,Transporte y almacenamiento,2023,14.94
+BE,H,Transporte y almacenamiento,2024,23.03
+BE,H,Transporte y almacenamiento,2025,22.36
+BE,I55,Alojamiento,2021,7.1
+BE,I55,Alojamiento,2023,10.91
+BE,L68,Inmobiliario,2021,3.3
+BE,L68,Inmobiliario,2023,4.52
+BE,M69-M71,"Legal, contable, consultoría e ingeniería",2021,22.63
+BE,M69-M71,"Legal, contable, consultoría e ingeniería",2023,23.01
+BE,M69-M71,"Legal, contable, consultoría e ingeniería",2024,41.04
+BE,M72,Investigación y desarrollo,2024,62.65
+BE,M73-M75,"Publicidad, estudios de mercado y veterinaria",2021,5.58
+BE,N77-N82_X_N79,Servicios administrativos y de apoyo,2021,8.54
+BE,N77-N82_X_N79,Servicios administrativos y de apoyo,2023,11.06
+BE,N77-N82_X_N79,Servicios administrativos y de apoyo,2024,20.48
+BE,N77-N82_X_N79,Servicios administrativos y de apoyo,2025,29.26
+BE,N79,Agencias de viajes,2023,10.34
+BG,C10-C12,"Alimentos, bebidas y tabaco",2021,1.41
+BG,C10-C12,"Alimentos, bebidas y tabaco",2023,1.42
+BG,C10-C12,"Alimentos, bebidas y tabaco",2024,1.76
+BG,C10-C12,"Alimentos, bebidas y tabaco",2025,4.72
+BG,C10-S951_X_K,Total (sin finanzas),2021,3.29
+BG,C10-S951_X_K,Total (sin finanzas),2023,3.62
+BG,C10-S951_X_K,Total (sin finanzas),2024,6.47
+BG,C10-S951_X_K,Total (sin finanzas),2025,8.55
+BG,C13-C15,Textil y confección,2021,1.21
+BG,C13-C15,Textil y confección,2024,4.04
+BG,C13-C15,Textil y confección,2025,4.53
+BG,C16-C18,"Madera, papel e imprenta",2024,4.51
+BG,C16-C18,"Madera, papel e imprenta",2025,4.17
+BG,C19,Refinación de petróleo,2021,0.0
+BG,C20,Química,2025,12.9
+BG,C21,Farmacéutica,2021,0.0
+BG,C22_C23,"Caucho, plástico y minerales",2021,3.88
+BG,C22_C23,"Caucho, plástico y minerales",2023,5.43
+BG,C22_C23,"Caucho, plástico y minerales",2024,8.89
+BG,C22_C23,"Caucho, plástico y minerales",2025,4.25
+BG,C24_C25,Metales,2021,3.83
+BG,C24_C25,Metales,2023,2.82
+BG,C24_C25,Metales,2024,4.45
+BG,C24_C25,Metales,2025,5.94
+BG,C26,Electrónica,2025,8.87
+BG,C27_C28,Maquinaria y equipos eléctricos,2021,4.87
+BG,C27_C28,Maquinaria y equipos eléctricos,2023,6.07
+BG,C27_C28,Maquinaria y equipos eléctricos,2024,5.09
+BG,C27_C28,Maquinaria y equipos eléctricos,2025,5.55
+BG,C29_C30,Vehículos y transporte,2023,14.98
+BG,C29_C30,Vehículos y transporte,2024,16.45
+BG,C29_C30,Vehículos y transporte,2025,18.36
+BG,C31-C33,Muebles y reparación,2021,4.07
+BG,C31-C33,Muebles y reparación,2025,4.01
+BG,D35,Energía,2024,14.35
+BG,D35,Energía,2025,5.61
+BG,E,Agua y residuos,2024,0.0
+BG,F,Construcción,2021,1.47
+BG,F,Construcción,2024,1.6
+BG,F,Construcción,2025,2.99
+BG,G45,Comercio automotor,2025,6.76
+BG,G46,Comercio mayorista,2021,2.87
+BG,G46,Comercio mayorista,2023,2.33
+BG,G46,Comercio mayorista,2024,7.97
+BG,G46,Comercio mayorista,2025,8.88
+BG,G47,Comercio minorista,2021,1.83
+BG,G47,Comercio minorista,2023,2.4
+BG,G47,Comercio minorista,2024,5.07
+BG,G47,Comercio minorista,2025,6.0
+BG,H,Transporte y almacenamiento,2021,1.92
+BG,H,Transporte y almacenamiento,2023,1.9
+BG,H,Transporte y almacenamiento,2024,4.4
+BG,H,Transporte y almacenamiento,2025,5.71
+BG,I55,Alojamiento,2024,6.08
+BG,I55,Alojamiento,2025,7.83
+BG,J58-J60,Edición y medios,2023,24.16
+BG,J58-J60,Edición y medios,2024,27.2
+BG,J58-J60,Edición y medios,2025,41.79
+BG,J61,Telecomunicaciones,2025,9.24
+BG,J62_J63,Programación y servicios de información,2021,25.13
+BG,J62_J63,Programación y servicios de información,2023,22.75
+BG,J62_J63,Programación y servicios de información,2024,37.36
+BG,J62_J63,Programación y servicios de información,2025,44.67
+BG,L68,Inmobiliario,2023,0.0
+BG,L68,Inmobiliario,2025,10.58
+BG,M69-M71,"Legal, contable, consultoría e ingeniería",2023,8.51
+BG,M69-M71,"Legal, contable, consultoría e ingeniería",2024,13.62
+BG,M69-M71,"Legal, contable, consultoría e ingeniería",2025,26.12
+BG,M72,Investigación y desarrollo,2024,21.18
+BG,M72,Investigación y desarrollo,2025,22.71
+BG,M73-M75,"Publicidad, estudios de mercado y veterinaria",2021,7.71
+BG,M73-M75,"Publicidad, estudios de mercado y veterinaria",2023,9.8
+BG,M73-M75,"Publicidad, estudios de mercado y veterinaria",2024,14.32
+BG,M73-M75,"Publicidad, estudios de mercado y veterinaria",2025,27.26
+BG,N77-N82_X_N79,Servicios administrativos y de apoyo,2021,2.62
+BG,N77-N82_X_N79,Servicios administrativos y de apoyo,2023,5.82
+BG,N77-N82_X_N79,Servicios administrativos y de apoyo,2024,3.76
+BG,N77-N82_X_N79,Servicios administrativos y de apoyo,2025,7.75
+CY,C10-C12,"Alimentos, bebidas y tabaco",2021,1.1
+CY,C10-C12,"Alimentos, bebidas y tabaco",2023,4.0
+CY,C10-C12,"Alimentos, bebidas y tabaco",2024,1.52
+CY,C10-C12,"Alimentos, bebidas y tabaco",2025,3.61
+CY,C10-S951_X_K,Total (sin finanzas),2021,2.59
+CY,C10-S951_X_K,Total (sin finanzas),2023,4.67
+CY,C10-S951_X_K,Total (sin finanzas),2024,7.9
+CY,C10-S951_X_K,Total (sin finanzas),2025,9.27
+CY,C13-C15,Textil y confección,2021,0.0
+CY,C13-C15,Textil y confección,2023,0.0
+CY,C13-C15,Textil y confección,2024,0.0
+CY,C13-C15,Textil y confección,2025,0.0
+CY,C16-C18,"Madera, papel e imprenta",2021,2.97
+CY,C16-C18,"Madera, papel e imprenta",2023,0.0
+CY,C16-C18,"Madera, papel e imprenta",2024,1.51
+CY,C16-C18,"Madera, papel e imprenta",2025,1.62
+CY,C20,Química,2021,6.85
+CY,C20,Química,2023,8.13
+CY,C20,Química,2024,0.0
+CY,C20,Química,2025,0.0
+CY,C21,Farmacéutica,2021,0.0
+CY,C21,Farmacéutica,2023,15.28
+CY,C21,Farmacéutica,2024,0.0
+CY,C21,Farmacéutica,2025,51.24
+CY,C22_C23,"Caucho, plástico y minerales",2021,2.07
+CY,C22_C23,"Caucho, plástico y minerales",2023,5.37
+CY,C22_C23,"Caucho, plástico y minerales",2024,5.11
+CY,C22_C23,"Caucho, plástico y minerales",2025,2.04
+CY,C24_C25,Metales,2021,0.97
+CY,C24_C25,Metales,2023,5.48
+CY,C24_C25,Metales,2024,3.31
+CY,C24_C25,Metales,2025,2.07
+CY,C27_C28,Maquinaria y equipos eléctricos,2021,4.27
+CY,C27_C28,Maquinaria y equipos eléctricos,2023,0.0
+CY,C27_C28,Maquinaria y equipos eléctricos,2024,3.23
+CY,C27_C28,Maquinaria y equipos eléctricos,2025,3.25
+CY,C29_C30,Vehículos y transporte,2021,0.0
+CY,C29_C30,Vehículos y transporte,2023,0.0
+CY,C29_C30,Vehículos y transporte,2024,0.0
+CY,C29_C30,Vehículos y transporte,2025,18.44
+CY,C31-C33,Muebles y reparación,2021,3.57
+CY,C31-C33,Muebles y reparación,2023,2.68
+CY,C31-C33,Muebles y reparación,2024,7.62
+CY,C31-C33,Muebles y reparación,2025,11.65
+CY,D35,Energía,2021,0.0
+CY,D35,Energía,2024,100.0
+CY,E,Agua y residuos,2021,0.0
+CY,E,Agua y residuos,2023,2.24
+CY,E,Agua y residuos,2024,0.0
+CY,E,Agua y residuos,2025,3.94
+CY,F,Construcción,2021,0.21
+CY,F,Construcción,2023,1.31
+CY,F,Construcción,2024,2.39
+CY,F,Construcción,2025,4.31
+CY,G45,Comercio automotor,2021,0.0
+CY,G45,Comercio automotor,2023,0.0
+CY,G45,Comercio automotor,2024,1.15
+CY,G45,Comercio automotor,2025,1.35
+CY,G46,Comercio mayorista,2021,1.27
+CY,G46,Comercio mayorista,2023,1.69
+CY,G46,Comercio mayorista,2024,4.41
+CY,G46,Comercio mayorista,2025,5.23
+CY,G47,Comercio minorista,2021,0.95
+CY,G47,Comercio minorista,2023,2.99
+CY,G47,Comercio minorista,2024,4.27
+CY,G47,Comercio minorista,2025,3.92
+CY,H,Transporte y almacenamiento,2021,7.14
+CY,H,Transporte y almacenamiento,2023,7.01
+CY,H,Transporte y almacenamiento,2024,7.28
+CY,H,Transporte y almacenamiento,2025,5.52
+CY,I55,Alojamiento,2021,1.54
+CY,I55,Alojamiento,2023,3.92
+CY,I55,Alojamiento,2024,10.36
+CY,I55,Alojamiento,2025,12.46
+CY,J58-J60,Edición y medios,2021,1.48
+CY,J58-J60,Edición y medios,2023,14.87
+CY,J58-J60,Edición y medios,2024,28.07
+CY,J58-J60,Edición y medios,2025,39.64
+CY,J61,Telecomunicaciones,2021,16.89
+CY,J61,Telecomunicaciones,2023,9.95
+CY,J61,Telecomunicaciones,2024,30.85
+CY,J61,Telecomunicaciones,2025,20.39
+CY,J62_J63,Programación y servicios de información,2021,29.15
+CY,J62_J63,Programación y servicios de información,2023,31.66
+CY,J62_J63,Programación y servicios de información,2024,46.51
+CY,J62_J63,Programación y servicios de información,2025,51.41
+CY,L68,Inmobiliario,2021,0.0
+CY,L68,Inmobiliario,2023,3.91
+CY,L68,Inmobiliario,2024,4.2
+CY,L68,Inmobiliario,2025,8.95
+CY,M69-M71,"Legal, contable, consultoría e ingeniería",2021,3.22
+CY,M69-M71,"Legal, contable, consultoría e ingeniería",2023,6.08
+CY,M69-M71,"Legal, contable, consultoría e ingeniería",2024,10.89
+CY,M69-M71,"Legal, contable, consultoría e ingeniería",2025,11.71
+CY,M72,Investigación y desarrollo,2021,50.0
+CY,M72,Investigación y desarrollo,2023,0.0
+CY,M72,Investigación y desarrollo,2024,86.71
+CY,M72,Investigación y desarrollo,2025,59.56
+CY,M73-M75,"Publicidad, estudios de mercado y veterinaria",2021,9.09
+CY,M73-M75,"Publicidad, estudios de mercado y veterinaria",2023,18.92
+CY,M73-M75,"Publicidad, estudios de mercado y veterinaria",2024,29.73
+CY,M73-M75,"Publicidad, estudios de mercado y veterinaria",2025,23.37
+CY,N77-N82_X_N79,Servicios administrativos y de apoyo,2021,3.94
+CY,N77-N82_X_N79,Servicios administrativos y de apoyo,2023,9.73
+CY,N77-N82_X_N79,Servicios administrativos y de apoyo,2024,8.56
+CY,N77-N82_X_N79,Servicios administrativos y de apoyo,2025,10.68
+CY,N79,Agencias de viajes,2021,0.0
+CY,N79,Agencias de viajes,2023,4.91
+CY,N79,Agencias de viajes,2024,14.3
+CY,N79,Agencias de viajes,2025,12.6
+CZ,C10-C12,"Alimentos, bebidas y tabaco",2021,3.75
+CZ,C10-C12,"Alimentos, bebidas y tabaco",2023,5.42
+CZ,C10-C12,"Alimentos, bebidas y tabaco",2024,5.44
+CZ,C10-C12,"Alimentos, bebidas y tabaco",2025,10.78
+CZ,C10-S951_X_K,Total (sin finanzas),2021,4.46
+CZ,C10-S951_X_K,Total (sin finanzas),2023,5.9
+CZ,C10-S951_X_K,Total (sin finanzas),2024,11.26
+CZ,C10-S951_X_K,Total (sin finanzas),2025,17.6
+CZ,C13-C15,Textil y confección,2021,0.99
+CZ,C13-C15,Textil y confección,2023,4.63
+CZ,C13-C15,Textil y confección,2024,5.17
+CZ,C13-C15,Textil y confección,2025,15.02
+CZ,C16-C18,"Madera, papel e imprenta",2021,2.99
+CZ,C16-C18,"Madera, papel e imprenta",2023,3.57
+CZ,C16-C18,"Madera, papel e imprenta",2024,6.75
+CZ,C16-C18,"Madera, papel e imprenta",2025,13.12
+CZ,C19,Refinación de petróleo,2021,0.0
+CZ,C20,Química,2021,5.97
+CZ,C20,Química,2023,14.01
+CZ,C20,Química,2024,18.64
+CZ,C20,Química,2025,20.33
+CZ,C21,Farmacéutica,2021,1.75
+CZ,C21,Farmacéutica,2023,11.81
+CZ,C21,Farmacéutica,2024,21.04
+CZ,C21,Farmacéutica,2025,33.77
+CZ,C22_C23,"Caucho, plástico y minerales",2021,5.63
+CZ,C22_C23,"Caucho, plástico y minerales",2023,8.18
+CZ,C22_C23,"Caucho, plástico y minerales",2024,12.82
+CZ,C22_C23,"Caucho, plástico y minerales",2025,18.89
+CZ,C24_C25,Metales,2021,2.71
+CZ,C24_C25,Metales,2023,3.79
+CZ,C24_C25,Metales,2024,4.95
+CZ,C24_C25,Metales,2025,12.16
+CZ,C26,Electrónica,2021,9.68
+CZ,C26,Electrónica,2023,11.28
+CZ,C26,Electrónica,2024,17.82
+CZ,C26,Electrónica,2025,29.97
+CZ,C27_C28,Maquinaria y equipos eléctricos,2021,4.42
+CZ,C27_C28,Maquinaria y equipos eléctricos,2023,7.46
+CZ,C27_C28,Maquinaria y equipos eléctricos,2024,15.04
+CZ,C27_C28,Maquinaria y equipos eléctricos,2025,21.62
+CZ,C29_C30,Vehículos y transporte,2021,12.46
+CZ,C29_C30,Vehículos y transporte,2023,12.16
+CZ,C29_C30,Vehículos y transporte,2024,17.72
+CZ,C29_C30,Vehículos y transporte,2025,28.21
+CZ,C31-C33,Muebles y reparación,2021,3.62
+CZ,C31-C33,Muebles y reparación,2023,4.45
+CZ,C31-C33,Muebles y reparación,2024,9.72
+CZ,C31-C33,Muebles y reparación,2025,17.93
+CZ,D35,Energía,2021,6.59
+CZ,D35,Energía,2023,7.78
+CZ,D35,Energía,2024,10.79
+CZ,D35,Energía,2025,12.97
+CZ,E,Agua y residuos,2021,2.87
+CZ,E,Agua y residuos,2023,3.98
+CZ,E,Agua y residuos,2024,4.12
+CZ,E,Agua y residuos,2025,11.56
+CZ,F,Construcción,2021,0.35
+CZ,F,Construcción,2023,1.34
+CZ,F,Construcción,2024,2.35
+CZ,F,Construcción,2025,7.84
+CZ,G45,Comercio automotor,2021,3.91
+CZ,G45,Comercio automotor,2023,3.46
+CZ,G45,Comercio automotor,2024,10.34
+CZ,G45,Comercio automotor,2025,12.2
+CZ,G46,Comercio mayorista,2021,4.12
+CZ,G46,Comercio mayorista,2023,5.05
+CZ,G46,Comercio mayorista,2024,14.09
+CZ,G46,Comercio mayorista,2025,24.16
+CZ,G47,Comercio minorista,2021,4.5
+CZ,G47,Comercio minorista,2023,6.14
+CZ,G47,Comercio minorista,2024,11.57
+CZ,G47,Comercio minorista,2025,14.36
+CZ,H,Transporte y almacenamiento,2021,3.34
+CZ,H,Transporte y almacenamiento,2023,4.42
+CZ,H,Transporte y almacenamiento,2024,5.65
+CZ,H,Transporte y almacenamiento,2025,6.06
+CZ,I55,Alojamiento,2021,1.89
+CZ,I55,Alojamiento,2023,3.27
+CZ,I55,Alojamiento,2024,5.82
+CZ,I55,Alojamiento,2025,17.82
+CZ,J58-J60,Edición y medios,2021,13.55
+CZ,J58-J60,Edición y medios,2023,13.06
+CZ,J58-J60,Edición y medios,2024,38.08
+CZ,J58-J60,Edición y medios,2025,53.08
+CZ,J61,Telecomunicaciones,2021,11.37
+CZ,J61,Telecomunicaciones,2023,9.83
+CZ,J61,Telecomunicaciones,2024,21.98
+CZ,J61,Telecomunicaciones,2025,37.82
+CZ,J62_J63,Programación y servicios de información,2021,23.68
+CZ,J62_J63,Programación y servicios de información,2023,28.28
+CZ,J62_J63,Programación y servicios de información,2024,50.37
+CZ,J62_J63,Programación y servicios de información,2025,64.08
+CZ,L68,Inmobiliario,2021,4.51
+CZ,L68,Inmobiliario,2023,4.92
+CZ,L68,Inmobiliario,2024,13.74
+CZ,L68,Inmobiliario,2025,15.86
+CZ,M69-M71,"Legal, contable, consultoría e ingeniería",2021,10.55
+CZ,M69-M71,"Legal, contable, consultoría e ingeniería",2023,10.11
+CZ,M69-M71,"Legal, contable, consultoría e ingeniería",2024,19.93
+CZ,M69-M71,"Legal, contable, consultoría e ingeniería",2025,32.09
+CZ,M72,Investigación y desarrollo,2021,12.82
+CZ,M72,Investigación y desarrollo,2023,20.77
+CZ,M72,Investigación y desarrollo,2024,32.88
+CZ,M72,Investigación y desarrollo,2025,44.48
+CZ,M73-M75,"Publicidad, estudios de mercado y veterinaria",2021,5.54
+CZ,M73-M75,"Publicidad, estudios de mercado y veterinaria",2023,5.56
+CZ,M73-M75,"Publicidad, estudios de mercado y veterinaria",2024,26.18
+CZ,M73-M75,"Publicidad, estudios de mercado y veterinaria",2025,34.62
+CZ,N77-N82_X_N79,Servicios administrativos y de apoyo,2021,2.78
+CZ,N77-N82_X_N79,Servicios administrativos y de apoyo,2023,5.29
+CZ,N77-N82_X_N79,Servicios administrativos y de apoyo,2024,8.69
+CZ,N77-N82_X_N79,Servicios administrativos y de apoyo,2025,11.79
+CZ,N79,Agencias de viajes,2021,7.9
+CZ,N79,Agencias de viajes,2023,8.72
+CZ,N79,Agencias de viajes,2024,25.7
+CZ,N79,Agencias de viajes,2025,40.11
+DE,C10-C12,"Alimentos, bebidas y tabaco",2021,5.26
+DE,C10-C12,"Alimentos, bebidas y tabaco",2023,6.89
+DE,C10-C12,"Alimentos, bebidas y tabaco",2024,9.25
+DE,C10-C12,"Alimentos, bebidas y tabaco",2025,15.1
+DE,C10-S951_X_K,Total (sin finanzas),2021,10.56
+DE,C10-S951_X_K,Total (sin finanzas),2023,11.55
+DE,C10-S951_X_K,Total (sin finanzas),2024,19.75
+DE,C10-S951_X_K,Total (sin finanzas),2025,25.97
+DE,C13-C15,Textil y confección,2021,6.8
+DE,C13-C15,Textil y confección,2023,7.61
+DE,C13-C15,Textil y confección,2024,15.67
+DE,C13-C15,Textil y confección,2025,22.6
+DE,C16-C18,"Madera, papel e imprenta",2021,8.86
+DE,C16-C18,"Madera, papel e imprenta",2023,6.05
+DE,C16-C18,"Madera, papel e imprenta",2024,15.8
+DE,C16-C18,"Madera, papel e imprenta",2025,27.38
+DE,C19,Refinación de petróleo,2021,55.26
+DE,C19,Refinación de petróleo,2024,40.35
+DE,C19,Refinación de petróleo,2025,45.65
+DE,C20,Química,2021,13.94
+DE,C20,Química,2023,15.45
+DE,C20,Química,2024,23.02
+DE,C20,Química,2025,34.14
+DE,C21,Farmacéutica,2021,16.84
+DE,C21,Farmacéutica,2023,14.43
+DE,C21,Farmacéutica,2024,38.25
+DE,C22_C23,"Caucho, plástico y minerales",2021,8.45
+DE,C22_C23,"Caucho, plástico y minerales",2023,10.53
+DE,C22_C23,"Caucho, plástico y minerales",2024,18.98
+DE,C22_C23,"Caucho, plástico y minerales",2025,22.05
+DE,C24_C25,Metales,2021,6.58
+DE,C24_C25,Metales,2023,8.49
+DE,C24_C25,Metales,2024,12.69
+DE,C24_C25,Metales,2025,21.54
+DE,C26,Electrónica,2021,18.11
+DE,C26,Electrónica,2023,19.65
+DE,C26,Electrónica,2024,28.73
+DE,C26,Electrónica,2025,42.49
+DE,C27_C28,Maquinaria y equipos eléctricos,2021,15.61
+DE,C27_C28,Maquinaria y equipos eléctricos,2023,11.33
+DE,C27_C28,Maquinaria y equipos eléctricos,2024,20.05
+DE,C27_C28,Maquinaria y equipos eléctricos,2025,30.77
+DE,C29_C30,Vehículos y transporte,2021,17.7
+DE,C29_C30,Vehículos y transporte,2023,16.18
+DE,C29_C30,Vehículos y transporte,2024,20.85
+DE,C29_C30,Vehículos y transporte,2025,30.92
+DE,C31-C33,Muebles y reparación,2021,6.05
+DE,C31-C33,Muebles y reparación,2023,6.48
+DE,C31-C33,Muebles y reparación,2024,15.68
+DE,C31-C33,Muebles y reparación,2025,22.94
+DE,D35,Energía,2021,24.08
+DE,D35,Energía,2023,22.65
+DE,D35,Energía,2024,32.15
+DE,D35,Energía,2025,37.38
+DE,E,Agua y residuos,2021,7.2
+DE,E,Agua y residuos,2023,8.08
+DE,E,Agua y residuos,2024,11.53
+DE,E,Agua y residuos,2025,16.88
+DE,F,Construcción,2021,8.29
+DE,F,Construcción,2023,4.48
+DE,F,Construcción,2024,10.01
+DE,F,Construcción,2025,14.28
+DE,G45,Comercio automotor,2021,7.8
+DE,G45,Comercio automotor,2023,5.89
+DE,G45,Comercio automotor,2024,10.71
+DE,G45,Comercio automotor,2025,18.28
+DE,G46,Comercio mayorista,2021,6.96
+DE,G46,Comercio mayorista,2023,13.04
+DE,G46,Comercio mayorista,2024,21.67
+DE,G46,Comercio mayorista,2025,32.36
+DE,G47,Comercio minorista,2021,8.7
+DE,G47,Comercio minorista,2023,9.23
+DE,G47,Comercio minorista,2024,14.46
+DE,G47,Comercio minorista,2025,23.42
+DE,H,Transporte y almacenamiento,2021,6.14
+DE,H,Transporte y almacenamiento,2023,7.05
+DE,H,Transporte y almacenamiento,2024,11.48
+DE,H,Transporte y almacenamiento,2025,12.22
+DE,I55,Alojamiento,2021,4.83
+DE,I55,Alojamiento,2023,4.5
+DE,I55,Alojamiento,2024,12.46
+DE,I55,Alojamiento,2025,23.7
+DE,J58-J60,Edición y medios,2021,20.09
+DE,J58-J60,Edición y medios,2023,23.9
+DE,J58-J60,Edición y medios,2024,49.84
+DE,J58-J60,Edición y medios,2025,67.34
+DE,J61,Telecomunicaciones,2021,20.11
+DE,J61,Telecomunicaciones,2023,19.75
+DE,J61,Telecomunicaciones,2024,37.43
+DE,J61,Telecomunicaciones,2025,47.59
+DE,J62_J63,Programación y servicios de información,2021,31.59
+DE,J62_J63,Programación y servicios de información,2023,35.85
+DE,J62_J63,Programación y servicios de información,2024,63.94
+DE,J62_J63,Programación y servicios de información,2025,78.22
+DE,L68,Inmobiliario,2021,11.15
+DE,L68,Inmobiliario,2023,11.4
+DE,L68,Inmobiliario,2024,20.98
+DE,L68,Inmobiliario,2025,29.06
+DE,M69-M71,"Legal, contable, consultoría e ingeniería",2021,27.35
+DE,M69-M71,"Legal, contable, consultoría e ingeniería",2023,26.11
+DE,M69-M71,"Legal, contable, consultoría e ingeniería",2024,40.84
+DE,M69-M71,"Legal, contable, consultoría e ingeniería",2025,46.11
+DE,M72,Investigación y desarrollo,2023,30.65
+DE,M72,Investigación y desarrollo,2024,45.2
+DE,M72,Investigación y desarrollo,2025,59.14
+DE,M73-M75,"Publicidad, estudios de mercado y veterinaria",2021,12.57
+DE,M73-M75,"Publicidad, estudios de mercado y veterinaria",2023,26.4
+DE,M73-M75,"Publicidad, estudios de mercado y veterinaria",2024,49.84
+DE,M73-M75,"Publicidad, estudios de mercado y veterinaria",2025,57.24
+DE,N77-N82_X_N79,Servicios administrativos y de apoyo,2021,6.81
+DE,N77-N82_X_N79,Servicios administrativos y de apoyo,2023,10.74
+DE,N77-N82_X_N79,Servicios administrativos y de apoyo,2024,18.43
+DE,N77-N82_X_N79,Servicios administrativos y de apoyo,2025,21.71
+DE,N79,Agencias de viajes,2021,7.63
+DE,N79,Agencias de viajes,2023,19.07
+DE,N79,Agencias de viajes,2024,32.55
+DE,N79,Agencias de viajes,2025,32.32
+DK,C10-C12,"Alimentos, bebidas y tabaco",2021,19.3
+DK,C10-C12,"Alimentos, bebidas y tabaco",2023,12.51
+DK,C10-C12,"Alimentos, bebidas y tabaco",2024,14.32
+DK,C10-C12,"Alimentos, bebidas y tabaco",2025,26.48
+DK,C10-S951_X_K,Total (sin finanzas),2021,23.89
+DK,C10-S951_X_K,Total (sin finanzas),2023,15.17
+DK,C10-S951_X_K,Total (sin finanzas),2024,27.58
+DK,C10-S951_X_K,Total (sin finanzas),2025,42.03
+DK,C13-C15,Textil y confección,2021,12.12
+DK,C13-C15,Textil y confección,2023,7.93
+DK,C13-C15,Textil y confección,2024,22.97
+DK,C16-C18,"Madera, papel e imprenta",2021,28.41
+DK,C16-C18,"Madera, papel e imprenta",2023,9.6
+DK,C16-C18,"Madera, papel e imprenta",2024,17.75
+DK,C19,Refinación de petróleo,2021,21.03
+DK,C19,Refinación de petróleo,2023,0.0
+DK,C19,Refinación de petróleo,2024,0.0
+DK,C20,Química,2021,35.75
+DK,C20,Química,2023,17.97
+DK,C20,Química,2024,30.69
+DK,C21,Farmacéutica,2021,45.02
+DK,C21,Farmacéutica,2023,18.05
+DK,C21,Farmacéutica,2024,21.95
+DK,C21,Farmacéutica,2025,41.18
+DK,C22_C23,"Caucho, plástico y minerales",2021,26.02
+DK,C22_C23,"Caucho, plástico y minerales",2023,9.49
+DK,C22_C23,"Caucho, plástico y minerales",2024,25.09
+DK,C24_C25,Metales,2021,26.59
+DK,C24_C25,Metales,2023,12.72
+DK,C24_C25,Metales,2024,12.64
+DK,C24_C25,Metales,2025,35.24
+DK,C26,Electrónica,2021,35.27
+DK,C26,Electrónica,2023,18.72
+DK,C26,Electrónica,2024,36.6
+DK,C27_C28,Maquinaria y equipos eléctricos,2021,32.48
+DK,C27_C28,Maquinaria y equipos eléctricos,2023,22.67
+DK,C27_C28,Maquinaria y equipos eléctricos,2024,32.03
+DK,C27_C28,Maquinaria y equipos eléctricos,2025,46.14
+DK,C29_C30,Vehículos y transporte,2021,26.01
+DK,C29_C30,Vehículos y transporte,2023,16.38
+DK,C29_C30,Vehículos y transporte,2024,30.87
+DK,C31-C33,Muebles y reparación,2021,23.88
+DK,C31-C33,Muebles y reparación,2023,12.12
+DK,C31-C33,Muebles y reparación,2024,16.35
+DK,D35,Energía,2021,30.02
+DK,D35,Energía,2023,37.12
+DK,D35,Energía,2024,48.36
+DK,E,Agua y residuos,2021,24.77
+DK,E,Agua y residuos,2023,23.66
+DK,E,Agua y residuos,2024,20.48
+DK,F,Construcción,2021,8.87
+DK,F,Construcción,2023,3.23
+DK,F,Construcción,2024,11.7
+DK,F,Construcción,2025,23.93
+DK,G45,Comercio automotor,2021,16.96
+DK,G45,Comercio automotor,2023,6.71
+DK,G45,Comercio automotor,2024,14.4
+DK,G45,Comercio automotor,2025,33.55
+DK,G46,Comercio mayorista,2021,23.14
+DK,G46,Comercio mayorista,2023,17.02
+DK,G46,Comercio mayorista,2024,35.23
+DK,G46,Comercio mayorista,2025,54.9
+DK,G47,Comercio minorista,2021,20.0
+DK,G47,Comercio minorista,2023,12.45
+DK,G47,Comercio minorista,2024,19.23
+DK,G47,Comercio minorista,2025,32.14
+DK,H,Transporte y almacenamiento,2021,21.28
+DK,H,Transporte y almacenamiento,2023,15.16
+DK,H,Transporte y almacenamiento,2024,21.1
+DK,H,Transporte y almacenamiento,2025,26.9
+DK,I55,Alojamiento,2021,10.13
+DK,I55,Alojamiento,2023,13.32
+DK,I55,Alojamiento,2024,15.95
+DK,J58-J60,Edición y medios,2021,48.57
+DK,J58-J60,Edición y medios,2023,42.17
+DK,J58-J60,Edición y medios,2024,78.47
+DK,J61,Telecomunicaciones,2021,42.63
+DK,J61,Telecomunicaciones,2023,37.81
+DK,J61,Telecomunicaciones,2024,41.58
+DK,J62_J63,Programación y servicios de información,2021,57.72
+DK,J62_J63,Programación y servicios de información,2023,45.41
+DK,J62_J63,Programación y servicios de información,2024,66.89
+DK,J62_J63,Programación y servicios de información,2025,81.26
+DK,L68,Inmobiliario,2021,19.14
+DK,L68,Inmobiliario,2023,13.77
+DK,L68,Inmobiliario,2024,29.41
+DK,M69-M71,"Legal, contable, consultoría e ingeniería",2021,36.54
+DK,M69-M71,"Legal, contable, consultoría e ingeniería",2023,24.66
+DK,M69-M71,"Legal, contable, consultoría e ingeniería",2024,43.9
+DK,M69-M71,"Legal, contable, consultoría e ingeniería",2025,60.7
+DK,M72,Investigación y desarrollo,2021,50.44
+DK,M72,Investigación y desarrollo,2023,39.19
+DK,M72,Investigación y desarrollo,2024,58.73
+DK,M73-M75,"Publicidad, estudios de mercado y veterinaria",2021,41.98
+DK,M73-M75,"Publicidad, estudios de mercado y veterinaria",2023,17.33
+DK,M73-M75,"Publicidad, estudios de mercado y veterinaria",2024,43.68
+DK,N77-N82_X_N79,Servicios administrativos y de apoyo,2021,18.5
+DK,N77-N82_X_N79,Servicios administrativos y de apoyo,2023,8.72
+DK,N77-N82_X_N79,Servicios administrativos y de apoyo,2024,25.64
+DK,N77-N82_X_N79,Servicios administrativos y de apoyo,2025,30.08
+DK,N79,Agencias de viajes,2021,26.4
+DK,N79,Agencias de viajes,2023,19.84
+DK,N79,Agencias de viajes,2024,64.25
+EA,C10-C12,"Alimentos, bebidas y tabaco",2021,5.64
+EA,C10-C12,"Alimentos, bebidas y tabaco",2023,6.05
+EA,C10-C12,"Alimentos, bebidas y tabaco",2024,7.57
+EA,C10-C12,"Alimentos, bebidas y tabaco",2025,14.14
+EA,C10-S951_X_K,Total (sin finanzas),2021,8.36
+EA,C10-S951_X_K,Total (sin finanzas),2023,8.84
+EA,C10-S951_X_K,Total (sin finanzas),2024,14.39
+EA,C10-S951_X_K,Total (sin finanzas),2025,21.37
+EA,C13-C15,Textil y confección,2021,4.5
+EA,C13-C15,Textil y confección,2023,4.91
+EA,C13-C15,Textil y confección,2024,6.8
+EA,C13-C15,Textil y confección,2025,13.77
+EA,C16-C18,"Madera, papel e imprenta",2021,7.57
+EA,C16-C18,"Madera, papel e imprenta",2023,6.13
+EA,C16-C18,"Madera, papel e imprenta",2024,10.98
+EA,C16-C18,"Madera, papel e imprenta",2025,17.83
+EA,C19,Refinación de petróleo,2021,21.79
+EA,C19,Refinación de petróleo,2023,14.41
+EA,C19,Refinación de petróleo,2024,22.62
+EA,C19,Refinación de petróleo,2025,32.34
+EA,C20,Química,2021,10.52
+EA,C20,Química,2023,12.75
+EA,C20,Química,2024,17.44
+EA,C20,Química,2025,30.33
+EA,C21,Farmacéutica,2021,18.24
+EA,C21,Farmacéutica,2023,18.77
+EA,C21,Farmacéutica,2024,29.91
+EA,C21,Farmacéutica,2025,45.5
+EA,C22_C23,"Caucho, plástico y minerales",2021,9.26
+EA,C22_C23,"Caucho, plástico y minerales",2023,8.89
+EA,C22_C23,"Caucho, plástico y minerales",2024,13.44
+EA,C22_C23,"Caucho, plástico y minerales",2025,19.27
+EA,C24_C25,Metales,2021,6.41
+EA,C24_C25,Metales,2023,6.37
+EA,C24_C25,Metales,2024,9.56
+EA,C24_C25,Metales,2025,15.42
+EA,C26,Electrónica,2021,18.08
+EA,C26,Electrónica,2023,18.4
+EA,C26,Electrónica,2024,27.13
+EA,C26,Electrónica,2025,39.77
+EA,C27_C28,Maquinaria y equipos eléctricos,2021,12.57
+EA,C27_C28,Maquinaria y equipos eléctricos,2023,10.54
+EA,C27_C28,Maquinaria y equipos eléctricos,2024,15.9
+EA,C27_C28,Maquinaria y equipos eléctricos,2025,26.95
+EA,C29_C30,Vehículos y transporte,2021,12.08
+EA,C29_C30,Vehículos y transporte,2023,12.35
+EA,C29_C30,Vehículos y transporte,2024,15.18
+EA,C29_C30,Vehículos y transporte,2025,24.92
+EA,C31-C33,Muebles y reparación,2021,5.0
+EA,C31-C33,Muebles y reparación,2023,5.83
+EA,C31-C33,Muebles y reparación,2024,12.85
+EA,C31-C33,Muebles y reparación,2025,19.21
+EA,D35,Energía,2021,21.04
+EA,D35,Energía,2023,20.86
+EA,D35,Energía,2024,29.61
+EA,D35,Energía,2025,37.28
+EA,E,Agua y residuos,2021,7.28
+EA,E,Agua y residuos,2023,6.5
+EA,E,Agua y residuos,2024,9.86
+EA,E,Agua y residuos,2025,14.74
+EA,F,Construcción,2021,5.61
+EA,F,Construcción,2023,3.71
+EA,F,Construcción,2024,6.62
+EA,F,Construcción,2025,12.0
+EA,G45,Comercio automotor,2021,6.2
+EA,G45,Comercio automotor,2023,5.52
+EA,G45,Comercio automotor,2024,8.95
+EA,G45,Comercio automotor,2025,15.35
+EA,G46,Comercio mayorista,2021,7.05
+EA,G46,Comercio mayorista,2023,8.72
+EA,G46,Comercio mayorista,2024,14.9
+EA,G46,Comercio mayorista,2025,24.88
+EA,G47,Comercio minorista,2021,6.35
+EA,G47,Comercio minorista,2023,6.55
+EA,G47,Comercio minorista,2024,12.24
+EA,G47,Comercio minorista,2025,16.91
+EA,H,Transporte y almacenamiento,2021,5.89
+EA,H,Transporte y almacenamiento,2023,6.05
+EA,H,Transporte y almacenamiento,2024,9.08
+EA,H,Transporte y almacenamiento,2025,12.98
+EA,I55,Alojamiento,2021,5.32
+EA,I55,Alojamiento,2023,6.78
+EA,I55,Alojamiento,2024,13.21
+EA,I55,Alojamiento,2025,22.2
+EA,J58-J60,Edición y medios,2021,17.66
+EA,J58-J60,Edición y medios,2023,21.42
+EA,J58-J60,Edición y medios,2024,40.09
+EA,J58-J60,Edición y medios,2025,57.02
+EA,J61,Telecomunicaciones,2021,23.39
+EA,J61,Telecomunicaciones,2023,22.78
+EA,J61,Telecomunicaciones,2024,30.03
+EA,J61,Telecomunicaciones,2025,43.76
+EA,J62_J63,Programación y servicios de información,2021,29.07
+EA,J62_J63,Programación y servicios de información,2023,34.3
+EA,J62_J63,Programación y servicios de información,2024,54.57
+EA,J62_J63,Programación y servicios de información,2025,67.84
+EA,L68,Inmobiliario,2021,8.3
+EA,L68,Inmobiliario,2023,9.83
+EA,L68,Inmobiliario,2024,17.27
+EA,L68,Inmobiliario,2025,28.33
+EA,M69-M71,"Legal, contable, consultoría e ingeniería",2021,19.51
+EA,M69-M71,"Legal, contable, consultoría e ingeniería",2023,19.44
+EA,M69-M71,"Legal, contable, consultoría e ingeniería",2024,30.19
+EA,M69-M71,"Legal, contable, consultoría e ingeniería",2025,38.64
+EA,M72,Investigación y desarrollo,2021,27.21
+EA,M72,Investigación y desarrollo,2023,28.81
+EA,M72,Investigación y desarrollo,2024,42.38
+EA,M72,Investigación y desarrollo,2025,54.98
+EA,M73-M75,"Publicidad, estudios de mercado y veterinaria",2021,13.2
+EA,M73-M75,"Publicidad, estudios de mercado y veterinaria",2023,20.48
+EA,M73-M75,"Publicidad, estudios de mercado y veterinaria",2024,35.38
+EA,M73-M75,"Publicidad, estudios de mercado y veterinaria",2025,51.39
+EA,N77-N82_X_N79,Servicios administrativos y de apoyo,2021,7.49
+EA,N77-N82_X_N79,Servicios administrativos y de apoyo,2023,8.84
+EA,N77-N82_X_N79,Servicios administrativos y de apoyo,2024,14.57
+EA,N77-N82_X_N79,Servicios administrativos y de apoyo,2025,20.18
+EA,N79,Agencias de viajes,2021,7.99
+EA,N79,Agencias de viajes,2023,11.65
+EA,N79,Agencias de viajes,2024,25.11
+EA,N79,Agencias de viajes,2025,35.87
+EE,C10-C12,"Alimentos, bebidas y tabaco",2021,2.4
+EE,C10-C12,"Alimentos, bebidas y tabaco",2023,4.45
+EE,C10-C12,"Alimentos, bebidas y tabaco",2024,8.79
+EE,C10-C12,"Alimentos, bebidas y tabaco",2025,16.43
+EE,C10-S951_X_K,Total (sin finanzas),2021,2.77
+EE,C10-S951_X_K,Total (sin finanzas),2023,5.19
+EE,C10-S951_X_K,Total (sin finanzas),2024,13.89
+EE,C10-S951_X_K,Total (sin finanzas),2025,23.4
+EE,C13-C15,Textil y confección,2021,0.6
+EE,C13-C15,Textil y confección,2023,3.01
+EE,C13-C15,Textil y confección,2024,4.48
+EE,C13-C15,Textil y confección,2025,11.79
+EE,C16-C18,"Madera, papel e imprenta",2021,2.87
+EE,C16-C18,"Madera, papel e imprenta",2023,3.41
+EE,C16-C18,"Madera, papel e imprenta",2024,7.77
+EE,C16-C18,"Madera, papel e imprenta",2025,21.76
+EE,C19,Refinación de petróleo,2023,0.0
+EE,C19,Refinación de petróleo,2024,33.33
+EE,C19,Refinación de petróleo,2025,66.67
+EE,C20,Química,2021,3.23
+EE,C20,Química,2023,6.97
+EE,C20,Química,2024,27.96
+EE,C20,Química,2025,42.28
+EE,C21,Farmacéutica,2021,0.0
+EE,C21,Farmacéutica,2023,0.0
+EE,C21,Farmacéutica,2024,0.0
+EE,C21,Farmacéutica,2025,35.71
+EE,C22_C23,"Caucho, plástico y minerales",2021,1.31
+EE,C22_C23,"Caucho, plástico y minerales",2023,5.75
+EE,C22_C23,"Caucho, plástico y minerales",2024,21.12
+EE,C22_C23,"Caucho, plástico y minerales",2025,27.73
+EE,C24_C25,Metales,2021,0.0
+EE,C24_C25,Metales,2023,0.96
+EE,C24_C25,Metales,2024,9.44
+EE,C24_C25,Metales,2025,25.19
+EE,C26,Electrónica,2021,19.44
+EE,C26,Electrónica,2023,11.92
+EE,C26,Electrónica,2024,31.4
+EE,C26,Electrónica,2025,46.25
+EE,C27_C28,Maquinaria y equipos eléctricos,2021,4.2
+EE,C27_C28,Maquinaria y equipos eléctricos,2023,2.25
+EE,C27_C28,Maquinaria y equipos eléctricos,2024,9.58
+EE,C27_C28,Maquinaria y equipos eléctricos,2025,27.01
+EE,C29_C30,Vehículos y transporte,2021,5.69
+EE,C29_C30,Vehículos y transporte,2023,1.79
+EE,C29_C30,Vehículos y transporte,2024,3.75
+EE,C29_C30,Vehículos y transporte,2025,19.43
+EE,C31-C33,Muebles y reparación,2021,4.11
+EE,C31-C33,Muebles y reparación,2023,1.92
+EE,C31-C33,Muebles y reparación,2024,6.46
+EE,C31-C33,Muebles y reparación,2025,20.05
+EE,D35,Energía,2021,8.29
+EE,D35,Energía,2023,14.04
+EE,D35,Energía,2024,24.68
+EE,D35,Energía,2025,24.65
+EE,E,Agua y residuos,2021,0.0
+EE,E,Agua y residuos,2023,0.0
+EE,E,Agua y residuos,2024,2.86
+EE,E,Agua y residuos,2025,10.79
+EE,F,Construcción,2021,0.64
+EE,F,Construcción,2023,3.63
+EE,F,Construcción,2024,8.05
+EE,F,Construcción,2025,17.39
+EE,G45,Comercio automotor,2021,1.2
+EE,G45,Comercio automotor,2023,4.01
+EE,G45,Comercio automotor,2024,5.83
+EE,G45,Comercio automotor,2025,8.8
+EE,G46,Comercio mayorista,2021,2.5
+EE,G46,Comercio mayorista,2023,3.34
+EE,G46,Comercio mayorista,2024,12.31
+EE,G46,Comercio mayorista,2025,21.3
+EE,G47,Comercio minorista,2021,2.0
+EE,G47,Comercio minorista,2023,3.37
+EE,G47,Comercio minorista,2024,10.57
+EE,G47,Comercio minorista,2025,19.34
+EE,H,Transporte y almacenamiento,2021,2.36
+EE,H,Transporte y almacenamiento,2023,5.61
+EE,H,Transporte y almacenamiento,2024,10.13
+EE,H,Transporte y almacenamiento,2025,13.99
+EE,I55,Alojamiento,2021,1.06
+EE,I55,Alojamiento,2023,0.0
+EE,I55,Alojamiento,2024,25.39
+EE,I55,Alojamiento,2025,27.25
+EE,J58-J60,Edición y medios,2021,11.16
+EE,J58-J60,Edición y medios,2023,24.01
+EE,J58-J60,Edición y medios,2024,51.53
+EE,J58-J60,Edición y medios,2025,55.52
+EE,J61,Telecomunicaciones,2021,22.96
+EE,J61,Telecomunicaciones,2023,18.45
+EE,J61,Telecomunicaciones,2024,34.92
+EE,J61,Telecomunicaciones,2025,40.0
+EE,J62_J63,Programación y servicios de información,2021,10.35
+EE,J62_J63,Programación y servicios de información,2023,19.96
+EE,J62_J63,Programación y servicios de información,2024,43.67
+EE,J62_J63,Programación y servicios de información,2025,57.84
+EE,L68,Inmobiliario,2021,0.0
+EE,L68,Inmobiliario,2023,1.66
+EE,L68,Inmobiliario,2024,9.71
+EE,L68,Inmobiliario,2025,23.25
+EE,M69-M71,"Legal, contable, consultoría e ingeniería",2021,4.45
+EE,M69-M71,"Legal, contable, consultoría e ingeniería",2023,6.69
+EE,M69-M71,"Legal, contable, consultoría e ingeniería",2024,28.19
+EE,M69-M71,"Legal, contable, consultoría e ingeniería",2025,50.68
+EE,M72,Investigación y desarrollo,2021,10.68
+EE,M72,Investigación y desarrollo,2023,32.01
+EE,M72,Investigación y desarrollo,2024,51.96
+EE,M72,Investigación y desarrollo,2025,73.61
+EE,M73-M75,"Publicidad, estudios de mercado y veterinaria",2021,18.06
+EE,M73-M75,"Publicidad, estudios de mercado y veterinaria",2023,16.11
+EE,M73-M75,"Publicidad, estudios de mercado y veterinaria",2024,51.35
+EE,M73-M75,"Publicidad, estudios de mercado y veterinaria",2025,50.31
+EE,N77-N82_X_N79,Servicios administrativos y de apoyo,2021,2.51
+EE,N77-N82_X_N79,Servicios administrativos y de apoyo,2023,7.38
+EE,N77-N82_X_N79,Servicios administrativos y de apoyo,2024,20.77
+EE,N77-N82_X_N79,Servicios administrativos y de apoyo,2025,18.03
+EE,N79,Agencias de viajes,2021,4.76
+EE,N79,Agencias de viajes,2023,0.0
+EE,N79,Agencias de viajes,2024,10.83
+EE,N79,Agencias de viajes,2025,38.93
+EL,C10-C12,"Alimentos, bebidas y tabaco",2021,9.27
+EL,C10-C12,"Alimentos, bebidas y tabaco",2023,2.36
+EL,C10-C12,"Alimentos, bebidas y tabaco",2024,9.75
+EL,C10-C12,"Alimentos, bebidas y tabaco",2025,3.84
+EL,C10-S951_X_K,Total (sin finanzas),2021,2.61
+EL,C10-S951_X_K,Total (sin finanzas),2023,3.98
+EL,C10-S951_X_K,Total (sin finanzas),2024,9.81
+EL,C10-S951_X_K,Total (sin finanzas),2025,8.93
+EL,C13-C15,Textil y confección,2021,2.83
+EL,C13-C15,Textil y confección,2023,4.75
+EL,C13-C15,Textil y confección,2024,2.65
+EL,C13-C15,Textil y confección,2025,7.55
+EL,C16-C18,"Madera, papel e imprenta",2021,2.62
+EL,C16-C18,"Madera, papel e imprenta",2023,4.84
+EL,C16-C18,"Madera, papel e imprenta",2024,3.76
+EL,C16-C18,"Madera, papel e imprenta",2025,11.77
+EL,C19,Refinación de petróleo,2021,16.67
+EL,C19,Refinación de petróleo,2023,28.57
+EL,C19,Refinación de petróleo,2024,57.14
+EL,C20,Química,2021,4.47
+EL,C20,Química,2023,7.14
+EL,C20,Química,2024,9.8
+EL,C20,Química,2025,22.31
+EL,C21,Farmacéutica,2021,1.43
+EL,C21,Farmacéutica,2023,4.34
+EL,C21,Farmacéutica,2024,37.91
+EL,C21,Farmacéutica,2025,12.67
+EL,C22_C23,"Caucho, plástico y minerales",2021,5.05
+EL,C22_C23,"Caucho, plástico y minerales",2023,6.58
+EL,C22_C23,"Caucho, plástico y minerales",2024,4.06
+EL,C22_C23,"Caucho, plástico y minerales",2025,12.67
+EL,C24_C25,Metales,2021,2.45
+EL,C24_C25,Metales,2023,7.83
+EL,C24_C25,Metales,2024,6.9
+EL,C24_C25,Metales,2025,4.72
+EL,C26,Electrónica,2021,7.13
+EL,C26,Electrónica,2023,17.79
+EL,C26,Electrónica,2024,21.28
+EL,C27_C28,Maquinaria y equipos eléctricos,2021,1.17
+EL,C27_C28,Maquinaria y equipos eléctricos,2023,6.9
+EL,C27_C28,Maquinaria y equipos eléctricos,2024,5.52
+EL,C27_C28,Maquinaria y equipos eléctricos,2025,8.21
+EL,C29_C30,Vehículos y transporte,2021,1.97
+EL,C29_C30,Vehículos y transporte,2023,2.81
+EL,C29_C30,Vehículos y transporte,2024,1.96
+EL,C29_C30,Vehículos y transporte,2025,20.91
+EL,C31-C33,Muebles y reparación,2021,2.56
+EL,C31-C33,Muebles y reparación,2023,8.84
+EL,C31-C33,Muebles y reparación,2024,6.64
+EL,C31-C33,Muebles y reparación,2025,8.89
+EL,D35,Energía,2021,27.89
+EL,D35,Energía,2023,5.55
+EL,D35,Energía,2024,12.95
+EL,D35,Energía,2025,16.5
+EL,E,Agua y residuos,2021,3.92
+EL,E,Agua y residuos,2023,9.91
+EL,E,Agua y residuos,2024,16.08
+EL,E,Agua y residuos,2025,6.14
+EL,F,Construcción,2021,2.82
+EL,F,Construcción,2023,3.4
+EL,F,Construcción,2024,5.17
+EL,F,Construcción,2025,6.96
+EL,G45,Comercio automotor,2021,3.51
+EL,G45,Comercio automotor,2023,5.42
+EL,G45,Comercio automotor,2024,7.26
+EL,G45,Comercio automotor,2025,9.28
+EL,G46,Comercio mayorista,2021,1.94
+EL,G46,Comercio mayorista,2023,4.72
+EL,G46,Comercio mayorista,2024,11.38
+EL,G46,Comercio mayorista,2025,11.64
+EL,G47,Comercio minorista,2021,1.52
+EL,G47,Comercio minorista,2023,3.72
+EL,G47,Comercio minorista,2024,9.71
+EL,G47,Comercio minorista,2025,7.24
+EL,H,Transporte y almacenamiento,2021,5.43
+EL,H,Transporte y almacenamiento,2023,5.91
+EL,H,Transporte y almacenamiento,2024,11.64
+EL,H,Transporte y almacenamiento,2025,9.56
+EL,I55,Alojamiento,2021,0.31
+EL,I55,Alojamiento,2023,7.78
+EL,I55,Alojamiento,2024,7.92
+EL,I55,Alojamiento,2025,13.51
+EL,J58-J60,Edición y medios,2021,1.14
+EL,J58-J60,Edición y medios,2023,9.51
+EL,J58-J60,Edición y medios,2024,9.53
+EL,J58-J60,Edición y medios,2025,33.81
+EL,J61,Telecomunicaciones,2021,16.03
+EL,J61,Telecomunicaciones,2023,11.82
+EL,J61,Telecomunicaciones,2024,28.4
+EL,J61,Telecomunicaciones,2025,31.65
+EL,J62_J63,Programación y servicios de información,2021,20.3
+EL,J62_J63,Programación y servicios de información,2023,24.81
+EL,J62_J63,Programación y servicios de información,2024,35.4
+EL,J62_J63,Programación y servicios de información,2025,52.94
+EL,L68,Inmobiliario,2021,0.82
+EL,L68,Inmobiliario,2023,8.08
+EL,L68,Inmobiliario,2024,9.3
+EL,L68,Inmobiliario,2025,12.91
+EL,M69-M71,"Legal, contable, consultoría e ingeniería",2021,7.4
+EL,M69-M71,"Legal, contable, consultoría e ingeniería",2023,6.13
+EL,M69-M71,"Legal, contable, consultoría e ingeniería",2024,20.67
+EL,M69-M71,"Legal, contable, consultoría e ingeniería",2025,26.68
+EL,M72,Investigación y desarrollo,2021,15.35
+EL,M72,Investigación y desarrollo,2023,12.08
+EL,M72,Investigación y desarrollo,2024,22.32
+EL,M72,Investigación y desarrollo,2025,46.57
+EL,M73-M75,"Publicidad, estudios de mercado y veterinaria",2021,13.39
+EL,M73-M75,"Publicidad, estudios de mercado y veterinaria",2023,17.76
+EL,M73-M75,"Publicidad, estudios de mercado y veterinaria",2024,21.92
+EL,M73-M75,"Publicidad, estudios de mercado y veterinaria",2025,42.45
+EL,N77-N82_X_N79,Servicios administrativos y de apoyo,2021,2.52
+EL,N77-N82_X_N79,Servicios administrativos y de apoyo,2023,5.37
+EL,N77-N82_X_N79,Servicios administrativos y de apoyo,2024,13.35
+EL,N77-N82_X_N79,Servicios administrativos y de apoyo,2025,13.48
+EL,N79,Agencias de viajes,2021,0.0
+EL,N79,Agencias de viajes,2023,2.04
+EL,N79,Agencias de viajes,2024,17.63
+EL,N79,Agencias de viajes,2025,19.13
+ES,C10-C12,"Alimentos, bebidas y tabaco",2024,8.07
+ES,C10-C12,"Alimentos, bebidas y tabaco",2025,14.63
+ES,C10-S951_X_K,Total (sin finanzas),2021,7.67
+ES,C10-S951_X_K,Total (sin finanzas),2023,9.18
+ES,C10-S951_X_K,Total (sin finanzas),2024,11.31
+ES,C10-S951_X_K,Total (sin finanzas),2025,20.27
+ES,C13-C15,Textil y confección,2024,5.59
+ES,C13-C15,Textil y confección,2025,16.86
+ES,C16-C18,"Madera, papel e imprenta",2024,9.8
+ES,C16-C18,"Madera, papel e imprenta",2025,14.22
+ES,C19,Refinación de petróleo,2024,80.0
+ES,C19,Refinación de petróleo,2025,100.0
+ES,C20,Química,2024,13.31
+ES,C20,Química,2025,23.09
+ES,C21,Farmacéutica,2024,28.26
+ES,C21,Farmacéutica,2025,64.36
+ES,C22_C23,"Caucho, plástico y minerales",2024,9.27
+ES,C22_C23,"Caucho, plástico y minerales",2025,15.55
+ES,C24_C25,Metales,2021,7.13
+ES,C24_C25,Metales,2023,6.56
+ES,C24_C25,Metales,2024,8.95
+ES,C24_C25,Metales,2025,13.38
+ES,C27_C28,Maquinaria y equipos eléctricos,2024,12.69
+ES,C27_C28,Maquinaria y equipos eléctricos,2025,25.98
+ES,C29_C30,Vehículos y transporte,2024,17.1
+ES,C29_C30,Vehículos y transporte,2025,21.46
+ES,C31-C33,Muebles y reparación,2024,9.0
+ES,C31-C33,Muebles y reparación,2025,16.67
+ES,E,Agua y residuos,2024,9.0
+ES,E,Agua y residuos,2025,17.82
+ES,F,Construcción,2021,3.77
+ES,F,Construcción,2023,4.63
+ES,F,Construcción,2024,4.43
+ES,F,Construcción,2025,11.26
+ES,G45,Comercio automotor,2021,5.62
+ES,G45,Comercio automotor,2023,7.87
+ES,G45,Comercio automotor,2024,9.1
+ES,G45,Comercio automotor,2025,14.19
+ES,G46,Comercio mayorista,2021,6.62
+ES,G46,Comercio mayorista,2023,7.44
+ES,G46,Comercio mayorista,2024,10.21
+ES,G46,Comercio mayorista,2025,20.88
+ES,G47,Comercio minorista,2021,4.97
+ES,G47,Comercio minorista,2023,5.14
+ES,G47,Comercio minorista,2024,8.68
+ES,G47,Comercio minorista,2025,14.0
+ES,H,Transporte y almacenamiento,2021,9.02
+ES,H,Transporte y almacenamiento,2023,7.04
+ES,H,Transporte y almacenamiento,2024,8.59
+ES,H,Transporte y almacenamiento,2025,14.69
+ES,I55,Alojamiento,2021,10.54
+ES,I55,Alojamiento,2023,8.32
+ES,I55,Alojamiento,2024,11.93
+ES,I55,Alojamiento,2025,22.07
+ES,J62_J63,Programación y servicios de información,2024,52.44
+ES,J62_J63,Programación y servicios de información,2025,65.83
+ES,L68,Inmobiliario,2021,12.87
+ES,L68,Inmobiliario,2023,9.35
+ES,L68,Inmobiliario,2024,11.67
+ES,L68,Inmobiliario,2025,34.39
+ES,M69-M71,"Legal, contable, consultoría e ingeniería",2024,23.79
+ES,M69-M71,"Legal, contable, consultoría e ingeniería",2025,34.68
+ES,M73-M75,"Publicidad, estudios de mercado y veterinaria",2024,27.66
+ES,M73-M75,"Publicidad, estudios de mercado y veterinaria",2025,51.68
+ES,N77-N82_X_N79,Servicios administrativos y de apoyo,2021,7.66
+ES,N77-N82_X_N79,Servicios administrativos y de apoyo,2023,8.9
+ES,N77-N82_X_N79,Servicios administrativos y de apoyo,2024,8.16
+ES,N77-N82_X_N79,Servicios administrativos y de apoyo,2025,18.2
+ES,N79,Agencias de viajes,2021,9.72
+ES,N79,Agencias de viajes,2023,10.43
+ES,N79,Agencias de viajes,2024,25.05
+ES,N79,Agencias de viajes,2025,31.0
+EU27_2020,C10-C12,"Alimentos, bebidas y tabaco",2021,5.04
+EU27_2020,C10-C12,"Alimentos, bebidas y tabaco",2023,5.42
+EU27_2020,C10-C12,"Alimentos, bebidas y tabaco",2024,6.79
+EU27_2020,C10-C12,"Alimentos, bebidas y tabaco",2025,12.47
+EU27_2020,C10-S951_X_K,Total (sin finanzas),2021,7.65
+EU27_2020,C10-S951_X_K,Total (sin finanzas),2023,8.06
+EU27_2020,C10-S951_X_K,Total (sin finanzas),2024,13.48
+EU27_2020,C10-S951_X_K,Total (sin finanzas),2025,19.95
+EU27_2020,C13-C15,Textil y confección,2021,3.66
+EU27_2020,C13-C15,Textil y confección,2023,4.16
+EU27_2020,C13-C15,Textil y confección,2024,5.98
+EU27_2020,C13-C15,Textil y confección,2025,12.01
+EU27_2020,C16-C18,"Madera, papel e imprenta",2021,6.35
+EU27_2020,C16-C18,"Madera, papel e imprenta",2023,5.04
+EU27_2020,C16-C18,"Madera, papel e imprenta",2024,9.37
+EU27_2020,C16-C18,"Madera, papel e imprenta",2025,15.63
+EU27_2020,C19,Refinación de petróleo,2021,17.81
+EU27_2020,C19,Refinación de petróleo,2023,13.92
+EU27_2020,C19,Refinación de petróleo,2024,20.35
+EU27_2020,C19,Refinación de petróleo,2025,30.41
+EU27_2020,C20,Química,2021,9.77
+EU27_2020,C20,Química,2023,11.07
+EU27_2020,C20,Química,2024,16.7
+EU27_2020,C20,Química,2025,28.45
+EU27_2020,C21,Farmacéutica,2021,15.73
+EU27_2020,C21,Farmacéutica,2023,17.32
+EU27_2020,C21,Farmacéutica,2024,25.82
+EU27_2020,C21,Farmacéutica,2025,41.32
+EU27_2020,C22_C23,"Caucho, plástico y minerales",2021,7.91
+EU27_2020,C22_C23,"Caucho, plástico y minerales",2023,7.68
+EU27_2020,C22_C23,"Caucho, plástico y minerales",2024,11.98
+EU27_2020,C22_C23,"Caucho, plástico y minerales",2025,16.77
+EU27_2020,C24_C25,Metales,2021,5.94
+EU27_2020,C24_C25,Metales,2023,5.68
+EU27_2020,C24_C25,Metales,2024,8.59
+EU27_2020,C24_C25,Metales,2025,14.33
+EU27_2020,C26,Electrónica,2021,16.83
+EU27_2020,C26,Electrónica,2023,16.89
+EU27_2020,C26,Electrónica,2024,25.29
+EU27_2020,C26,Electrónica,2025,37.44
+EU27_2020,C27_C28,Maquinaria y equipos eléctricos,2021,11.45
+EU27_2020,C27_C28,Maquinaria y equipos eléctricos,2023,10.05
+EU27_2020,C27_C28,Maquinaria y equipos eléctricos,2024,15.26
+EU27_2020,C27_C28,Maquinaria y equipos eléctricos,2025,25.57
+EU27_2020,C29_C30,Vehículos y transporte,2021,11.39
+EU27_2020,C29_C30,Vehículos y transporte,2023,11.58
+EU27_2020,C29_C30,Vehículos y transporte,2024,14.59
+EU27_2020,C29_C30,Vehículos y transporte,2025,23.86
+EU27_2020,C31-C33,Muebles y reparación,2021,4.7
+EU27_2020,C31-C33,Muebles y reparación,2023,5.21
+EU27_2020,C31-C33,Muebles y reparación,2024,11.45
+EU27_2020,C31-C33,Muebles y reparación,2025,17.16
+EU27_2020,D35,Energía,2021,17.66
+EU27_2020,D35,Energía,2023,18.43
+EU27_2020,D35,Energía,2024,25.68
+EU27_2020,D35,Energía,2025,33.57
+EU27_2020,E,Agua y residuos,2021,6.11
+EU27_2020,E,Agua y residuos,2023,5.65
+EU27_2020,E,Agua y residuos,2024,8.38
+EU27_2020,E,Agua y residuos,2025,13.12
+EU27_2020,F,Construcción,2021,4.62
+EU27_2020,F,Construcción,2023,3.2
+EU27_2020,F,Construcción,2024,6.09
+EU27_2020,F,Construcción,2025,10.79
+EU27_2020,G45,Comercio automotor,2021,5.75
+EU27_2020,G45,Comercio automotor,2023,5.2
+EU27_2020,G45,Comercio automotor,2024,8.65
+EU27_2020,G45,Comercio automotor,2025,14.35
+EU27_2020,G46,Comercio mayorista,2021,6.51
+EU27_2020,G46,Comercio mayorista,2023,7.92
+EU27_2020,G46,Comercio mayorista,2024,14.08
+EU27_2020,G46,Comercio mayorista,2025,23.42
+EU27_2020,G47,Comercio minorista,2021,6.0
+EU27_2020,G47,Comercio minorista,2023,6.08
+EU27_2020,G47,Comercio minorista,2024,11.29
+EU27_2020,G47,Comercio minorista,2025,15.46
+EU27_2020,H,Transporte y almacenamiento,2021,5.22
+EU27_2020,H,Transporte y almacenamiento,2023,5.26
+EU27_2020,H,Transporte y almacenamiento,2024,8.13
+EU27_2020,H,Transporte y almacenamiento,2025,11.15
+EU27_2020,I55,Alojamiento,2021,5.03
+EU27_2020,I55,Alojamiento,2023,6.32
+EU27_2020,I55,Alojamiento,2024,12.32
+EU27_2020,I55,Alojamiento,2025,21.31
+EU27_2020,J58-J60,Edición y medios,2021,17.97
+EU27_2020,J58-J60,Edición y medios,2023,21.33
+EU27_2020,J58-J60,Edición y medios,2024,39.68
+EU27_2020,J58-J60,Edición y medios,2025,56.2
+EU27_2020,J61,Telecomunicaciones,2021,19.83
+EU27_2020,J61,Telecomunicaciones,2023,19.16
+EU27_2020,J61,Telecomunicaciones,2024,27.06
+EU27_2020,J61,Telecomunicaciones,2025,39.76
+EU27_2020,J62_J63,Programación y servicios de información,2021,28.17
+EU27_2020,J62_J63,Programación y servicios de información,2023,32.5
+EU27_2020,J62_J63,Programación y servicios de información,2024,52.63
+EU27_2020,J62_J63,Programación y servicios de información,2025,65.7
+EU27_2020,L68,Inmobiliario,2021,7.11
+EU27_2020,L68,Inmobiliario,2023,8.5
+EU27_2020,L68,Inmobiliario,2024,15.45
+EU27_2020,L68,Inmobiliario,2025,24.76
+EU27_2020,M69-M71,"Legal, contable, consultoría e ingeniería",2021,18.08
+EU27_2020,M69-M71,"Legal, contable, consultoría e ingeniería",2023,18.13
+EU27_2020,M69-M71,"Legal, contable, consultoría e ingeniería",2024,29.18
+EU27_2020,M69-M71,"Legal, contable, consultoría e ingeniería",2025,37.92
+EU27_2020,M72,Investigación y desarrollo,2021,25.4
+EU27_2020,M72,Investigación y desarrollo,2023,27.36
+EU27_2020,M72,Investigación y desarrollo,2024,40.29
+EU27_2020,M72,Investigación y desarrollo,2025,52.08
+EU27_2020,M73-M75,"Publicidad, estudios de mercado y veterinaria",2021,12.5
+EU27_2020,M73-M75,"Publicidad, estudios de mercado y veterinaria",2023,18.58
+EU27_2020,M73-M75,"Publicidad, estudios de mercado y veterinaria",2024,33.66
+EU27_2020,M73-M75,"Publicidad, estudios de mercado y veterinaria",2025,48.02
+EU27_2020,N77-N82_X_N79,Servicios administrativos y de apoyo,2021,7.11
+EU27_2020,N77-N82_X_N79,Servicios administrativos y de apoyo,2023,8.19
+EU27_2020,N77-N82_X_N79,Servicios administrativos y de apoyo,2024,13.83
+EU27_2020,N77-N82_X_N79,Servicios administrativos y de apoyo,2025,19.05
+EU27_2020,N79,Agencias de viajes,2021,8.37
+EU27_2020,N79,Agencias de viajes,2023,11.35
+EU27_2020,N79,Agencias de viajes,2024,24.39
+EU27_2020,N79,Agencias de viajes,2025,34.96
+FI,C10-S951_X_K,Total (sin finanzas),2021,15.79
+FI,C10-S951_X_K,Total (sin finanzas),2023,15.1
+FI,C10-S951_X_K,Total (sin finanzas),2024,24.37
+FI,C10-S951_X_K,Total (sin finanzas),2025,37.82
+FI,C24_C25,Metales,2021,18.85
+FI,C24_C25,Metales,2023,8.68
+FI,C24_C25,Metales,2024,16.62
+FI,C24_C25,Metales,2025,20.76
+FI,F,Construcción,2021,9.39
+FI,F,Construcción,2023,5.18
+FI,F,Construcción,2024,11.26
+FI,F,Construcción,2025,24.01
+FI,G47,Comercio minorista,2021,10.28
+FI,G47,Comercio minorista,2023,7.55
+FI,G47,Comercio minorista,2024,16.87
+FI,G47,Comercio minorista,2025,27.06
+FI,H,Transporte y almacenamiento,2021,5.7
+FI,H,Transporte y almacenamiento,2023,8.37
+FI,H,Transporte y almacenamiento,2024,6.95
+FI,H,Transporte y almacenamiento,2025,12.93
+FI,I55,Alojamiento,2021,9.18
+FI,I55,Alojamiento,2023,14.62
+FI,I55,Alojamiento,2024,22.52
+FI,I55,Alojamiento,2025,53.16
+FI,L68,Inmobiliario,2021,18.67
+FI,L68,Inmobiliario,2023,18.8
+FI,L68,Inmobiliario,2024,32.85
+FI,L68,Inmobiliario,2025,50.93
+FR,C10-C12,"Alimentos, bebidas y tabaco",2021,2.9
+FR,C10-C12,"Alimentos, bebidas y tabaco",2023,2.75
+FR,C10-C12,"Alimentos, bebidas y tabaco",2024,2.4
+FR,C10-C12,"Alimentos, bebidas y tabaco",2025,10.75
+FR,C10-S951_X_K,Total (sin finanzas),2021,6.67
+FR,C10-S951_X_K,Total (sin finanzas),2023,5.88
+FR,C10-S951_X_K,Total (sin finanzas),2024,9.91
+FR,C10-S951_X_K,Total (sin finanzas),2025,18.16
+FR,C13-C15,Textil y confección,2021,2.46
+FR,C13-C15,Textil y confección,2023,3.9
+FR,C13-C15,Textil y confección,2024,11.78
+FR,C13-C15,Textil y confección,2025,21.78
+FR,C16-C18,"Madera, papel e imprenta",2021,5.06
+FR,C16-C18,"Madera, papel e imprenta",2023,3.96
+FR,C16-C18,"Madera, papel e imprenta",2024,5.44
+FR,C16-C18,"Madera, papel e imprenta",2025,17.15
+FR,C19,Refinación de petróleo,2021,18.63
+FR,C20,Química,2021,8.11
+FR,C20,Química,2023,13.68
+FR,C20,Química,2024,17.71
+FR,C20,Química,2025,37.25
+FR,C21,Farmacéutica,2021,19.73
+FR,C21,Farmacéutica,2023,20.1
+FR,C21,Farmacéutica,2024,23.97
+FR,C21,Farmacéutica,2025,48.27
+FR,C22_C23,"Caucho, plástico y minerales",2021,9.92
+FR,C22_C23,"Caucho, plástico y minerales",2023,5.89
+FR,C22_C23,"Caucho, plástico y minerales",2024,8.72
+FR,C22_C23,"Caucho, plástico y minerales",2025,15.13
+FR,C24_C25,Metales,2021,4.55
+FR,C24_C25,Metales,2023,3.4
+FR,C24_C25,Metales,2024,6.92
+FR,C24_C25,Metales,2025,14.32
+FR,C26,Electrónica,2021,16.42
+FR,C26,Electrónica,2023,11.72
+FR,C26,Electrónica,2024,15.71
+FR,C26,Electrónica,2025,37.33
+FR,C27_C28,Maquinaria y equipos eléctricos,2021,9.32
+FR,C27_C28,Maquinaria y equipos eléctricos,2023,8.55
+FR,C27_C28,Maquinaria y equipos eléctricos,2024,12.9
+FR,C27_C28,Maquinaria y equipos eléctricos,2025,27.18
+FR,C29_C30,Vehículos y transporte,2021,9.95
+FR,C29_C30,Vehículos y transporte,2023,11.46
+FR,C29_C30,Vehículos y transporte,2024,11.21
+FR,C31-C33,Muebles y reparación,2021,2.6
+FR,C31-C33,Muebles y reparación,2023,4.71
+FR,C31-C33,Muebles y reparación,2024,11.98
+FR,C31-C33,Muebles y reparación,2025,18.38
+FR,D35,Energía,2021,17.77
+FR,D35,Energía,2023,15.96
+FR,D35,Energía,2024,18.77
+FR,E,Agua y residuos,2021,8.57
+FR,E,Agua y residuos,2023,2.95
+FR,E,Agua y residuos,2024,7.16
+FR,E,Agua y residuos,2025,13.04
+FR,F,Construcción,2021,4.09
+FR,F,Construcción,2023,2.09
+FR,F,Construcción,2024,3.14
+FR,F,Construcción,2025,9.52
+FR,G45,Comercio automotor,2021,2.85
+FR,G45,Comercio automotor,2023,6.57
+FR,G45,Comercio automotor,2024,8.08
+FR,G45,Comercio automotor,2025,11.94
+FR,G46,Comercio mayorista,2021,5.8
+FR,G46,Comercio mayorista,2023,4.84
+FR,G46,Comercio mayorista,2024,11.27
+FR,G46,Comercio mayorista,2025,18.79
+FR,G47,Comercio minorista,2021,4.48
+FR,G47,Comercio minorista,2023,2.94
+FR,G47,Comercio minorista,2024,9.27
+FR,G47,Comercio minorista,2025,9.93
+FR,H,Transporte y almacenamiento,2021,4.24
+FR,H,Transporte y almacenamiento,2023,2.35
+FR,H,Transporte y almacenamiento,2024,5.28
+FR,H,Transporte y almacenamiento,2025,8.96
+FR,I55,Alojamiento,2021,3.6
+FR,I55,Alojamiento,2023,5.68
+FR,I55,Alojamiento,2024,11.56
+FR,I55,Alojamiento,2025,21.18
+FR,J58-J60,Edición y medios,2021,19.32
+FR,J58-J60,Edición y medios,2023,19.09
+FR,J58-J60,Edición y medios,2024,37.78
+FR,J58-J60,Edición y medios,2025,60.26
+FR,J61,Telecomunicaciones,2021,15.35
+FR,J61,Telecomunicaciones,2023,18.59
+FR,J61,Telecomunicaciones,2024,20.89
+FR,J61,Telecomunicaciones,2025,40.77
+FR,J62_J63,Programación y servicios de información,2021,26.99
+FR,J62_J63,Programación y servicios de información,2023,35.9
+FR,J62_J63,Programación y servicios de información,2024,45.54
+FR,L68,Inmobiliario,2021,3.92
+FR,L68,Inmobiliario,2023,7.02
+FR,L68,Inmobiliario,2024,14.3
+FR,L68,Inmobiliario,2025,26.25
+FR,M69-M71,"Legal, contable, consultoría e ingeniería",2021,14.98
+FR,M69-M71,"Legal, contable, consultoría e ingeniería",2023,14.28
+FR,M69-M71,"Legal, contable, consultoría e ingeniería",2024,15.26
+FR,M69-M71,"Legal, contable, consultoría e ingeniería",2025,29.75
+FR,M72,Investigación y desarrollo,2021,23.3
+FR,M72,Investigación y desarrollo,2023,21.04
+FR,M72,Investigación y desarrollo,2024,30.13
+FR,M73-M75,"Publicidad, estudios de mercado y veterinaria",2021,14.76
+FR,M73-M75,"Publicidad, estudios de mercado y veterinaria",2023,8.91
+FR,M73-M75,"Publicidad, estudios de mercado y veterinaria",2024,25.93
+FR,M73-M75,"Publicidad, estudios de mercado y veterinaria",2025,44.84
+FR,N77-N82_X_N79,Servicios administrativos y de apoyo,2021,7.22
+FR,N77-N82_X_N79,Servicios administrativos y de apoyo,2023,5.48
+FR,N77-N82_X_N79,Servicios administrativos y de apoyo,2024,10.68
+FR,N77-N82_X_N79,Servicios administrativos y de apoyo,2025,17.47
+FR,N79,Agencias de viajes,2021,8.24
+FR,N79,Agencias de viajes,2023,8.13
+FR,N79,Agencias de viajes,2024,21.54
+FR,N79,Agencias de viajes,2025,47.83
+HR,C10-C12,"Alimentos, bebidas y tabaco",2021,6.11
+HR,C10-C12,"Alimentos, bebidas y tabaco",2023,1.52
+HR,C10-C12,"Alimentos, bebidas y tabaco",2024,5.24
+HR,C10-C12,"Alimentos, bebidas y tabaco",2025,7.27
+HR,C10-S951_X_K,Total (sin finanzas),2021,8.74
+HR,C10-S951_X_K,Total (sin finanzas),2023,7.89
+HR,C10-S951_X_K,Total (sin finanzas),2024,11.76
+HR,C10-S951_X_K,Total (sin finanzas),2025,15.19
+HR,C13-C15,Textil y confección,2021,11.45
+HR,C13-C15,Textil y confección,2023,1.83
+HR,C13-C15,Textil y confección,2024,8.31
+HR,C13-C15,Textil y confección,2025,15.53
+HR,C16-C18,"Madera, papel e imprenta",2021,1.77
+HR,C16-C18,"Madera, papel e imprenta",2023,6.41
+HR,C16-C18,"Madera, papel e imprenta",2024,4.83
+HR,C16-C18,"Madera, papel e imprenta",2025,9.87
+HR,C20,Química,2023,4.44
+HR,C20,Química,2024,5.89
+HR,C20,Química,2025,8.28
+HR,C21,Farmacéutica,2023,50.02
+HR,C21,Farmacéutica,2024,80.4
+HR,C21,Farmacéutica,2025,23.1
+HR,C22_C23,"Caucho, plástico y minerales",2021,6.13
+HR,C22_C23,"Caucho, plástico y minerales",2023,7.67
+HR,C22_C23,"Caucho, plástico y minerales",2024,8.91
+HR,C22_C23,"Caucho, plástico y minerales",2025,11.39
+HR,C24_C25,Metales,2021,6.63
+HR,C24_C25,Metales,2023,4.14
+HR,C24_C25,Metales,2024,3.72
+HR,C24_C25,Metales,2025,8.06
+HR,C26,Electrónica,2021,20.43
+HR,C26,Electrónica,2023,50.0
+HR,C26,Electrónica,2024,87.87
+HR,C26,Electrónica,2025,63.13
+HR,C27_C28,Maquinaria y equipos eléctricos,2021,8.55
+HR,C27_C28,Maquinaria y equipos eléctricos,2023,9.55
+HR,C27_C28,Maquinaria y equipos eléctricos,2024,9.72
+HR,C27_C28,Maquinaria y equipos eléctricos,2025,11.14
+HR,C29_C30,Vehículos y transporte,2021,20.94
+HR,C29_C30,Vehículos y transporte,2023,31.4
+HR,C29_C30,Vehículos y transporte,2024,25.51
+HR,C29_C30,Vehículos y transporte,2025,8.31
+HR,C31-C33,Muebles y reparación,2021,16.41
+HR,C31-C33,Muebles y reparación,2023,8.01
+HR,C31-C33,Muebles y reparación,2024,20.45
+HR,C31-C33,Muebles y reparación,2025,27.4
+HR,D35,Energía,2023,10.42
+HR,E,Agua y residuos,2021,11.22
+HR,E,Agua y residuos,2023,5.0
+HR,E,Agua y residuos,2024,7.93
+HR,E,Agua y residuos,2025,3.46
+HR,F,Construcción,2021,4.85
+HR,F,Construcción,2023,3.06
+HR,F,Construcción,2024,4.39
+HR,F,Construcción,2025,3.45
+HR,G45,Comercio automotor,2021,6.06
+HR,G45,Comercio automotor,2023,7.86
+HR,G45,Comercio automotor,2024,2.16
+HR,G45,Comercio automotor,2025,12.7
+HR,G46,Comercio mayorista,2021,9.17
+HR,G46,Comercio mayorista,2023,5.76
+HR,G46,Comercio mayorista,2024,12.62
+HR,G46,Comercio mayorista,2025,20.91
+HR,G47,Comercio minorista,2021,8.49
+HR,G47,Comercio minorista,2023,3.9
+HR,G47,Comercio minorista,2024,8.96
+HR,G47,Comercio minorista,2025,10.95
+HR,H,Transporte y almacenamiento,2021,7.52
+HR,H,Transporte y almacenamiento,2023,7.58
+HR,H,Transporte y almacenamiento,2024,7.83
+HR,H,Transporte y almacenamiento,2025,4.83
+HR,I55,Alojamiento,2021,11.46
+HR,I55,Alojamiento,2023,9.0
+HR,I55,Alojamiento,2024,14.92
+HR,I55,Alojamiento,2025,16.97
+HR,J58-J60,Edición y medios,2021,8.48
+HR,J58-J60,Edición y medios,2023,18.74
+HR,J58-J60,Edición y medios,2024,41.91
+HR,J58-J60,Edición y medios,2025,43.38
+HR,J61,Telecomunicaciones,2021,14.16
+HR,J61,Telecomunicaciones,2023,25.6
+HR,J61,Telecomunicaciones,2024,16.58
+HR,J61,Telecomunicaciones,2025,28.44
+HR,J62_J63,Programación y servicios de información,2021,32.49
+HR,J62_J63,Programación y servicios de información,2023,44.58
+HR,J62_J63,Programación y servicios de información,2024,61.53
+HR,J62_J63,Programación y servicios de información,2025,76.21
+HR,L68,Inmobiliario,2023,6.93
+HR,L68,Inmobiliario,2024,11.65
+HR,L68,Inmobiliario,2025,27.47
+HR,M69-M71,"Legal, contable, consultoría e ingeniería",2021,10.43
+HR,M69-M71,"Legal, contable, consultoría e ingeniería",2023,11.36
+HR,M69-M71,"Legal, contable, consultoría e ingeniería",2024,15.24
+HR,M69-M71,"Legal, contable, consultoría e ingeniería",2025,25.8
+HR,M72,Investigación y desarrollo,2021,12.98
+HR,M72,Investigación y desarrollo,2023,59.57
+HR,M72,Investigación y desarrollo,2024,69.15
+HR,M72,Investigación y desarrollo,2025,43.5
+HR,M73-M75,"Publicidad, estudios de mercado y veterinaria",2021,27.28
+HR,M73-M75,"Publicidad, estudios de mercado y veterinaria",2023,14.52
+HR,M73-M75,"Publicidad, estudios de mercado y veterinaria",2024,19.09
+HR,M73-M75,"Publicidad, estudios de mercado y veterinaria",2025,65.43
+HR,N77-N82_X_N79,Servicios administrativos y de apoyo,2021,4.45
+HR,N77-N82_X_N79,Servicios administrativos y de apoyo,2023,5.76
+HR,N77-N82_X_N79,Servicios administrativos y de apoyo,2024,23.94
+HR,N77-N82_X_N79,Servicios administrativos y de apoyo,2025,19.26
+HR,N79,Agencias de viajes,2021,50.0
+HR,N79,Agencias de viajes,2023,17.11
+HR,N79,Agencias de viajes,2024,6.35
+HR,N79,Agencias de viajes,2025,3.58
+HU,C10-C12,"Alimentos, bebidas y tabaco",2021,4.59
+HU,C10-C12,"Alimentos, bebidas y tabaco",2023,4.3
+HU,C10-C12,"Alimentos, bebidas y tabaco",2024,2.7
+HU,C10-C12,"Alimentos, bebidas y tabaco",2025,6.05
+HU,C10-S951_X_K,Total (sin finanzas),2021,2.98
+HU,C10-S951_X_K,Total (sin finanzas),2023,3.68
+HU,C10-S951_X_K,Total (sin finanzas),2024,7.41
+HU,C10-S951_X_K,Total (sin finanzas),2025,10.37
+HU,C13-C15,Textil y confección,2021,1.12
+HU,C13-C15,Textil y confección,2023,1.41
+HU,C13-C15,Textil y confección,2024,1.34
+HU,C13-C15,Textil y confección,2025,3.98
+HU,C16-C18,"Madera, papel e imprenta",2021,2.54
+HU,C16-C18,"Madera, papel e imprenta",2023,4.11
+HU,C16-C18,"Madera, papel e imprenta",2024,4.04
+HU,C16-C18,"Madera, papel e imprenta",2025,11.39
+HU,C19,Refinación de petróleo,2021,33.33
+HU,C19,Refinación de petróleo,2023,50.0
+HU,C19,Refinación de petróleo,2024,50.0
+HU,C19,Refinación de petróleo,2025,50.0
+HU,C20,Química,2021,0.0
+HU,C20,Química,2023,3.49
+HU,C20,Química,2024,10.78
+HU,C20,Química,2025,12.59
+HU,C21,Farmacéutica,2021,7.5
+HU,C21,Farmacéutica,2023,12.5
+HU,C21,Farmacéutica,2024,11.54
+HU,C21,Farmacéutica,2025,20.0
+HU,C22_C23,"Caucho, plástico y minerales",2021,2.63
+HU,C22_C23,"Caucho, plástico y minerales",2023,3.7
+HU,C22_C23,"Caucho, plástico y minerales",2024,3.94
+HU,C22_C23,"Caucho, plástico y minerales",2025,6.39
+HU,C24_C25,Metales,2021,5.09
+HU,C24_C25,Metales,2023,3.77
+HU,C24_C25,Metales,2024,4.02
+HU,C24_C25,Metales,2025,3.82
+HU,C26,Electrónica,2021,5.87
+HU,C26,Electrónica,2023,13.41
+HU,C26,Electrónica,2024,15.21
+HU,C26,Electrónica,2025,19.06
+HU,C27_C28,Maquinaria y equipos eléctricos,2021,5.42
+HU,C27_C28,Maquinaria y equipos eléctricos,2023,5.87
+HU,C27_C28,Maquinaria y equipos eléctricos,2024,8.88
+HU,C27_C28,Maquinaria y equipos eléctricos,2025,12.36
+HU,C29_C30,Vehículos y transporte,2021,10.84
+HU,C29_C30,Vehículos y transporte,2023,9.24
+HU,C29_C30,Vehículos y transporte,2024,7.77
+HU,C29_C30,Vehículos y transporte,2025,20.5
+HU,C31-C33,Muebles y reparación,2021,1.74
+HU,C31-C33,Muebles y reparación,2023,1.59
+HU,C31-C33,Muebles y reparación,2024,4.29
+HU,C31-C33,Muebles y reparación,2025,6.13
+HU,D35,Energía,2021,9.55
+HU,D35,Energía,2023,4.57
+HU,D35,Energía,2024,6.41
+HU,D35,Energía,2025,19.91
+HU,E,Agua y residuos,2021,3.55
+HU,E,Agua y residuos,2023,4.78
+HU,E,Agua y residuos,2024,6.94
+HU,E,Agua y residuos,2025,10.87
+HU,F,Construcción,2021,0.55
+HU,F,Construcción,2023,1.8
+HU,F,Construcción,2024,4.27
+HU,F,Construcción,2025,4.53
+HU,G45,Comercio automotor,2021,2.09
+HU,G45,Comercio automotor,2023,1.34
+HU,G45,Comercio automotor,2024,2.8
+HU,G45,Comercio automotor,2025,4.39
+HU,G46,Comercio mayorista,2021,2.36
+HU,G46,Comercio mayorista,2023,3.55
+HU,G46,Comercio mayorista,2024,7.88
+HU,G46,Comercio mayorista,2025,14.17
+HU,G47,Comercio minorista,2021,0.9
+HU,G47,Comercio minorista,2023,3.0
+HU,G47,Comercio minorista,2024,7.02
+HU,G47,Comercio minorista,2025,7.18
+HU,H,Transporte y almacenamiento,2021,3.32
+HU,H,Transporte y almacenamiento,2023,2.23
+HU,H,Transporte y almacenamiento,2024,3.95
+HU,H,Transporte y almacenamiento,2025,5.86
+HU,I55,Alojamiento,2021,0.18
+HU,I55,Alojamiento,2023,2.04
+HU,I55,Alojamiento,2024,8.67
+HU,I55,Alojamiento,2025,15.21
+HU,J58-J60,Edición y medios,2021,14.89
+HU,J58-J60,Edición y medios,2023,12.52
+HU,J58-J60,Edición y medios,2024,22.15
+HU,J58-J60,Edición y medios,2025,30.39
+HU,J61,Telecomunicaciones,2021,9.52
+HU,J61,Telecomunicaciones,2023,9.02
+HU,J61,Telecomunicaciones,2024,14.52
+HU,J61,Telecomunicaciones,2025,20.58
+HU,J62_J63,Programación y servicios de información,2021,12.95
+HU,J62_J63,Programación y servicios de información,2023,15.44
+HU,J62_J63,Programación y servicios de información,2024,36.61
+HU,J62_J63,Programación y servicios de información,2025,51.15
+HU,L68,Inmobiliario,2021,2.3
+HU,L68,Inmobiliario,2023,3.38
+HU,L68,Inmobiliario,2024,4.16
+HU,L68,Inmobiliario,2025,4.69
+HU,M69-M71,"Legal, contable, consultoría e ingeniería",2021,2.92
+HU,M69-M71,"Legal, contable, consultoría e ingeniería",2023,4.59
+HU,M69-M71,"Legal, contable, consultoría e ingeniería",2024,15.62
+HU,M69-M71,"Legal, contable, consultoría e ingeniería",2025,22.51
+HU,M72,Investigación y desarrollo,2021,13.58
+HU,M72,Investigación y desarrollo,2023,10.77
+HU,M72,Investigación y desarrollo,2024,27.29
+HU,M72,Investigación y desarrollo,2025,35.65
+HU,M73-M75,"Publicidad, estudios de mercado y veterinaria",2021,3.54
+HU,M73-M75,"Publicidad, estudios de mercado y veterinaria",2023,5.9
+HU,M73-M75,"Publicidad, estudios de mercado y veterinaria",2024,20.72
+HU,M73-M75,"Publicidad, estudios de mercado y veterinaria",2025,20.67
+HU,N77-N82_X_N79,Servicios administrativos y de apoyo,2021,4.68
+HU,N77-N82_X_N79,Servicios administrativos y de apoyo,2023,2.9
+HU,N77-N82_X_N79,Servicios administrativos y de apoyo,2024,5.44
+HU,N77-N82_X_N79,Servicios administrativos y de apoyo,2025,8.21
+HU,N79,Agencias de viajes,2021,8.89
+HU,N79,Agencias de viajes,2023,2.18
+HU,N79,Agencias de viajes,2024,14.11
+HU,N79,Agencias de viajes,2025,26.18
+IE,C10-C12,"Alimentos, bebidas y tabaco",2021,9.75
+IE,C10-C12,"Alimentos, bebidas y tabaco",2023,8.48
+IE,C10-C12,"Alimentos, bebidas y tabaco",2024,17.22
+IE,C10-C12,"Alimentos, bebidas y tabaco",2025,22.66
+IE,C10-S951_X_K,Total (sin finanzas),2021,7.88
+IE,C10-S951_X_K,Total (sin finanzas),2023,8.01
+IE,C10-S951_X_K,Total (sin finanzas),2024,14.9
+IE,C10-S951_X_K,Total (sin finanzas),2025,19.64
+IE,C13-C15,Textil y confección,2021,0.0
+IE,C13-C15,Textil y confección,2023,2.75
+IE,C13-C15,Textil y confección,2024,6.55
+IE,C13-C15,Textil y confección,2025,13.61
+IE,C16-C18,"Madera, papel e imprenta",2021,12.26
+IE,C16-C18,"Madera, papel e imprenta",2023,4.17
+IE,C16-C18,"Madera, papel e imprenta",2024,1.2
+IE,C16-C18,"Madera, papel e imprenta",2025,15.46
+IE,C19,Refinación de petróleo,2021,0.0
+IE,C19,Refinación de petróleo,2023,0.0
+IE,C19,Refinación de petróleo,2024,0.0
+IE,C19,Refinación de petróleo,2025,0.0
+IE,C20,Química,2021,2.18
+IE,C20,Química,2023,19.44
+IE,C20,Química,2024,27.21
+IE,C20,Química,2025,30.06
+IE,C21,Farmacéutica,2021,25.21
+IE,C21,Farmacéutica,2023,36.21
+IE,C21,Farmacéutica,2024,46.12
+IE,C21,Farmacéutica,2025,45.82
+IE,C22_C23,"Caucho, plástico y minerales",2021,6.88
+IE,C22_C23,"Caucho, plástico y minerales",2023,1.09
+IE,C22_C23,"Caucho, plástico y minerales",2024,32.19
+IE,C22_C23,"Caucho, plástico y minerales",2025,13.72
+IE,C24_C25,Metales,2021,5.07
+IE,C24_C25,Metales,2023,4.89
+IE,C24_C25,Metales,2024,19.13
+IE,C24_C25,Metales,2025,11.4
+IE,C26,Electrónica,2021,25.35
+IE,C26,Electrónica,2023,22.82
+IE,C26,Electrónica,2024,41.45
+IE,C26,Electrónica,2025,35.67
+IE,C27_C28,Maquinaria y equipos eléctricos,2021,6.32
+IE,C27_C28,Maquinaria y equipos eléctricos,2023,6.48
+IE,C27_C28,Maquinaria y equipos eléctricos,2024,13.77
+IE,C27_C28,Maquinaria y equipos eléctricos,2025,23.06
+IE,C29_C30,Vehículos y transporte,2021,0.0
+IE,C29_C30,Vehículos y transporte,2023,11.17
+IE,C29_C30,Vehículos y transporte,2024,12.82
+IE,C29_C30,Vehículos y transporte,2025,4.14
+IE,C31-C33,Muebles y reparación,2021,9.91
+IE,C31-C33,Muebles y reparación,2023,4.59
+IE,C31-C33,Muebles y reparación,2024,8.22
+IE,C31-C33,Muebles y reparación,2025,10.45
+IE,D35,Energía,2021,25.0
+IE,D35,Energía,2023,38.86
+IE,D35,Energía,2024,36.67
+IE,D35,Energía,2025,35.05
+IE,E,Agua y residuos,2021,1.79
+IE,E,Agua y residuos,2023,5.79
+IE,E,Agua y residuos,2024,14.86
+IE,E,Agua y residuos,2025,6.01
+IE,F,Construcción,2021,0.27
+IE,F,Construcción,2023,5.92
+IE,F,Construcción,2024,6.24
+IE,F,Construcción,2025,9.2
+IE,G45,Comercio automotor,2021,4.78
+IE,G45,Comercio automotor,2023,2.39
+IE,G45,Comercio automotor,2024,5.89
+IE,G45,Comercio automotor,2025,9.8
+IE,G46,Comercio mayorista,2021,11.74
+IE,G46,Comercio mayorista,2023,5.14
+IE,G46,Comercio mayorista,2024,15.17
+IE,G46,Comercio mayorista,2025,19.18
+IE,G47,Comercio minorista,2021,1.61
+IE,G47,Comercio minorista,2023,5.5
+IE,G47,Comercio minorista,2024,10.95
+IE,G47,Comercio minorista,2025,9.86
+IE,H,Transporte y almacenamiento,2021,4.98
+IE,H,Transporte y almacenamiento,2023,6.07
+IE,H,Transporte y almacenamiento,2024,7.87
+IE,H,Transporte y almacenamiento,2025,16.76
+IE,I55,Alojamiento,2021,3.15
+IE,I55,Alojamiento,2023,6.62
+IE,I55,Alojamiento,2024,14.26
+IE,I55,Alojamiento,2025,20.2
+IE,J58-J60,Edición y medios,2021,19.77
+IE,J58-J60,Edición y medios,2023,20.34
+IE,J58-J60,Edición y medios,2024,32.03
+IE,J58-J60,Edición y medios,2025,39.25
+IE,J61,Telecomunicaciones,2021,21.3
+IE,J61,Telecomunicaciones,2023,30.69
+IE,J61,Telecomunicaciones,2024,43.5
+IE,J61,Telecomunicaciones,2025,47.73
+IE,J62_J63,Programación y servicios de información,2021,39.88
+IE,J62_J63,Programación y servicios de información,2023,31.73
+IE,J62_J63,Programación y servicios de información,2024,55.9
+IE,J62_J63,Programación y servicios de información,2025,71.6
+IE,L68,Inmobiliario,2021,11.65
+IE,L68,Inmobiliario,2023,16.74
+IE,L68,Inmobiliario,2024,18.15
+IE,L68,Inmobiliario,2025,18.53
+IE,M69-M71,"Legal, contable, consultoría e ingeniería",2021,11.78
+IE,M69-M71,"Legal, contable, consultoría e ingeniería",2023,14.61
+IE,M69-M71,"Legal, contable, consultoría e ingeniería",2024,25.63
+IE,M69-M71,"Legal, contable, consultoría e ingeniería",2025,27.9
+IE,M72,Investigación y desarrollo,2021,92.59
+IE,M72,Investigación y desarrollo,2023,24.24
+IE,M72,Investigación y desarrollo,2024,45.52
+IE,M72,Investigación y desarrollo,2025,39.88
+IE,M73-M75,"Publicidad, estudios de mercado y veterinaria",2021,16.12
+IE,M73-M75,"Publicidad, estudios de mercado y veterinaria",2023,18.59
+IE,M73-M75,"Publicidad, estudios de mercado y veterinaria",2024,29.38
+IE,M73-M75,"Publicidad, estudios de mercado y veterinaria",2025,44.96
+IE,N77-N82_X_N79,Servicios administrativos y de apoyo,2021,12.64
+IE,N77-N82_X_N79,Servicios administrativos y de apoyo,2023,6.36
+IE,N77-N82_X_N79,Servicios administrativos y de apoyo,2024,22.85
+IE,N77-N82_X_N79,Servicios administrativos y de apoyo,2025,24.4
+IE,N79,Agencias de viajes,2021,8.11
+IE,N79,Agencias de viajes,2023,10.05
+IE,N79,Agencias de viajes,2024,52.15
+IE,N79,Agencias de viajes,2025,39.98
+IT,C10-C12,"Alimentos, bebidas y tabaco",2021,5.62
+IT,C10-C12,"Alimentos, bebidas y tabaco",2023,5.62
+IT,C10-C12,"Alimentos, bebidas y tabaco",2024,5.71
+IT,C10-C12,"Alimentos, bebidas y tabaco",2025,15.32
+IT,C10-S951_X_K,Total (sin finanzas),2021,6.17
+IT,C10-S951_X_K,Total (sin finanzas),2023,5.05
+IT,C10-S951_X_K,Total (sin finanzas),2024,8.2
+IT,C10-S951_X_K,Total (sin finanzas),2025,16.4
+IT,C13-C15,Textil y confección,2021,4.54
+IT,C13-C15,Textil y confección,2023,2.09
+IT,C13-C15,Textil y confección,2024,4.61
+IT,C13-C15,Textil y confección,2025,11.36
+IT,C16-C18,"Madera, papel e imprenta",2021,5.77
+IT,C16-C18,"Madera, papel e imprenta",2023,3.75
+IT,C16-C18,"Madera, papel e imprenta",2024,10.62
+IT,C16-C18,"Madera, papel e imprenta",2025,8.33
+IT,C19,Refinación de petróleo,2021,5.82
+IT,C20,Química,2021,5.51
+IT,C21,Farmacéutica,2021,17.51
+IT,C22_C23,"Caucho, plástico y minerales",2021,9.64
+IT,C24_C25,Metales,2021,5.14
+IT,C24_C25,Metales,2023,4.31
+IT,C24_C25,Metales,2024,7.19
+IT,C24_C25,Metales,2025,8.84
+IT,C26,Electrónica,2021,15.74
+IT,C26,Electrónica,2023,9.64
+IT,C26,Electrónica,2024,15.68
+IT,C26,Electrónica,2025,28.48
+IT,C27_C28,Maquinaria y equipos eléctricos,2021,11.47
+IT,C27_C28,Maquinaria y equipos eléctricos,2023,7.64
+IT,C27_C28,Maquinaria y equipos eléctricos,2024,9.28
+IT,C29_C30,Vehículos y transporte,2021,5.67
+IT,C29_C30,Vehículos y transporte,2023,5.34
+IT,C29_C30,Vehículos y transporte,2024,7.13
+IT,C31-C33,Muebles y reparación,2021,3.62
+IT,C31-C33,Muebles y reparación,2023,2.98
+IT,C31-C33,Muebles y reparación,2024,9.41
+IT,C31-C33,Muebles y reparación,2025,16.0
+IT,D35,Energía,2021,16.23
+IT,E,Agua y residuos,2021,6.75
+IT,F,Construcción,2021,5.24
+IT,F,Construcción,2023,2.62
+IT,F,Construcción,2024,5.24
+IT,F,Construcción,2025,10.39
+IT,G47,Comercio minorista,2021,5.45
+IT,G47,Comercio minorista,2023,3.61
+IT,G47,Comercio minorista,2024,8.88
+IT,G47,Comercio minorista,2025,14.96
+IT,H,Transporte y almacenamiento,2021,3.03
+IT,H,Transporte y almacenamiento,2023,3.45
+IT,H,Transporte y almacenamiento,2024,5.24
+IT,H,Transporte y almacenamiento,2025,11.62
+IT,I55,Alojamiento,2021,6.85
+IT,I55,Alojamiento,2023,7.21
+IT,I55,Alojamiento,2024,8.48
+IT,I55,Alojamiento,2025,19.95
+IT,J58-J60,Edición y medios,2021,11.73
+IT,J58-J60,Edición y medios,2023,8.87
+IT,J58-J60,Edición y medios,2024,24.0
+IT,J61,Telecomunicaciones,2021,18.07
+IT,J61,Telecomunicaciones,2023,13.32
+IT,J61,Telecomunicaciones,2024,27.61
+IT,J61,Telecomunicaciones,2025,37.34
+IT,J62_J63,Programación y servicios de información,2021,16.91
+IT,J62_J63,Programación y servicios de información,2023,23.62
+IT,J62_J63,Programación y servicios de información,2024,36.72
+IT,J62_J63,Programación y servicios de información,2025,52.97
+IT,L68,Inmobiliario,2021,3.19
+IT,L68,Inmobiliario,2023,2.73
+IT,L68,Inmobiliario,2024,6.2
+IT,L68,Inmobiliario,2025,13.96
+IT,M69-M71,"Legal, contable, consultoría e ingeniería",2021,8.5
+IT,M73-M75,"Publicidad, estudios de mercado y veterinaria",2021,8.18
+IT,N77-N82_X_N79,Servicios administrativos y de apoyo,2021,5.99
+IT,N77-N82_X_N79,Servicios administrativos y de apoyo,2023,6.83
+IT,N77-N82_X_N79,Servicios administrativos y de apoyo,2024,7.45
+IT,N77-N82_X_N79,Servicios administrativos y de apoyo,2025,14.91
+IT,N79,Agencias de viajes,2021,10.12
+IT,N79,Agencias de viajes,2023,4.47
+IT,N79,Agencias de viajes,2024,13.38
+LT,C10-C12,"Alimentos, bebidas y tabaco",2021,5.26
+LT,C10-C12,"Alimentos, bebidas y tabaco",2023,3.32
+LT,C10-C12,"Alimentos, bebidas y tabaco",2024,8.48
+LT,C10-C12,"Alimentos, bebidas y tabaco",2025,16.22
+LT,C10-S951_X_K,Total (sin finanzas),2021,4.45
+LT,C10-S951_X_K,Total (sin finanzas),2023,4.86
+LT,C10-S951_X_K,Total (sin finanzas),2024,8.76
+LT,C10-S951_X_K,Total (sin finanzas),2025,21.3
+LT,C13-C15,Textil y confección,2021,2.74
+LT,C13-C15,Textil y confección,2023,0.31
+LT,C13-C15,Textil y confección,2024,4.95
+LT,C13-C15,Textil y confección,2025,12.19
+LT,C16-C18,"Madera, papel e imprenta",2021,7.47
+LT,C16-C18,"Madera, papel e imprenta",2023,8.27
+LT,C16-C18,"Madera, papel e imprenta",2024,4.17
+LT,C16-C18,"Madera, papel e imprenta",2025,13.22
+LT,C22_C23,"Caucho, plástico y minerales",2024,13.25
+LT,C22_C23,"Caucho, plástico y minerales",2025,22.43
+LT,C24_C25,Metales,2021,4.52
+LT,C24_C25,Metales,2023,2.27
+LT,C24_C25,Metales,2024,7.48
+LT,C24_C25,Metales,2025,16.15
+LT,C26,Electrónica,2021,4.76
+LT,C26,Electrónica,2023,13.11
+LT,C27_C28,Maquinaria y equipos eléctricos,2021,7.8
+LT,C27_C28,Maquinaria y equipos eléctricos,2023,6.25
+LT,C27_C28,Maquinaria y equipos eléctricos,2024,16.0
+LT,C27_C28,Maquinaria y equipos eléctricos,2025,26.62
+LT,C29_C30,Vehículos y transporte,2021,4.35
+LT,C29_C30,Vehículos y transporte,2023,6.58
+LT,C31-C33,Muebles y reparación,2021,4.51
+LT,C31-C33,Muebles y reparación,2023,3.15
+LT,C31-C33,Muebles y reparación,2024,10.54
+LT,C31-C33,Muebles y reparación,2025,22.54
+LT,E,Agua y residuos,2024,7.28
+LT,F,Construcción,2021,1.11
+LT,F,Construcción,2023,2.4
+LT,F,Construcción,2024,3.42
+LT,F,Construcción,2025,16.79
+LT,G45,Comercio automotor,2021,3.49
+LT,G45,Comercio automotor,2023,3.74
+LT,G45,Comercio automotor,2024,4.5
+LT,G46,Comercio mayorista,2021,2.95
+LT,G46,Comercio mayorista,2023,4.97
+LT,G46,Comercio mayorista,2024,9.72
+LT,G46,Comercio mayorista,2025,21.4
+LT,G47,Comercio minorista,2021,2.21
+LT,G47,Comercio minorista,2023,3.96
+LT,G47,Comercio minorista,2024,6.66
+LT,G47,Comercio minorista,2025,17.94
+LT,H,Transporte y almacenamiento,2021,3.84
+LT,H,Transporte y almacenamiento,2023,4.97
+LT,H,Transporte y almacenamiento,2024,4.96
+LT,H,Transporte y almacenamiento,2025,20.02
+LT,I55,Alojamiento,2021,6.16
+LT,I55,Alojamiento,2023,2.8
+LT,I55,Alojamiento,2024,4.61
+LT,I55,Alojamiento,2025,14.97
+LT,J58-J60,Edición y medios,2021,8.6
+LT,J58-J60,Edición y medios,2023,9.41
+LT,J61,Telecomunicaciones,2021,20.0
+LT,J61,Telecomunicaciones,2023,24.24
+LT,J62_J63,Programación y servicios de información,2021,26.53
+LT,J62_J63,Programación y servicios de información,2023,30.13
+LT,J62_J63,Programación y servicios de información,2024,52.98
+LT,J62_J63,Programación y servicios de información,2025,63.37
+LT,L68,Inmobiliario,2021,1.3
+LT,L68,Inmobiliario,2023,2.65
+LT,L68,Inmobiliario,2024,5.58
+LT,L68,Inmobiliario,2025,19.03
+LT,M69-M71,"Legal, contable, consultoría e ingeniería",2024,11.31
+LT,N77-N82_X_N79,Servicios administrativos y de apoyo,2021,6.26
+LT,N77-N82_X_N79,Servicios administrativos y de apoyo,2023,4.39
+LT,N77-N82_X_N79,Servicios administrativos y de apoyo,2024,10.07
+LT,N79,Agencias de viajes,2021,7.5
+LT,N79,Agencias de viajes,2023,22.86
+LT,N79,Agencias de viajes,2024,10.0
+LU,C10-S951_X_K,Total (sin finanzas),2021,13.0
+LU,C10-S951_X_K,Total (sin finanzas),2023,14.45
+LU,C10-S951_X_K,Total (sin finanzas),2024,23.73
+LU,C10-S951_X_K,Total (sin finanzas),2025,33.61
+LU,C24_C25,Metales,2021,8.57
+LU,C24_C25,Metales,2023,9.66
+LU,C24_C25,Metales,2024,21.41
+LU,C24_C25,Metales,2025,25.33
+LU,F,Construcción,2021,11.28
+LU,F,Construcción,2023,10.03
+LU,F,Construcción,2024,19.08
+LU,F,Construcción,2025,23.98
+LU,G45,Comercio automotor,2025,30.7
+LU,G46,Comercio mayorista,2025,34.26
+LU,G47,Comercio minorista,2021,5.23
+LU,G47,Comercio minorista,2023,12.94
+LU,G47,Comercio minorista,2024,17.61
+LU,G47,Comercio minorista,2025,20.62
+LU,H,Transporte y almacenamiento,2021,10.09
+LU,H,Transporte y almacenamiento,2023,10.04
+LU,H,Transporte y almacenamiento,2024,14.54
+LU,H,Transporte y almacenamiento,2025,27.9
+LU,I55,Alojamiento,2021,3.3
+LU,I55,Alojamiento,2023,8.77
+LU,I55,Alojamiento,2024,12.74
+LU,I55,Alojamiento,2025,25.41
+LU,J62_J63,Programación y servicios de información,2025,74.1
+LU,M69-M71,"Legal, contable, consultoría e ingeniería",2025,50.49
+LV,C10-C12,"Alimentos, bebidas y tabaco",2021,2.43
+LV,C10-C12,"Alimentos, bebidas y tabaco",2023,4.12
+LV,C10-C12,"Alimentos, bebidas y tabaco",2024,11.35
+LV,C10-C12,"Alimentos, bebidas y tabaco",2025,11.8
+LV,C10-S951_X_K,Total (sin finanzas),2021,3.72
+LV,C10-S951_X_K,Total (sin finanzas),2023,4.53
+LV,C10-S951_X_K,Total (sin finanzas),2024,8.83
+LV,C10-S951_X_K,Total (sin finanzas),2025,12.21
+LV,C13-C15,Textil y confección,2021,0.0
+LV,C13-C15,Textil y confección,2023,4.51
+LV,C13-C15,Textil y confección,2024,3.95
+LV,C13-C15,Textil y confección,2025,9.22
+LV,C16-C18,"Madera, papel e imprenta",2021,0.39
+LV,C16-C18,"Madera, papel e imprenta",2023,3.7
+LV,C16-C18,"Madera, papel e imprenta",2024,6.54
+LV,C16-C18,"Madera, papel e imprenta",2025,9.74
+LV,C20,Química,2021,0.0
+LV,C20,Química,2023,9.28
+LV,C20,Química,2024,9.57
+LV,C20,Química,2025,22.26
+LV,C21,Farmacéutica,2021,18.18
+LV,C21,Farmacéutica,2023,7.69
+LV,C21,Farmacéutica,2024,16.67
+LV,C21,Farmacéutica,2025,18.18
+LV,C22_C23,"Caucho, plástico y minerales",2021,1.11
+LV,C22_C23,"Caucho, plástico y minerales",2023,3.5
+LV,C22_C23,"Caucho, plástico y minerales",2024,7.89
+LV,C22_C23,"Caucho, plástico y minerales",2025,20.0
+LV,C24_C25,Metales,2021,9.1
+LV,C24_C25,Metales,2023,2.67
+LV,C24_C25,Metales,2024,6.77
+LV,C24_C25,Metales,2025,7.9
+LV,C26,Electrónica,2021,15.56
+LV,C26,Electrónica,2023,7.29
+LV,C26,Electrónica,2024,22.58
+LV,C26,Electrónica,2025,25.59
+LV,C27_C28,Maquinaria y equipos eléctricos,2021,7.0
+LV,C27_C28,Maquinaria y equipos eléctricos,2023,10.75
+LV,C27_C28,Maquinaria y equipos eléctricos,2024,14.83
+LV,C27_C28,Maquinaria y equipos eléctricos,2025,23.9
+LV,C29_C30,Vehículos y transporte,2021,0.0
+LV,C29_C30,Vehículos y transporte,2023,10.81
+LV,C29_C30,Vehículos y transporte,2024,12.65
+LV,C29_C30,Vehículos y transporte,2025,23.43
+LV,C31-C33,Muebles y reparación,2021,1.36
+LV,C31-C33,Muebles y reparación,2023,1.41
+LV,C31-C33,Muebles y reparación,2024,8.28
+LV,C31-C33,Muebles y reparación,2025,10.3
+LV,D35,Energía,2021,2.88
+LV,D35,Energía,2023,8.36
+LV,D35,Energía,2024,9.63
+LV,D35,Energía,2025,15.54
+LV,E,Agua y residuos,2021,2.48
+LV,E,Agua y residuos,2023,0.0
+LV,E,Agua y residuos,2024,9.02
+LV,E,Agua y residuos,2025,11.84
+LV,F,Construcción,2021,3.32
+LV,F,Construcción,2023,1.51
+LV,F,Construcción,2024,5.28
+LV,F,Construcción,2025,4.89
+LV,G45,Comercio automotor,2021,4.15
+LV,G45,Comercio automotor,2023,2.37
+LV,G45,Comercio automotor,2024,5.76
+LV,G45,Comercio automotor,2025,7.19
+LV,G46,Comercio mayorista,2021,3.28
+LV,G46,Comercio mayorista,2023,3.8
+LV,G46,Comercio mayorista,2024,9.25
+LV,G46,Comercio mayorista,2025,13.13
+LV,G47,Comercio minorista,2021,2.43
+LV,G47,Comercio minorista,2023,0.84
+LV,G47,Comercio minorista,2024,4.12
+LV,G47,Comercio minorista,2025,8.37
+LV,H,Transporte y almacenamiento,2021,3.45
+LV,H,Transporte y almacenamiento,2023,4.1
+LV,H,Transporte y almacenamiento,2024,5.19
+LV,H,Transporte y almacenamiento,2025,5.9
+LV,I55,Alojamiento,2021,0.83
+LV,I55,Alojamiento,2023,1.45
+LV,I55,Alojamiento,2024,3.07
+LV,I55,Alojamiento,2025,11.72
+LV,J58-J60,Edición y medios,2021,4.7
+LV,J58-J60,Edición y medios,2023,10.15
+LV,J58-J60,Edición y medios,2024,18.31
+LV,J58-J60,Edición y medios,2025,48.17
+LV,J61,Telecomunicaciones,2021,17.92
+LV,J61,Telecomunicaciones,2023,15.43
+LV,J61,Telecomunicaciones,2024,16.96
+LV,J61,Telecomunicaciones,2025,32.41
+LV,J62_J63,Programación y servicios de información,2021,16.68
+LV,J62_J63,Programación y servicios de información,2023,23.85
+LV,J62_J63,Programación y servicios de información,2024,42.87
+LV,J62_J63,Programación y servicios de información,2025,51.52
+LV,L68,Inmobiliario,2021,2.7
+LV,L68,Inmobiliario,2023,5.85
+LV,L68,Inmobiliario,2024,7.96
+LV,L68,Inmobiliario,2025,11.45
+LV,M69-M71,"Legal, contable, consultoría e ingeniería",2021,8.53
+LV,M69-M71,"Legal, contable, consultoría e ingeniería",2023,11.02
+LV,M69-M71,"Legal, contable, consultoría e ingeniería",2024,19.95
+LV,M69-M71,"Legal, contable, consultoría e ingeniería",2025,23.64
+LV,M72,Investigación y desarrollo,2021,15.38
+LV,M72,Investigación y desarrollo,2023,21.43
+LV,M72,Investigación y desarrollo,2024,20.0
+LV,M72,Investigación y desarrollo,2025,50.0
+LV,M73-M75,"Publicidad, estudios de mercado y veterinaria",2021,10.17
+LV,M73-M75,"Publicidad, estudios de mercado y veterinaria",2023,11.33
+LV,M73-M75,"Publicidad, estudios de mercado y veterinaria",2024,30.57
+LV,M73-M75,"Publicidad, estudios de mercado y veterinaria",2025,38.57
+LV,N77-N82_X_N79,Servicios administrativos y de apoyo,2021,4.05
+LV,N77-N82_X_N79,Servicios administrativos y de apoyo,2023,6.76
+LV,N77-N82_X_N79,Servicios administrativos y de apoyo,2024,8.14
+LV,N77-N82_X_N79,Servicios administrativos y de apoyo,2025,11.73
+LV,N79,Agencias de viajes,2021,3.37
+LV,N79,Agencias de viajes,2023,3.81
+LV,N79,Agencias de viajes,2024,12.84
+LV,N79,Agencias de viajes,2025,20.54
+ME,C10-C12,"Alimentos, bebidas y tabaco",2021,0.0
+ME,C10-S951_X_K,Total (sin finanzas),2021,3.34
+ME,C10-S951_X_K,Total (sin finanzas),2023,5.61
+ME,C10-S951_X_K,Total (sin finanzas),2024,7.91
+ME,C10-S951_X_K,Total (sin finanzas),2025,10.05
+ME,C13-C15,Textil y confección,2021,0.0
+ME,C16-C18,"Madera, papel e imprenta",2021,0.0
+ME,C16-C18,"Madera, papel e imprenta",2023,12.41
+ME,C24_C25,Metales,2021,0.0
+ME,C27_C28,Maquinaria y equipos eléctricos,2021,0.0
+ME,C31-C33,Muebles y reparación,2021,0.0
+ME,E,Agua y residuos,2023,11.74
+ME,F,Construcción,2021,8.55
+ME,F,Construcción,2023,14.81
+ME,F,Construcción,2024,11.24
+ME,F,Construcción,2025,5.81
+ME,G45,Comercio automotor,2021,0.0
+ME,G46,Comercio mayorista,2021,3.1
+ME,G47,Comercio minorista,2021,0.0
+ME,H,Transporte y almacenamiento,2021,0.0
+ME,I55,Alojamiento,2021,1.32
+ME,I55,Alojamiento,2023,7.54
+ME,J58-J60,Edición y medios,2021,0.0
+ME,J61,Telecomunicaciones,2021,23.08
+ME,J62_J63,Programación y servicios de información,2021,5.0
+ME,J62_J63,Programación y servicios de información,2023,12.29
+ME,L68,Inmobiliario,2021,0.0
+ME,L68,Inmobiliario,2023,30.48
+ME,M69-M71,"Legal, contable, consultoría e ingeniería",2023,12.59
+ME,M73-M75,"Publicidad, estudios de mercado y veterinaria",2023,19.26
+ME,N77-N82_X_N79,Servicios administrativos y de apoyo,2021,5.26
+ME,N77-N82_X_N79,Servicios administrativos y de apoyo,2023,11.05
+ME,N77-N82_X_N79,Servicios administrativos y de apoyo,2024,12.36
+ME,N77-N82_X_N79,Servicios administrativos y de apoyo,2025,0.0
+ME,N79,Agencias de viajes,2021,0.0
+MK,C10-C12,"Alimentos, bebidas y tabaco",2021,0.98
+MK,C13-C15,Textil y confección,2021,0.32
+MK,C16-C18,"Madera, papel e imprenta",2021,0.0
+MK,C20,Química,2021,0.0
+MK,C21,Farmacéutica,2021,0.0
+MK,C22_C23,"Caucho, plástico y minerales",2021,0.0
+MK,C26,Electrónica,2021,14.29
+MK,C27_C28,Maquinaria y equipos eléctricos,2021,3.13
+MK,C31-C33,Muebles y reparación,2021,2.12
+MK,E,Agua y residuos,2021,3.54
+MK,F,Construcción,2021,1.82
+MK,G45,Comercio automotor,2021,0.0
+MK,G46,Comercio mayorista,2021,0.83
+MK,G47,Comercio minorista,2021,0.76
+MK,H,Transporte y almacenamiento,2021,0.66
+MK,J58-J60,Edición y medios,2021,0.0
+MK,J61,Telecomunicaciones,2021,0.0
+MK,J62_J63,Programación y servicios de información,2021,22.8
+MK,M69-M71,"Legal, contable, consultoría e ingeniería",2021,2.68
+MK,M72,Investigación y desarrollo,2021,0.0
+MK,N77-N82_X_N79,Servicios administrativos y de apoyo,2021,1.17
+MK,N79,Agencias de viajes,2021,0.0
+MT,C10-C12,"Alimentos, bebidas y tabaco",2021,3.31
+MT,C10-C12,"Alimentos, bebidas y tabaco",2023,9.97
+MT,C10-C12,"Alimentos, bebidas y tabaco",2024,7.8
+MT,C10-C12,"Alimentos, bebidas y tabaco",2025,7.95
+MT,C10-S951_X_K,Total (sin finanzas),2021,10.16
+MT,C10-S951_X_K,Total (sin finanzas),2023,13.17
+MT,C10-S951_X_K,Total (sin finanzas),2024,17.3
+MT,C10-S951_X_K,Total (sin finanzas),2025,21.51
+MT,C13-C15,Textil y confección,2025,17.7
+MT,C16-C18,"Madera, papel e imprenta",2021,0.0
+MT,C16-C18,"Madera, papel e imprenta",2023,9.45
+MT,C16-C18,"Madera, papel e imprenta",2024,21.37
+MT,C16-C18,"Madera, papel e imprenta",2025,29.74
+MT,C20,Química,2025,16.67
+MT,C21,Farmacéutica,2025,20.65
+MT,C22_C23,"Caucho, plástico y minerales",2021,9.49
+MT,C22_C23,"Caucho, plástico y minerales",2023,13.13
+MT,C22_C23,"Caucho, plástico y minerales",2024,13.39
+MT,C22_C23,"Caucho, plástico y minerales",2025,16.02
+MT,C24_C25,Metales,2023,3.41
+MT,C24_C25,Metales,2024,6.38
+MT,C24_C25,Metales,2025,2.38
+MT,C26,Electrónica,2021,11.85
+MT,C26,Electrónica,2023,20.38
+MT,C26,Electrónica,2025,66.14
+MT,C27_C28,Maquinaria y equipos eléctricos,2025,14.99
+MT,C29_C30,Vehículos y transporte,2025,41.09
+MT,C31-C33,Muebles y reparación,2021,11.65
+MT,C31-C33,Muebles y reparación,2024,20.87
+MT,C31-C33,Muebles y reparación,2025,22.83
+MT,D35,Energía,2025,50.0
+MT,E,Agua y residuos,2025,30.0
+MT,F,Construcción,2021,7.62
+MT,F,Construcción,2023,9.05
+MT,F,Construcción,2024,9.36
+MT,F,Construcción,2025,10.61
+MT,G45,Comercio automotor,2021,18.82
+MT,G45,Comercio automotor,2023,21.15
+MT,G45,Comercio automotor,2024,14.68
+MT,G45,Comercio automotor,2025,0.0
+MT,G46,Comercio mayorista,2021,6.3
+MT,G46,Comercio mayorista,2023,7.8
+MT,G46,Comercio mayorista,2024,11.83
+MT,G46,Comercio mayorista,2025,15.36
+MT,G47,Comercio minorista,2021,6.44
+MT,G47,Comercio minorista,2023,9.67
+MT,G47,Comercio minorista,2024,7.86
+MT,G47,Comercio minorista,2025,15.85
+MT,H,Transporte y almacenamiento,2021,15.0
+MT,H,Transporte y almacenamiento,2023,16.45
+MT,H,Transporte y almacenamiento,2024,20.63
+MT,H,Transporte y almacenamiento,2025,18.55
+MT,I55,Alojamiento,2021,13.25
+MT,I55,Alojamiento,2023,12.4
+MT,I55,Alojamiento,2024,17.6
+MT,I55,Alojamiento,2025,23.92
+MT,J58-J60,Edición y medios,2021,8.37
+MT,J58-J60,Edición y medios,2023,26.62
+MT,J58-J60,Edición y medios,2024,40.4
+MT,J58-J60,Edición y medios,2025,52.11
+MT,J61,Telecomunicaciones,2025,18.39
+MT,J62_J63,Programación y servicios de información,2023,35.67
+MT,J62_J63,Programación y servicios de información,2024,57.89
+MT,J62_J63,Programación y servicios de información,2025,62.9
+MT,L68,Inmobiliario,2021,14.72
+MT,L68,Inmobiliario,2023,11.76
+MT,L68,Inmobiliario,2024,12.48
+MT,L68,Inmobiliario,2025,19.79
+MT,M69-M71,"Legal, contable, consultoría e ingeniería",2021,12.5
+MT,M69-M71,"Legal, contable, consultoría e ingeniería",2023,15.18
+MT,M69-M71,"Legal, contable, consultoría e ingeniería",2024,20.76
+MT,M69-M71,"Legal, contable, consultoría e ingeniería",2025,31.95
+MT,M72,Investigación y desarrollo,2025,0.0
+MT,M73-M75,"Publicidad, estudios de mercado y veterinaria",2021,15.22
+MT,M73-M75,"Publicidad, estudios de mercado y veterinaria",2023,25.52
+MT,M73-M75,"Publicidad, estudios de mercado y veterinaria",2024,37.23
+MT,M73-M75,"Publicidad, estudios de mercado y veterinaria",2025,47.95
+MT,N77-N82_X_N79,Servicios administrativos y de apoyo,2021,9.27
+MT,N77-N82_X_N79,Servicios administrativos y de apoyo,2023,13.03
+MT,N77-N82_X_N79,Servicios administrativos y de apoyo,2024,18.53
+MT,N77-N82_X_N79,Servicios administrativos y de apoyo,2025,23.32
+MT,N79,Agencias de viajes,2023,7.44
+MT,N79,Agencias de viajes,2024,6.15
+MT,N79,Agencias de viajes,2025,22.14
+NL,C10-C12,"Alimentos, bebidas y tabaco",2021,14.74
+NL,C10-C12,"Alimentos, bebidas y tabaco",2023,10.37
+NL,C10-C12,"Alimentos, bebidas y tabaco",2024,15.76
+NL,C10-C12,"Alimentos, bebidas y tabaco",2025,22.61
+NL,C10-S951_X_K,Total (sin finanzas),2021,13.1
+NL,C10-S951_X_K,Total (sin finanzas),2023,14.1
+NL,C10-S951_X_K,Total (sin finanzas),2024,23.06
+NL,C10-S951_X_K,Total (sin finanzas),2025,33.21
+NL,C13-C15,Textil y confección,2021,10.12
+NL,C13-C15,Textil y confección,2023,10.79
+NL,C13-C15,Textil y confección,2024,17.84
+NL,C13-C15,Textil y confección,2025,23.77
+NL,C16-C18,"Madera, papel e imprenta",2021,10.52
+NL,C16-C18,"Madera, papel e imprenta",2023,7.18
+NL,C16-C18,"Madera, papel e imprenta",2024,19.04
+NL,C16-C18,"Madera, papel e imprenta",2025,25.19
+NL,C19,Refinación de petróleo,2021,60.0
+NL,C19,Refinación de petróleo,2023,8.33
+NL,C19,Refinación de petróleo,2024,19.64
+NL,C20,Química,2021,12.4
+NL,C20,Química,2023,15.72
+NL,C20,Química,2024,24.38
+NL,C20,Química,2025,37.39
+NL,C21,Farmacéutica,2021,10.36
+NL,C21,Farmacéutica,2023,25.75
+NL,C21,Farmacéutica,2024,35.46
+NL,C21,Farmacéutica,2025,48.87
+NL,C22_C23,"Caucho, plástico y minerales",2021,12.65
+NL,C22_C23,"Caucho, plástico y minerales",2023,15.08
+NL,C22_C23,"Caucho, plástico y minerales",2024,20.8
+NL,C22_C23,"Caucho, plástico y minerales",2025,31.83
+NL,C24_C25,Metales,2021,13.58
+NL,C24_C25,Metales,2023,11.14
+NL,C24_C25,Metales,2024,9.35
+NL,C24_C25,Metales,2025,27.37
+NL,C26,Electrónica,2021,18.89
+NL,C26,Electrónica,2023,19.99
+NL,C26,Electrónica,2024,31.0
+NL,C26,Electrónica,2025,40.7
+NL,C27_C28,Maquinaria y equipos eléctricos,2021,14.16
+NL,C27_C28,Maquinaria y equipos eléctricos,2023,14.8
+NL,C27_C28,Maquinaria y equipos eléctricos,2024,25.18
+NL,C27_C28,Maquinaria y equipos eléctricos,2025,38.92
+NL,C29_C30,Vehículos y transporte,2021,9.48
+NL,C29_C30,Vehículos y transporte,2023,9.74
+NL,C29_C30,Vehículos y transporte,2024,14.3
+NL,C29_C30,Vehículos y transporte,2025,23.08
+NL,C31-C33,Muebles y reparación,2021,7.17
+NL,C31-C33,Muebles y reparación,2023,9.36
+NL,C31-C33,Muebles y reparación,2024,18.77
+NL,C31-C33,Muebles y reparación,2025,22.6
+NL,D35,Energía,2021,24.78
+NL,D35,Energía,2023,47.94
+NL,D35,Energía,2024,46.84
+NL,D35,Energía,2025,54.56
+NL,E,Agua y residuos,2021,11.46
+NL,E,Agua y residuos,2023,10.63
+NL,E,Agua y residuos,2024,14.81
+NL,E,Agua y residuos,2025,21.42
+NL,F,Construcción,2021,7.39
+NL,F,Construcción,2023,4.72
+NL,F,Construcción,2024,8.88
+NL,F,Construcción,2025,21.29
+NL,G45,Comercio automotor,2021,7.25
+NL,G45,Comercio automotor,2023,7.05
+NL,G45,Comercio automotor,2024,14.48
+NL,G45,Comercio automotor,2025,18.99
+NL,G46,Comercio mayorista,2021,13.47
+NL,G46,Comercio mayorista,2023,11.82
+NL,G46,Comercio mayorista,2024,20.45
+NL,G46,Comercio mayorista,2025,34.52
+NL,G47,Comercio minorista,2021,11.31
+NL,G47,Comercio minorista,2023,16.72
+NL,G47,Comercio minorista,2024,30.12
+NL,G47,Comercio minorista,2025,27.45
+NL,H,Transporte y almacenamiento,2021,11.48
+NL,H,Transporte y almacenamiento,2023,9.06
+NL,H,Transporte y almacenamiento,2024,10.99
+NL,H,Transporte y almacenamiento,2025,19.65
+NL,I55,Alojamiento,2021,7.11
+NL,I55,Alojamiento,2023,12.01
+NL,I55,Alojamiento,2024,24.74
+NL,I55,Alojamiento,2025,21.7
+NL,J58-J60,Edición y medios,2021,17.86
+NL,J58-J60,Edición y medios,2023,32.65
+NL,J58-J60,Edición y medios,2024,47.53
+NL,J58-J60,Edición y medios,2025,59.21
+NL,J61,Telecomunicaciones,2021,26.45
+NL,J61,Telecomunicaciones,2023,35.42
+NL,J61,Telecomunicaciones,2024,52.96
+NL,J62_J63,Programación y servicios de información,2021,34.28
+NL,J62_J63,Programación y servicios de información,2023,37.59
+NL,J62_J63,Programación y servicios de información,2024,59.52
+NL,J62_J63,Programación y servicios de información,2025,71.47
+NL,L68,Inmobiliario,2021,16.76
+NL,L68,Inmobiliario,2023,21.01
+NL,L68,Inmobiliario,2024,27.96
+NL,M69-M71,"Legal, contable, consultoría e ingeniería",2021,20.64
+NL,M69-M71,"Legal, contable, consultoría e ingeniería",2023,23.01
+NL,M69-M71,"Legal, contable, consultoría e ingeniería",2024,37.96
+NL,M69-M71,"Legal, contable, consultoría e ingeniería",2025,52.78
+NL,M72,Investigación y desarrollo,2021,29.03
+NL,M72,Investigación y desarrollo,2023,31.64
+NL,M72,Investigación y desarrollo,2024,38.87
+NL,M72,Investigación y desarrollo,2025,57.12
+NL,M73-M75,"Publicidad, estudios de mercado y veterinaria",2021,15.37
+NL,M73-M75,"Publicidad, estudios de mercado y veterinaria",2023,28.94
+NL,M73-M75,"Publicidad, estudios de mercado y veterinaria",2024,46.52
+NL,M73-M75,"Publicidad, estudios de mercado y veterinaria",2025,62.53
+NL,N77-N82_X_N79,Servicios administrativos y de apoyo,2021,10.7
+NL,N77-N82_X_N79,Servicios administrativos y de apoyo,2023,12.13
+NL,N77-N82_X_N79,Servicios administrativos y de apoyo,2024,22.01
+NL,N77-N82_X_N79,Servicios administrativos y de apoyo,2025,29.99
+NL,N79,Agencias de viajes,2021,7.93
+NL,N79,Agencias de viajes,2023,13.86
+NL,N79,Agencias de viajes,2024,39.63
+NO,C10-C12,"Alimentos, bebidas y tabaco",2021,9.78
+NO,C10-C12,"Alimentos, bebidas y tabaco",2023,9.59
+NO,C10-C12,"Alimentos, bebidas y tabaco",2024,8.34
+NO,C10-C12,"Alimentos, bebidas y tabaco",2025,21.32
+NO,C10-S951_X_K,Total (sin finanzas),2021,10.82
+NO,C10-S951_X_K,Total (sin finanzas),2023,9.17
+NO,C10-S951_X_K,Total (sin finanzas),2024,20.77
+NO,C10-S951_X_K,Total (sin finanzas),2025,28.89
+NO,C13-C15,Textil y confección,2021,2.69
+NO,C13-C15,Textil y confección,2023,4.83
+NO,C13-C15,Textil y confección,2024,16.14
+NO,C13-C15,Textil y confección,2025,31.95
+NO,C16-C18,"Madera, papel e imprenta",2021,11.31
+NO,C16-C18,"Madera, papel e imprenta",2023,6.59
+NO,C16-C18,"Madera, papel e imprenta",2024,18.5
+NO,C16-C18,"Madera, papel e imprenta",2025,21.74
+NO,C20,Química,2021,22.95
+NO,C20,Química,2023,19.2
+NO,C20,Química,2024,31.38
+NO,C20,Química,2025,37.98
+NO,C21,Farmacéutica,2021,8.33
+NO,C21,Farmacéutica,2023,16.67
+NO,C21,Farmacéutica,2024,7.69
+NO,C21,Farmacéutica,2025,46.15
+NO,C22_C23,"Caucho, plástico y minerales",2021,7.52
+NO,C22_C23,"Caucho, plástico y minerales",2023,3.87
+NO,C22_C23,"Caucho, plástico y minerales",2024,12.01
+NO,C22_C23,"Caucho, plástico y minerales",2025,22.99
+NO,C24_C25,Metales,2021,2.83
+NO,C24_C25,Metales,2023,7.37
+NO,C24_C25,Metales,2024,16.56
+NO,C24_C25,Metales,2025,20.41
+NO,C26,Electrónica,2021,39.54
+NO,C26,Electrónica,2023,31.03
+NO,C26,Electrónica,2024,40.09
+NO,C26,Electrónica,2025,58.55
+NO,C27_C28,Maquinaria y equipos eléctricos,2021,14.34
+NO,C27_C28,Maquinaria y equipos eléctricos,2023,10.04
+NO,C27_C28,Maquinaria y equipos eléctricos,2024,18.52
+NO,C27_C28,Maquinaria y equipos eléctricos,2025,36.16
+NO,C29_C30,Vehículos y transporte,2021,4.17
+NO,C29_C30,Vehículos y transporte,2023,4.9
+NO,C29_C30,Vehículos y transporte,2024,20.51
+NO,C29_C30,Vehículos y transporte,2025,30.98
+NO,C31-C33,Muebles y reparación,2021,8.51
+NO,C31-C33,Muebles y reparación,2023,6.77
+NO,C31-C33,Muebles y reparación,2024,10.52
+NO,C31-C33,Muebles y reparación,2025,28.37
+NO,D35,Energía,2021,31.78
+NO,D35,Energía,2023,34.1
+NO,D35,Energía,2024,44.72
+NO,D35,Energía,2025,64.42
+NO,E,Agua y residuos,2021,14.91
+NO,E,Agua y residuos,2023,6.27
+NO,E,Agua y residuos,2024,21.63
+NO,E,Agua y residuos,2025,26.82
+NO,F,Construcción,2021,5.18
+NO,F,Construcción,2023,3.65
+NO,F,Construcción,2024,8.71
+NO,F,Construcción,2025,19.01
+NO,G45,Comercio automotor,2021,3.04
+NO,G45,Comercio automotor,2023,7.08
+NO,G45,Comercio automotor,2024,16.09
+NO,G45,Comercio automotor,2025,14.84
+NO,G46,Comercio mayorista,2021,13.62
+NO,G46,Comercio mayorista,2023,12.52
+NO,G46,Comercio mayorista,2024,21.39
+NO,G46,Comercio mayorista,2025,35.95
+NO,G47,Comercio minorista,2021,6.72
+NO,G47,Comercio minorista,2023,3.46
+NO,G47,Comercio minorista,2024,21.5
+NO,G47,Comercio minorista,2025,19.7
+NO,H,Transporte y almacenamiento,2021,3.44
+NO,H,Transporte y almacenamiento,2023,5.38
+NO,H,Transporte y almacenamiento,2024,8.87
+NO,H,Transporte y almacenamiento,2025,20.52
+NO,I55,Alojamiento,2021,2.75
+NO,I55,Alojamiento,2023,14.56
+NO,I55,Alojamiento,2024,28.09
+NO,I55,Alojamiento,2025,27.8
+NO,J58-J60,Edición y medios,2021,44.32
+NO,J58-J60,Edición y medios,2023,31.77
+NO,J58-J60,Edición y medios,2024,56.89
+NO,J58-J60,Edición y medios,2025,78.19
+NO,J61,Telecomunicaciones,2021,27.08
+NO,J61,Telecomunicaciones,2023,23.44
+NO,J61,Telecomunicaciones,2024,35.65
+NO,J61,Telecomunicaciones,2025,47.09
+NO,J62_J63,Programación y servicios de información,2021,42.45
+NO,J62_J63,Programación y servicios de información,2023,32.23
+NO,J62_J63,Programación y servicios de información,2024,67.93
+NO,J62_J63,Programación y servicios de información,2025,81.01
+NO,L68,Inmobiliario,2021,12.87
+NO,L68,Inmobiliario,2023,6.06
+NO,L68,Inmobiliario,2024,23.9
+NO,L68,Inmobiliario,2025,36.25
+NO,M69-M71,"Legal, contable, consultoría e ingeniería",2021,23.07
+NO,M69-M71,"Legal, contable, consultoría e ingeniería",2023,17.47
+NO,M69-M71,"Legal, contable, consultoría e ingeniería",2024,39.31
+NO,M69-M71,"Legal, contable, consultoría e ingeniería",2025,54.79
+NO,M72,Investigación y desarrollo,2021,41.2
+NO,M72,Investigación y desarrollo,2023,39.45
+NO,M72,Investigación y desarrollo,2024,53.56
+NO,M72,Investigación y desarrollo,2025,81.75
+NO,M73-M75,"Publicidad, estudios de mercado y veterinaria",2021,14.87
+NO,M73-M75,"Publicidad, estudios de mercado y veterinaria",2023,19.42
+NO,M73-M75,"Publicidad, estudios de mercado y veterinaria",2024,52.58
+NO,M73-M75,"Publicidad, estudios de mercado y veterinaria",2025,48.38
+NO,N77-N82_X_N79,Servicios administrativos y de apoyo,2021,14.75
+NO,N77-N82_X_N79,Servicios administrativos y de apoyo,2023,8.89
+NO,N77-N82_X_N79,Servicios administrativos y de apoyo,2024,20.46
+NO,N77-N82_X_N79,Servicios administrativos y de apoyo,2025,30.49
+NO,N79,Agencias de viajes,2021,12.18
+NO,N79,Agencias de viajes,2023,9.34
+NO,N79,Agencias de viajes,2024,37.07
+NO,N79,Agencias de viajes,2025,47.6
+PL,C10-C12,"Alimentos, bebidas y tabaco",2021,2.07
+PL,C10-C12,"Alimentos, bebidas y tabaco",2023,2.61
+PL,C10-C12,"Alimentos, bebidas y tabaco",2024,3.62
+PL,C10-C12,"Alimentos, bebidas y tabaco",2025,5.01
+PL,C10-S951_X_K,Total (sin finanzas),2021,2.86
+PL,C10-S951_X_K,Total (sin finanzas),2023,3.67
+PL,C10-S951_X_K,Total (sin finanzas),2024,5.9
+PL,C10-S951_X_K,Total (sin finanzas),2025,8.36
+PL,C13-C15,Textil y confección,2021,1.2
+PL,C13-C15,Textil y confección,2023,2.35
+PL,C13-C15,Textil y confección,2024,3.22
+PL,C13-C15,Textil y confección,2025,6.56
+PL,C16-C18,"Madera, papel e imprenta",2021,1.39
+PL,C16-C18,"Madera, papel e imprenta",2023,1.28
+PL,C16-C18,"Madera, papel e imprenta",2024,3.36
+PL,C16-C18,"Madera, papel e imprenta",2025,6.63
+PL,C19,Refinación de petróleo,2021,3.75
+PL,C19,Refinación de petróleo,2023,5.02
+PL,C19,Refinación de petróleo,2024,8.33
+PL,C20,Química,2021,4.34
+PL,C20,Química,2023,2.09
+PL,C20,Química,2024,13.87
+PL,C20,Química,2025,15.24
+PL,C21,Farmacéutica,2021,5.02
+PL,C21,Farmacéutica,2023,12.21
+PL,C21,Farmacéutica,2024,9.69
+PL,C21,Farmacéutica,2025,24.52
+PL,C22_C23,"Caucho, plástico y minerales",2021,2.9
+PL,C22_C23,"Caucho, plástico y minerales",2023,3.07
+PL,C22_C23,"Caucho, plástico y minerales",2024,6.99
+PL,C22_C23,"Caucho, plástico y minerales",2025,6.51
+PL,C24_C25,Metales,2021,1.68
+PL,C24_C25,Metales,2023,1.98
+PL,C24_C25,Metales,2024,3.33
+PL,C24_C25,Metales,2025,7.18
+PL,C26,Electrónica,2021,6.56
+PL,C26,Electrónica,2023,7.63
+PL,C26,Electrónica,2024,11.9
+PL,C26,Electrónica,2025,20.37
+PL,C27_C28,Maquinaria y equipos eléctricos,2021,2.91
+PL,C27_C28,Maquinaria y equipos eléctricos,2023,6.27
+PL,C27_C28,Maquinaria y equipos eléctricos,2024,5.89
+PL,C27_C28,Maquinaria y equipos eléctricos,2025,11.73
+PL,C29_C30,Vehículos y transporte,2021,7.24
+PL,C29_C30,Vehículos y transporte,2023,8.7
+PL,C29_C30,Vehículos y transporte,2024,13.29
+PL,C29_C30,Vehículos y transporte,2025,13.96
+PL,C31-C33,Muebles y reparación,2021,2.23
+PL,C31-C33,Muebles y reparación,2023,2.04
+PL,C31-C33,Muebles y reparación,2024,5.61
+PL,C31-C33,Muebles y reparación,2025,7.48
+PL,D35,Energía,2021,4.75
+PL,D35,Energía,2023,7.58
+PL,D35,Energía,2024,8.44
+PL,D35,Energía,2025,16.17
+PL,E,Agua y residuos,2021,0.84
+PL,E,Agua y residuos,2023,2.31
+PL,E,Agua y residuos,2024,2.53
+PL,E,Agua y residuos,2025,5.95
+PL,F,Construcción,2021,0.35
+PL,F,Construcción,2023,1.23
+PL,F,Construcción,2024,2.01
+PL,F,Construcción,2025,2.35
+PL,G45,Comercio automotor,2021,2.48
+PL,G45,Comercio automotor,2023,2.96
+PL,G45,Comercio automotor,2024,4.95
+PL,G45,Comercio automotor,2025,5.91
+PL,G46,Comercio mayorista,2021,2.97
+PL,G46,Comercio mayorista,2023,4.46
+PL,G46,Comercio mayorista,2024,5.8
+PL,G46,Comercio mayorista,2025,11.22
+PL,G47,Comercio minorista,2021,3.39
+PL,G47,Comercio minorista,2023,3.72
+PL,G47,Comercio minorista,2024,5.41
+PL,G47,Comercio minorista,2025,7.05
+PL,H,Transporte y almacenamiento,2021,1.85
+PL,H,Transporte y almacenamiento,2023,1.84
+PL,H,Transporte y almacenamiento,2024,2.46
+PL,H,Transporte y almacenamiento,2025,2.97
+PL,I55,Alojamiento,2021,1.5
+PL,I55,Alojamiento,2023,2.37
+PL,I55,Alojamiento,2024,3.04
+PL,I55,Alojamiento,2025,7.27
+PL,J58-J60,Edición y medios,2021,10.65
+PL,J58-J60,Edición y medios,2023,12.97
+PL,J58-J60,Edición y medios,2024,18.61
+PL,J58-J60,Edición y medios,2025,30.91
+PL,J61,Telecomunicaciones,2021,9.3
+PL,J61,Telecomunicaciones,2023,6.03
+PL,J61,Telecomunicaciones,2024,18.31
+PL,J61,Telecomunicaciones,2025,24.56
+PL,J62_J63,Programación y servicios de información,2021,19.19
+PL,J62_J63,Programación y servicios de información,2023,20.39
+PL,J62_J63,Programación y servicios de información,2024,38.05
+PL,J62_J63,Programación y servicios de información,2025,41.98
+PL,L68,Inmobiliario,2021,1.76
+PL,L68,Inmobiliario,2023,2.39
+PL,L68,Inmobiliario,2024,4.02
+PL,L68,Inmobiliario,2025,4.09
+PL,M69-M71,"Legal, contable, consultoría e ingeniería",2021,5.71
+PL,M69-M71,"Legal, contable, consultoría e ingeniería",2023,7.69
+PL,M69-M71,"Legal, contable, consultoría e ingeniería",2024,13.33
+PL,M69-M71,"Legal, contable, consultoría e ingeniería",2025,20.48
+PL,M73-M75,"Publicidad, estudios de mercado y veterinaria",2021,5.41
+PL,M73-M75,"Publicidad, estudios de mercado y veterinaria",2023,9.69
+PL,M73-M75,"Publicidad, estudios de mercado y veterinaria",2024,17.64
+PL,M73-M75,"Publicidad, estudios de mercado y veterinaria",2025,24.81
+PL,N77-N82_X_N79,Servicios administrativos y de apoyo,2021,4.1
+PL,N77-N82_X_N79,Servicios administrativos y de apoyo,2023,4.8
+PL,N77-N82_X_N79,Servicios administrativos y de apoyo,2024,7.57
+PL,N77-N82_X_N79,Servicios administrativos y de apoyo,2025,10.05
+PL,N79,Agencias de viajes,2021,5.92
+PL,N79,Agencias de viajes,2023,4.83
+PL,N79,Agencias de viajes,2024,12.02
+PL,N79,Agencias de viajes,2025,21.4
+PT,C10-C12,"Alimentos, bebidas y tabaco",2021,5.16
+PT,C10-C12,"Alimentos, bebidas y tabaco",2023,8.9
+PT,C10-C12,"Alimentos, bebidas y tabaco",2024,6.9
+PT,C10-C12,"Alimentos, bebidas y tabaco",2025,6.79
+PT,C10-S951_X_K,Total (sin finanzas),2021,7.2
+PT,C10-S951_X_K,Total (sin finanzas),2023,7.86
+PT,C10-S951_X_K,Total (sin finanzas),2024,8.63
+PT,C10-S951_X_K,Total (sin finanzas),2025,11.54
+PT,C13-C15,Textil y confección,2021,5.26
+PT,C13-C15,Textil y confección,2023,9.07
+PT,C13-C15,Textil y confección,2024,4.22
+PT,C13-C15,Textil y confección,2025,9.48
+PT,C16-C18,"Madera, papel e imprenta",2021,15.45
+PT,C16-C18,"Madera, papel e imprenta",2023,4.12
+PT,C16-C18,"Madera, papel e imprenta",2024,6.46
+PT,C16-C18,"Madera, papel e imprenta",2025,6.8
+PT,C19,Refinación de petróleo,2021,28.57
+PT,C19,Refinación de petróleo,2023,11.11
+PT,C19,Refinación de petróleo,2024,12.5
+PT,C19,Refinación de petróleo,2025,37.5
+PT,C20,Química,2021,9.6
+PT,C20,Química,2023,10.84
+PT,C20,Química,2024,11.62
+PT,C20,Química,2025,13.75
+PT,C21,Farmacéutica,2021,17.35
+PT,C21,Farmacéutica,2023,16.17
+PT,C21,Farmacéutica,2024,17.6
+PT,C21,Farmacéutica,2025,14.1
+PT,C22_C23,"Caucho, plástico y minerales",2021,11.38
+PT,C22_C23,"Caucho, plástico y minerales",2023,10.86
+PT,C22_C23,"Caucho, plástico y minerales",2024,12.1
+PT,C22_C23,"Caucho, plástico y minerales",2025,9.14
+PT,C24_C25,Metales,2021,5.6
+PT,C24_C25,Metales,2023,5.41
+PT,C24_C25,Metales,2024,2.15
+PT,C24_C25,Metales,2025,15.0
+PT,C26,Electrónica,2023,17.24
+PT,C26,Electrónica,2024,25.32
+PT,C26,Electrónica,2025,31.49
+PT,C27_C28,Maquinaria y equipos eléctricos,2021,16.11
+PT,C27_C28,Maquinaria y equipos eléctricos,2023,15.52
+PT,C27_C28,Maquinaria y equipos eléctricos,2024,12.73
+PT,C27_C28,Maquinaria y equipos eléctricos,2025,12.77
+PT,C29_C30,Vehículos y transporte,2021,18.6
+PT,C29_C30,Vehículos y transporte,2023,17.33
+PT,C29_C30,Vehículos y transporte,2024,17.44
+PT,C29_C30,Vehículos y transporte,2025,18.91
+PT,C31-C33,Muebles y reparación,2021,10.41
+PT,C31-C33,Muebles y reparación,2023,8.18
+PT,C31-C33,Muebles y reparación,2024,7.49
+PT,C31-C33,Muebles y reparación,2025,5.27
+PT,D35,Energía,2021,20.37
+PT,D35,Energía,2023,20.89
+PT,D35,Energía,2024,23.42
+PT,D35,Energía,2025,20.43
+PT,E,Agua y residuos,2021,9.51
+PT,E,Agua y residuos,2023,7.92
+PT,E,Agua y residuos,2024,8.43
+PT,E,Agua y residuos,2025,14.4
+PT,F,Construcción,2021,1.06
+PT,F,Construcción,2023,2.92
+PT,F,Construcción,2024,2.74
+PT,F,Construcción,2025,4.74
+PT,G45,Comercio automotor,2021,9.8
+PT,G45,Comercio automotor,2023,3.73
+PT,G45,Comercio automotor,2024,4.22
+PT,G45,Comercio automotor,2025,9.34
+PT,G46,Comercio mayorista,2021,7.38
+PT,G46,Comercio mayorista,2023,10.04
+PT,G46,Comercio mayorista,2024,4.84
+PT,G46,Comercio mayorista,2025,8.63
+PT,G47,Comercio minorista,2021,4.67
+PT,G47,Comercio minorista,2023,4.89
+PT,G47,Comercio minorista,2024,7.19
+PT,G47,Comercio minorista,2025,8.59
+PT,H,Transporte y almacenamiento,2021,7.38
+PT,H,Transporte y almacenamiento,2023,8.26
+PT,H,Transporte y almacenamiento,2024,4.9
+PT,H,Transporte y almacenamiento,2025,14.81
+PT,I55,Alojamiento,2021,1.72
+PT,I55,Alojamiento,2023,15.16
+PT,I55,Alojamiento,2024,15.49
+PT,I55,Alojamiento,2025,16.09
+PT,J58-J60,Edición y medios,2023,29.18
+PT,J58-J60,Edición y medios,2025,56.06
+PT,J61,Telecomunicaciones,2021,23.95
+PT,J61,Telecomunicaciones,2023,17.6
+PT,J61,Telecomunicaciones,2024,21.32
+PT,J61,Telecomunicaciones,2025,18.53
+PT,J62_J63,Programación y servicios de información,2023,30.91
+PT,J62_J63,Programación y servicios de información,2024,58.89
+PT,J62_J63,Programación y servicios de información,2025,54.72
+PT,L68,Inmobiliario,2021,3.58
+PT,L68,Inmobiliario,2023,7.52
+PT,L68,Inmobiliario,2025,14.8
+PT,M69-M71,"Legal, contable, consultoría e ingeniería",2021,9.26
+PT,M69-M71,"Legal, contable, consultoría e ingeniería",2023,10.5
+PT,M69-M71,"Legal, contable, consultoría e ingeniería",2025,20.06
+PT,M72,Investigación y desarrollo,2023,20.19
+PT,M72,Investigación y desarrollo,2025,45.71
+PT,M73-M75,"Publicidad, estudios de mercado y veterinaria",2023,9.9
+PT,M73-M75,"Publicidad, estudios de mercado y veterinaria",2024,10.27
+PT,N77-N82_X_N79,Servicios administrativos y de apoyo,2021,11.85
+PT,N77-N82_X_N79,Servicios administrativos y de apoyo,2023,10.59
+PT,N77-N82_X_N79,Servicios administrativos y de apoyo,2024,12.77
+PT,N77-N82_X_N79,Servicios administrativos y de apoyo,2025,9.11
+PT,N79,Agencias de viajes,2021,2.03
+PT,N79,Agencias de viajes,2023,7.01
+PT,N79,Agencias de viajes,2024,14.43
+RO,C10-C12,"Alimentos, bebidas y tabaco",2021,0.49
+RO,C10-C12,"Alimentos, bebidas y tabaco",2023,1.36
+RO,C10-C12,"Alimentos, bebidas y tabaco",2024,0.32
+RO,C10-C12,"Alimentos, bebidas y tabaco",2025,2.05
+RO,C10-S951_X_K,Total (sin finanzas),2021,1.38
+RO,C10-S951_X_K,Total (sin finanzas),2023,1.51
+RO,C10-S951_X_K,Total (sin finanzas),2024,3.07
+RO,C10-S951_X_K,Total (sin finanzas),2025,5.21
+RO,C13-C15,Textil y confección,2021,0.4
+RO,C13-C15,Textil y confección,2023,0.13
+RO,C13-C15,Textil y confección,2024,1.19
+RO,C13-C15,Textil y confección,2025,1.52
+RO,C16-C18,"Madera, papel e imprenta",2021,2.0
+RO,C16-C18,"Madera, papel e imprenta",2023,0.44
+RO,C16-C18,"Madera, papel e imprenta",2024,0.46
+RO,C16-C18,"Madera, papel e imprenta",2025,1.88
+RO,C19,Refinación de petróleo,2021,25.0
+RO,C19,Refinación de petróleo,2023,15.79
+RO,C19,Refinación de petróleo,2024,16.67
+RO,C19,Refinación de petróleo,2025,15.38
+RO,C20,Química,2021,1.54
+RO,C20,Química,2023,2.8
+RO,C20,Química,2024,3.04
+RO,C20,Química,2025,11.49
+RO,C21,Farmacéutica,2021,0.0
+RO,C21,Farmacéutica,2023,5.39
+RO,C21,Farmacéutica,2024,3.66
+RO,C21,Farmacéutica,2025,7.12
+RO,C22_C23,"Caucho, plástico y minerales",2021,1.06
+RO,C22_C23,"Caucho, plástico y minerales",2023,1.81
+RO,C22_C23,"Caucho, plástico y minerales",2024,2.07
+RO,C22_C23,"Caucho, plástico y minerales",2025,2.56
+RO,C24_C25,Metales,2021,1.84
+RO,C24_C25,Metales,2023,0.57
+RO,C24_C25,Metales,2024,0.62
+RO,C24_C25,Metales,2025,2.78
+RO,C26,Electrónica,2021,5.98
+RO,C26,Electrónica,2023,5.25
+RO,C26,Electrónica,2024,9.74
+RO,C26,Electrónica,2025,15.54
+RO,C27_C28,Maquinaria y equipos eléctricos,2021,2.5
+RO,C27_C28,Maquinaria y equipos eléctricos,2023,1.07
+RO,C27_C28,Maquinaria y equipos eléctricos,2024,1.75
+RO,C27_C28,Maquinaria y equipos eléctricos,2025,6.36
+RO,C29_C30,Vehículos y transporte,2021,4.5
+RO,C29_C30,Vehículos y transporte,2023,2.06
+RO,C29_C30,Vehículos y transporte,2024,6.56
+RO,C29_C30,Vehículos y transporte,2025,9.0
+RO,C31-C33,Muebles y reparación,2021,0.49
+RO,C31-C33,Muebles y reparación,2023,3.08
+RO,C31-C33,Muebles y reparación,2024,0.44
+RO,C31-C33,Muebles y reparación,2025,3.66
+RO,D35,Energía,2021,1.84
+RO,D35,Energía,2023,5.61
+RO,D35,Energía,2024,4.22
+RO,D35,Energía,2025,6.47
+RO,E,Agua y residuos,2021,0.59
+RO,E,Agua y residuos,2023,0.58
+RO,E,Agua y residuos,2024,2.17
+RO,E,Agua y residuos,2025,3.24
+RO,F,Construcción,2021,0.05
+RO,F,Construcción,2023,0.13
+RO,F,Construcción,2024,0.18
+RO,F,Construcción,2025,2.65
+RO,G45,Comercio automotor,2021,0.07
+RO,G45,Comercio automotor,2023,0.65
+RO,G45,Comercio automotor,2024,7.59
+RO,G45,Comercio automotor,2025,3.33
+RO,G46,Comercio mayorista,2021,0.42
+RO,G46,Comercio mayorista,2023,1.6
+RO,G46,Comercio mayorista,2024,3.63
+RO,G46,Comercio mayorista,2025,6.68
+RO,G47,Comercio minorista,2021,0.93
+RO,G47,Comercio minorista,2023,1.16
+RO,G47,Comercio minorista,2024,2.35
+RO,G47,Comercio minorista,2025,1.73
+RO,H,Transporte y almacenamiento,2021,0.31
+RO,H,Transporte y almacenamiento,2023,0.36
+RO,H,Transporte y almacenamiento,2024,2.73
+RO,H,Transporte y almacenamiento,2025,3.07
+RO,I55,Alojamiento,2021,1.1
+RO,I55,Alojamiento,2023,0.11
+RO,I55,Alojamiento,2024,0.26
+RO,I55,Alojamiento,2025,0.66
+RO,J58-J60,Edición y medios,2021,4.83
+RO,J58-J60,Edición y medios,2023,13.38
+RO,J58-J60,Edición y medios,2024,18.54
+RO,J58-J60,Edición y medios,2025,30.3
+RO,J61,Telecomunicaciones,2021,0.5
+RO,J61,Telecomunicaciones,2023,3.82
+RO,J61,Telecomunicaciones,2024,5.5
+RO,J61,Telecomunicaciones,2025,13.88
+RO,J62_J63,Programación y servicios de información,2021,11.44
+RO,J62_J63,Programación y servicios de información,2023,7.11
+RO,J62_J63,Programación y servicios de información,2024,15.92
+RO,J62_J63,Programación y servicios de información,2025,34.19
+RO,L68,Inmobiliario,2021,0.39
+RO,L68,Inmobiliario,2023,0.0
+RO,L68,Inmobiliario,2024,3.81
+RO,L68,Inmobiliario,2025,0.58
+RO,M69-M71,"Legal, contable, consultoría e ingeniería",2021,10.23
+RO,M69-M71,"Legal, contable, consultoría e ingeniería",2023,6.45
+RO,M69-M71,"Legal, contable, consultoría e ingeniería",2024,7.57
+RO,M69-M71,"Legal, contable, consultoría e ingeniería",2025,15.17
+RO,M72,Investigación y desarrollo,2021,2.87
+RO,M72,Investigación y desarrollo,2023,5.8
+RO,M72,Investigación y desarrollo,2024,9.15
+RO,M72,Investigación y desarrollo,2025,17.75
+RO,M73-M75,"Publicidad, estudios de mercado y veterinaria",2021,0.67
+RO,M73-M75,"Publicidad, estudios de mercado y veterinaria",2023,9.49
+RO,M73-M75,"Publicidad, estudios de mercado y veterinaria",2024,12.82
+RO,M73-M75,"Publicidad, estudios de mercado y veterinaria",2025,16.33
+RO,N77-N82_X_N79,Servicios administrativos y de apoyo,2021,2.19
+RO,N77-N82_X_N79,Servicios administrativos y de apoyo,2023,1.29
+RO,N77-N82_X_N79,Servicios administrativos y de apoyo,2024,5.24
+RO,N77-N82_X_N79,Servicios administrativos y de apoyo,2025,4.87
+RO,N79,Agencias de viajes,2023,7.16
+RO,N79,Agencias de viajes,2024,6.62
+RO,N79,Agencias de viajes,2025,8.55
+RS,C10-C12,"Alimentos, bebidas y tabaco",2021,1.6
+RS,C10-C12,"Alimentos, bebidas y tabaco",2023,0.29
+RS,C10-C12,"Alimentos, bebidas y tabaco",2024,2.11
+RS,C10-C12,"Alimentos, bebidas y tabaco",2025,1.48
+RS,C10-S951_X_K,Total (sin finanzas),2021,0.9
+RS,C10-S951_X_K,Total (sin finanzas),2023,1.82
+RS,C10-S951_X_K,Total (sin finanzas),2024,6.95
+RS,C10-S951_X_K,Total (sin finanzas),2025,10.12
+RS,C13-C15,Textil y confección,2021,0.0
+RS,C13-C15,Textil y confección,2023,0.24
+RS,C13-C15,Textil y confección,2024,4.34
+RS,C13-C15,Textil y confección,2025,7.62
+RS,C16-C18,"Madera, papel e imprenta",2021,0.84
+RS,C16-C18,"Madera, papel e imprenta",2023,1.42
+RS,C16-C18,"Madera, papel e imprenta",2024,5.45
+RS,C16-C18,"Madera, papel e imprenta",2025,6.17
+RS,C19,Refinación de petróleo,2023,0.0
+RS,C19,Refinación de petróleo,2024,50.0
+RS,C19,Refinación de petróleo,2025,0.0
+RS,C20,Química,2021,0.0
+RS,C20,Química,2023,0.78
+RS,C20,Química,2024,0.74
+RS,C20,Química,2025,7.89
+RS,C21,Farmacéutica,2021,0.0
+RS,C21,Farmacéutica,2023,0.0
+RS,C21,Farmacéutica,2024,0.0
+RS,C21,Farmacéutica,2025,5.56
+RS,C22_C23,"Caucho, plástico y minerales",2021,4.91
+RS,C22_C23,"Caucho, plástico y minerales",2023,0.23
+RS,C22_C23,"Caucho, plástico y minerales",2024,13.75
+RS,C22_C23,"Caucho, plástico y minerales",2025,14.32
+RS,C24_C25,Metales,2021,0.0
+RS,C24_C25,Metales,2023,0.16
+RS,C24_C25,Metales,2024,8.12
+RS,C24_C25,Metales,2025,2.62
+RS,C26,Electrónica,2021,3.43
+RS,C26,Electrónica,2023,17.77
+RS,C26,Electrónica,2024,11.11
+RS,C26,Electrónica,2025,24.61
+RS,C27_C28,Maquinaria y equipos eléctricos,2021,0.84
+RS,C27_C28,Maquinaria y equipos eléctricos,2023,0.29
+RS,C27_C28,Maquinaria y equipos eléctricos,2024,5.07
+RS,C27_C28,Maquinaria y equipos eléctricos,2025,9.13
+RS,C29_C30,Vehículos y transporte,2021,3.85
+RS,C29_C30,Vehículos y transporte,2023,1.85
+RS,C29_C30,Vehículos y transporte,2024,7.76
+RS,C29_C30,Vehículos y transporte,2025,11.53
+RS,C31-C33,Muebles y reparación,2021,2.13
+RS,C31-C33,Muebles y reparación,2023,0.0
+RS,C31-C33,Muebles y reparación,2024,4.76
+RS,C31-C33,Muebles y reparación,2025,7.07
+RS,D35,Energía,2021,1.67
+RS,D35,Energía,2023,2.53
+RS,D35,Energía,2024,5.06
+RS,D35,Energía,2025,5.0
+RS,E,Agua y residuos,2021,0.0
+RS,E,Agua y residuos,2023,0.0
+RS,E,Agua y residuos,2024,5.3
+RS,E,Agua y residuos,2025,2.62
+RS,F,Construcción,2021,0.0
+RS,F,Construcción,2023,0.0
+RS,F,Construcción,2024,0.53
+RS,F,Construcción,2025,0.39
+RS,G45,Comercio automotor,2021,0.0
+RS,G45,Comercio automotor,2023,1.86
+RS,G45,Comercio automotor,2024,0.67
+RS,G45,Comercio automotor,2025,2.22
+RS,G46,Comercio mayorista,2021,0.0
+RS,G46,Comercio mayorista,2023,0.11
+RS,G46,Comercio mayorista,2024,5.48
+RS,G46,Comercio mayorista,2025,14.41
+RS,G47,Comercio minorista,2021,0.0
+RS,G47,Comercio minorista,2023,1.02
+RS,G47,Comercio minorista,2024,3.05
+RS,G47,Comercio minorista,2025,3.89
+RS,H,Transporte y almacenamiento,2021,1.1
+RS,H,Transporte y almacenamiento,2023,0.09
+RS,H,Transporte y almacenamiento,2024,9.49
+RS,H,Transporte y almacenamiento,2025,13.69
+RS,I55,Alojamiento,2021,0.0
+RS,I55,Alojamiento,2023,3.39
+RS,I55,Alojamiento,2024,0.43
+RS,I55,Alojamiento,2025,10.52
+RS,J58-J60,Edición y medios,2021,8.44
+RS,J58-J60,Edición y medios,2023,6.27
+RS,J58-J60,Edición y medios,2024,6.88
+RS,J58-J60,Edición y medios,2025,29.39
+RS,J61,Telecomunicaciones,2021,10.2
+RS,J61,Telecomunicaciones,2023,0.0
+RS,J61,Telecomunicaciones,2024,18.18
+RS,J61,Telecomunicaciones,2025,22.31
+RS,J62_J63,Programación y servicios de información,2021,6.14
+RS,J62_J63,Programación y servicios de información,2023,13.87
+RS,J62_J63,Programación y servicios de información,2024,34.12
+RS,J62_J63,Programación y servicios de información,2025,45.24
+RS,L68,Inmobiliario,2021,0.0
+RS,L68,Inmobiliario,2023,0.0
+RS,L68,Inmobiliario,2024,0.0
+RS,L68,Inmobiliario,2025,5.53
+RS,M69-M71,"Legal, contable, consultoría e ingeniería",2021,0.0
+RS,M69-M71,"Legal, contable, consultoría e ingeniería",2023,7.5
+RS,M69-M71,"Legal, contable, consultoría e ingeniería",2024,8.54
+RS,M69-M71,"Legal, contable, consultoría e ingeniería",2025,4.21
+RS,M72,Investigación y desarrollo,2021,0.0
+RS,M72,Investigación y desarrollo,2023,4.63
+RS,M72,Investigación y desarrollo,2024,6.47
+RS,M72,Investigación y desarrollo,2025,24.95
+RS,M73-M75,"Publicidad, estudios de mercado y veterinaria",2021,0.34
+RS,M73-M75,"Publicidad, estudios de mercado y veterinaria",2023,2.97
+RS,M73-M75,"Publicidad, estudios de mercado y veterinaria",2024,32.96
+RS,M73-M75,"Publicidad, estudios de mercado y veterinaria",2025,25.63
+RS,N77-N82_X_N79,Servicios administrativos y de apoyo,2021,0.49
+RS,N77-N82_X_N79,Servicios administrativos y de apoyo,2023,0.2
+RS,N77-N82_X_N79,Servicios administrativos y de apoyo,2024,2.16
+RS,N77-N82_X_N79,Servicios administrativos y de apoyo,2025,2.23
+RS,N79,Agencias de viajes,2021,5.26
+RS,N79,Agencias de viajes,2023,2.5
+RS,N79,Agencias de viajes,2024,20.93
+RS,N79,Agencias de viajes,2025,28.05
+SE,C10-C12,"Alimentos, bebidas y tabaco",2021,6.65
+SE,C10-C12,"Alimentos, bebidas y tabaco",2023,4.71
+SE,C10-C12,"Alimentos, bebidas y tabaco",2024,17.24
+SE,C10-C12,"Alimentos, bebidas y tabaco",2025,21.39
+SE,C10-S951_X_K,Total (sin finanzas),2021,9.92
+SE,C10-S951_X_K,Total (sin finanzas),2023,10.37
+SE,C10-S951_X_K,Total (sin finanzas),2024,25.09
+SE,C10-S951_X_K,Total (sin finanzas),2025,35.04
+SE,C13-C15,Textil y confección,2021,1.82
+SE,C13-C15,Textil y confección,2023,7.46
+SE,C13-C15,Textil y confección,2024,16.79
+SE,C13-C15,Textil y confección,2025,26.5
+SE,C16-C18,"Madera, papel e imprenta",2021,9.96
+SE,C16-C18,"Madera, papel e imprenta",2023,4.84
+SE,C16-C18,"Madera, papel e imprenta",2024,17.56
+SE,C16-C18,"Madera, papel e imprenta",2025,35.82
+SE,C19,Refinación de petróleo,2021,15.38
+SE,C19,Refinación de petróleo,2023,30.0
+SE,C19,Refinación de petróleo,2024,50.0
+SE,C19,Refinación de petróleo,2025,87.5
+SE,C20,Química,2021,13.84
+SE,C20,Química,2023,7.13
+SE,C20,Química,2024,20.79
+SE,C20,Química,2025,48.13
+SE,C21,Farmacéutica,2021,16.67
+SE,C21,Farmacéutica,2023,19.93
+SE,C21,Farmacéutica,2024,26.97
+SE,C22_C23,"Caucho, plástico y minerales",2021,11.26
+SE,C22_C23,"Caucho, plástico y minerales",2023,7.94
+SE,C22_C23,"Caucho, plástico y minerales",2024,15.8
+SE,C22_C23,"Caucho, plástico y minerales",2025,37.4
+SE,C24_C25,Metales,2021,9.31
+SE,C24_C25,Metales,2023,5.35
+SE,C24_C25,Metales,2024,15.84
+SE,C24_C25,Metales,2025,27.53
+SE,C26,Electrónica,2021,21.36
+SE,C26,Electrónica,2023,19.02
+SE,C26,Electrónica,2024,31.77
+SE,C26,Electrónica,2025,49.99
+SE,C27_C28,Maquinaria y equipos eléctricos,2021,6.57
+SE,C27_C28,Maquinaria y equipos eléctricos,2023,10.14
+SE,C29_C30,Vehículos y transporte,2021,12.14
+SE,C29_C30,Vehículos y transporte,2024,9.42
+SE,C31-C33,Muebles y reparación,2021,3.72
+SE,C31-C33,Muebles y reparación,2023,6.37
+SE,D35,Energía,2021,25.06
+SE,D35,Energía,2023,20.1
+SE,D35,Energía,2024,40.71
+SE,D35,Energía,2025,53.4
+SE,E,Agua y residuos,2021,9.58
+SE,E,Agua y residuos,2023,7.83
+SE,E,Agua y residuos,2024,20.32
+SE,E,Agua y residuos,2025,36.16
+SE,F,Construcción,2021,2.32
+SE,F,Construcción,2023,2.78
+SE,F,Construcción,2024,13.15
+SE,F,Construcción,2025,14.9
+SE,G45,Comercio automotor,2021,6.91
+SE,G45,Comercio automotor,2023,12.32
+SE,G45,Comercio automotor,2024,13.48
+SE,G45,Comercio automotor,2025,24.83
+SE,G46,Comercio mayorista,2021,8.5
+SE,G46,Comercio mayorista,2023,11.57
+SE,G46,Comercio mayorista,2024,30.83
+SE,G46,Comercio mayorista,2025,46.92
+SE,G47,Comercio minorista,2021,16.75
+SE,G47,Comercio minorista,2023,9.69
+SE,G47,Comercio minorista,2024,17.65
+SE,G47,Comercio minorista,2025,23.59
+SE,H,Transporte y almacenamiento,2021,3.71
+SE,H,Transporte y almacenamiento,2023,4.74
+SE,H,Transporte y almacenamiento,2024,15.54
+SE,H,Transporte y almacenamiento,2025,12.17
+SE,I55,Alojamiento,2021,7.15
+SE,I55,Alojamiento,2023,9.89
+SE,I55,Alojamiento,2024,16.15
+SE,I55,Alojamiento,2025,40.68
+SE,J58-J60,Edición y medios,2021,32.85
+SE,J58-J60,Edición y medios,2025,85.8
+SE,J61,Telecomunicaciones,2021,34.11
+SE,J61,Telecomunicaciones,2023,26.46
+SE,J62_J63,Programación y servicios de información,2021,29.91
+SE,J62_J63,Programación y servicios de información,2023,40.87
+SE,J62_J63,Programación y servicios de información,2024,72.42
+SE,J62_J63,Programación y servicios de información,2025,89.61
+SE,L68,Inmobiliario,2021,9.6
+SE,L68,Inmobiliario,2023,17.75
+SE,L68,Inmobiliario,2024,28.97
+SE,L68,Inmobiliario,2025,56.44
+SE,M69-M71,"Legal, contable, consultoría e ingeniería",2021,15.45
+SE,M69-M71,"Legal, contable, consultoría e ingeniería",2023,19.24
+SE,M69-M71,"Legal, contable, consultoría e ingeniería",2024,52.88
+SE,M69-M71,"Legal, contable, consultoría e ingeniería",2025,64.89
+SE,M72,Investigación y desarrollo,2021,29.02
+SE,M72,Investigación y desarrollo,2023,23.62
+SE,M72,Investigación y desarrollo,2024,48.23
+SE,M72,Investigación y desarrollo,2025,68.49
+SE,M73-M75,"Publicidad, estudios de mercado y veterinaria",2021,16.64
+SE,M73-M75,"Publicidad, estudios de mercado y veterinaria",2023,24.82
+SE,M73-M75,"Publicidad, estudios de mercado y veterinaria",2024,58.29
+SE,M73-M75,"Publicidad, estudios de mercado y veterinaria",2025,63.82
+SE,N77-N82_X_N79,Servicios administrativos y de apoyo,2021,8.28
+SE,N77-N82_X_N79,Servicios administrativos y de apoyo,2023,8.02
+SE,N77-N82_X_N79,Servicios administrativos y de apoyo,2024,21.38
+SE,N77-N82_X_N79,Servicios administrativos y de apoyo,2025,31.08
+SE,N79,Agencias de viajes,2021,15.09
+SE,N79,Agencias de viajes,2023,15.77
+SE,N79,Agencias de viajes,2024,27.55
+SI,C10-C12,"Alimentos, bebidas y tabaco",2021,5.69
+SI,C10-C12,"Alimentos, bebidas y tabaco",2023,5.19
+SI,C10-C12,"Alimentos, bebidas y tabaco",2024,6.79
+SI,C10-C12,"Alimentos, bebidas y tabaco",2025,17.54
+SI,C10-S951_X_K,Total (sin finanzas),2021,11.73
+SI,C10-S951_X_K,Total (sin finanzas),2023,11.37
+SI,C10-S951_X_K,Total (sin finanzas),2024,20.89
+SI,C10-S951_X_K,Total (sin finanzas),2025,21.61
+SI,C13-C15,Textil y confección,2021,12.5
+SI,C13-C15,Textil y confección,2024,15.75
+SI,C13-C15,Textil y confección,2025,7.84
+SI,C16-C18,"Madera, papel e imprenta",2021,5.52
+SI,C16-C18,"Madera, papel e imprenta",2023,7.1
+SI,C16-C18,"Madera, papel e imprenta",2024,19.04
+SI,C16-C18,"Madera, papel e imprenta",2025,23.61
+SI,C20,Química,2021,45.74
+SI,C22_C23,"Caucho, plástico y minerales",2021,15.92
+SI,C22_C23,"Caucho, plástico y minerales",2023,17.56
+SI,C22_C23,"Caucho, plástico y minerales",2024,18.15
+SI,C22_C23,"Caucho, plástico y minerales",2025,21.89
+SI,C24_C25,Metales,2021,11.9
+SI,C24_C25,Metales,2023,7.78
+SI,C24_C25,Metales,2024,17.19
+SI,C24_C25,Metales,2025,17.39
+SI,C26,Electrónica,2021,17.5
+SI,C26,Electrónica,2023,24.25
+SI,C26,Electrónica,2024,69.47
+SI,C26,Electrónica,2025,39.93
+SI,C27_C28,Maquinaria y equipos eléctricos,2021,18.87
+SI,C27_C28,Maquinaria y equipos eléctricos,2023,22.33
+SI,C27_C28,Maquinaria y equipos eléctricos,2024,31.83
+SI,C27_C28,Maquinaria y equipos eléctricos,2025,43.26
+SI,C29_C30,Vehículos y transporte,2021,39.32
+SI,C29_C30,Vehículos y transporte,2023,34.42
+SI,C29_C30,Vehículos y transporte,2024,20.83
+SI,C29_C30,Vehículos y transporte,2025,31.63
+SI,C31-C33,Muebles y reparación,2021,4.98
+SI,C31-C33,Muebles y reparación,2023,13.41
+SI,C31-C33,Muebles y reparación,2024,25.21
+SI,C31-C33,Muebles y reparación,2025,23.73
+SI,D35,Energía,2021,60.29
+SI,D35,Energía,2023,84.69
+SI,D35,Energía,2025,75.86
+SI,E,Agua y residuos,2021,3.62
+SI,E,Agua y residuos,2023,0.0
+SI,E,Agua y residuos,2024,7.76
+SI,E,Agua y residuos,2025,27.17
+SI,F,Construcción,2021,4.16
+SI,F,Construcción,2023,3.5
+SI,F,Construcción,2024,11.94
+SI,F,Construcción,2025,5.55
+SI,G45,Comercio automotor,2021,5.22
+SI,G45,Comercio automotor,2023,3.22
+SI,G45,Comercio automotor,2024,18.77
+SI,G45,Comercio automotor,2025,16.43
+SI,G46,Comercio mayorista,2021,12.28
+SI,G46,Comercio mayorista,2023,17.15
+SI,G46,Comercio mayorista,2024,25.12
+SI,G46,Comercio mayorista,2025,35.13
+SI,G47,Comercio minorista,2021,12.21
+SI,G47,Comercio minorista,2023,16.55
+SI,G47,Comercio minorista,2024,23.06
+SI,G47,Comercio minorista,2025,28.26
+SI,H,Transporte y almacenamiento,2021,12.52
+SI,H,Transporte y almacenamiento,2023,7.5
+SI,H,Transporte y almacenamiento,2024,18.97
+SI,H,Transporte y almacenamiento,2025,8.51
+SI,I55,Alojamiento,2021,6.7
+SI,I55,Alojamiento,2023,3.15
+SI,I55,Alojamiento,2024,37.24
+SI,I55,Alojamiento,2025,18.7
+SI,J58-J60,Edición y medios,2021,54.57
+SI,J58-J60,Edición y medios,2023,13.89
+SI,J58-J60,Edición y medios,2025,60.13
+SI,J61,Telecomunicaciones,2025,18.56
+SI,J62_J63,Programación y servicios de información,2021,36.52
+SI,J62_J63,Programación y servicios de información,2023,32.4
+SI,J62_J63,Programación y servicios de información,2024,56.65
+SI,J62_J63,Programación y servicios de información,2025,73.05
+SI,L68,Inmobiliario,2023,10.39
+SI,L68,Inmobiliario,2024,8.17
+SI,L68,Inmobiliario,2025,23.15
+SI,M69-M71,"Legal, contable, consultoría e ingeniería",2021,18.01
+SI,M69-M71,"Legal, contable, consultoría e ingeniería",2023,16.79
+SI,M69-M71,"Legal, contable, consultoría e ingeniería",2024,27.36
+SI,M69-M71,"Legal, contable, consultoría e ingeniería",2025,24.92
+SI,M72,Investigación y desarrollo,2021,13.1
+SI,M72,Investigación y desarrollo,2023,52.6
+SI,M72,Investigación y desarrollo,2025,33.57
+SI,M73-M75,"Publicidad, estudios de mercado y veterinaria",2021,22.8
+SI,M73-M75,"Publicidad, estudios de mercado y veterinaria",2023,20.6
+SI,M73-M75,"Publicidad, estudios de mercado y veterinaria",2024,37.14
+SI,M73-M75,"Publicidad, estudios de mercado y veterinaria",2025,36.58
+SI,N77-N82_X_N79,Servicios administrativos y de apoyo,2021,8.22
+SI,N77-N82_X_N79,Servicios administrativos y de apoyo,2023,2.67
+SI,N77-N82_X_N79,Servicios administrativos y de apoyo,2024,6.19
+SI,N77-N82_X_N79,Servicios administrativos y de apoyo,2025,19.73
+SI,N79,Agencias de viajes,2021,25.17
+SI,N79,Agencias de viajes,2023,13.02
+SI,N79,Agencias de viajes,2024,29.48
+SI,N79,Agencias de viajes,2025,27.46
+SK,C10-C12,"Alimentos, bebidas y tabaco",2021,4.03
+SK,C10-C12,"Alimentos, bebidas y tabaco",2023,5.15
+SK,C10-C12,"Alimentos, bebidas y tabaco",2024,4.88
+SK,C10-C12,"Alimentos, bebidas y tabaco",2025,10.32
+SK,C10-S951_X_K,Total (sin finanzas),2021,5.19
+SK,C10-S951_X_K,Total (sin finanzas),2023,7.04
+SK,C10-S951_X_K,Total (sin finanzas),2024,10.78
+SK,C10-S951_X_K,Total (sin finanzas),2025,18.0
+SK,C13-C15,Textil y confección,2021,3.33
+SK,C13-C15,Textil y confección,2023,1.91
+SK,C13-C15,Textil y confección,2024,1.97
+SK,C13-C15,Textil y confección,2025,13.33
+SK,C16-C18,"Madera, papel e imprenta",2021,3.71
+SK,C16-C18,"Madera, papel e imprenta",2023,4.32
+SK,C16-C18,"Madera, papel e imprenta",2024,4.64
+SK,C16-C18,"Madera, papel e imprenta",2025,13.87
+SK,C19,Refinación de petróleo,2021,33.33
+SK,C19,Refinación de petróleo,2023,33.33
+SK,C19,Refinación de petróleo,2024,33.33
+SK,C19,Refinación de petróleo,2025,66.67
+SK,C20,Química,2021,9.18
+SK,C20,Química,2023,5.66
+SK,C20,Química,2024,14.22
+SK,C20,Química,2025,22.84
+SK,C21,Farmacéutica,2021,0.0
+SK,C21,Farmacéutica,2023,5.56
+SK,C21,Farmacéutica,2024,11.4
+SK,C21,Farmacéutica,2025,21.05
+SK,C22_C23,"Caucho, plástico y minerales",2021,5.1
+SK,C22_C23,"Caucho, plástico y minerales",2023,5.15
+SK,C22_C23,"Caucho, plástico y minerales",2024,9.35
+SK,C22_C23,"Caucho, plástico y minerales",2025,18.27
+SK,C24_C25,Metales,2021,5.25
+SK,C24_C25,Metales,2023,6.79
+SK,C24_C25,Metales,2024,6.21
+SK,C24_C25,Metales,2025,16.43
+SK,C26,Electrónica,2021,4.3
+SK,C26,Electrónica,2023,12.44
+SK,C26,Electrónica,2024,19.88
+SK,C26,Electrónica,2025,27.02
+SK,C27_C28,Maquinaria y equipos eléctricos,2021,8.46
+SK,C27_C28,Maquinaria y equipos eléctricos,2023,9.08
+SK,C27_C28,Maquinaria y equipos eléctricos,2024,16.67
+SK,C27_C28,Maquinaria y equipos eléctricos,2025,17.47
+SK,C29_C30,Vehículos y transporte,2021,10.06
+SK,C29_C30,Vehículos y transporte,2023,9.53
+SK,C29_C30,Vehículos y transporte,2024,15.85
+SK,C29_C30,Vehículos y transporte,2025,24.1
+SK,C31-C33,Muebles y reparación,2021,4.36
+SK,C31-C33,Muebles y reparación,2023,3.75
+SK,C31-C33,Muebles y reparación,2024,3.01
+SK,C31-C33,Muebles y reparación,2025,11.64
+SK,D35,Energía,2021,6.63
+SK,D35,Energía,2023,9.98
+SK,D35,Energía,2024,13.07
+SK,D35,Energía,2025,13.22
+SK,E,Agua y residuos,2021,2.66
+SK,E,Agua y residuos,2023,2.13
+SK,E,Agua y residuos,2024,5.38
+SK,E,Agua y residuos,2025,8.33
+SK,F,Construcción,2021,2.12
+SK,F,Construcción,2023,4.08
+SK,F,Construcción,2024,6.31
+SK,F,Construcción,2025,8.59
+SK,G45,Comercio automotor,2021,4.05
+SK,G45,Comercio automotor,2023,7.11
+SK,G45,Comercio automotor,2024,4.92
+SK,G45,Comercio automotor,2025,13.95
+SK,G46,Comercio mayorista,2021,5.68
+SK,G46,Comercio mayorista,2023,7.97
+SK,G46,Comercio mayorista,2024,12.71
+SK,G46,Comercio mayorista,2025,17.18
+SK,G47,Comercio minorista,2021,4.06
+SK,G47,Comercio minorista,2023,5.41
+SK,G47,Comercio minorista,2024,12.85
+SK,G47,Comercio minorista,2025,24.51
+SK,H,Transporte y almacenamiento,2021,6.23
+SK,H,Transporte y almacenamiento,2023,3.32
+SK,H,Transporte y almacenamiento,2024,8.22
+SK,H,Transporte y almacenamiento,2025,15.78
+SK,I55,Alojamiento,2021,4.38
+SK,I55,Alojamiento,2023,8.05
+SK,I55,Alojamiento,2024,4.24
+SK,I55,Alojamiento,2025,14.61
+SK,J58-J60,Edición y medios,2021,12.51
+SK,J58-J60,Edición y medios,2023,13.58
+SK,J58-J60,Edición y medios,2024,32.23
+SK,J58-J60,Edición y medios,2025,54.46
+SK,J61,Telecomunicaciones,2021,9.52
+SK,J61,Telecomunicaciones,2023,12.5
+SK,J61,Telecomunicaciones,2024,29.66
+SK,J61,Telecomunicaciones,2025,45.66
+SK,J62_J63,Programación y servicios de información,2021,19.63
+SK,J62_J63,Programación y servicios de información,2023,23.28
+SK,J62_J63,Programación y servicios de información,2024,28.81
+SK,J62_J63,Programación y servicios de información,2025,50.13
+SK,L68,Inmobiliario,2021,0.76
+SK,L68,Inmobiliario,2023,6.47
+SK,L68,Inmobiliario,2024,3.68
+SK,L68,Inmobiliario,2025,8.55
+SK,M69-M71,"Legal, contable, consultoría e ingeniería",2021,3.74
+SK,M69-M71,"Legal, contable, consultoría e ingeniería",2023,12.39
+SK,M69-M71,"Legal, contable, consultoría e ingeniería",2024,15.26
+SK,M69-M71,"Legal, contable, consultoría e ingeniería",2025,29.1
+SK,M72,Investigación y desarrollo,2021,11.47
+SK,M72,Investigación y desarrollo,2023,23.33
+SK,M72,Investigación y desarrollo,2024,42.22
+SK,M72,Investigación y desarrollo,2025,46.36
+SK,M73-M75,"Publicidad, estudios de mercado y veterinaria",2021,2.65
+SK,M73-M75,"Publicidad, estudios de mercado y veterinaria",2023,10.44
+SK,M73-M75,"Publicidad, estudios de mercado y veterinaria",2024,19.25
+SK,M73-M75,"Publicidad, estudios de mercado y veterinaria",2025,23.82
+SK,N77-N82_X_N79,Servicios administrativos y de apoyo,2021,8.63
+SK,N77-N82_X_N79,Servicios administrativos y de apoyo,2023,9.88
+SK,N77-N82_X_N79,Servicios administrativos y de apoyo,2024,18.28
+SK,N77-N82_X_N79,Servicios administrativos y de apoyo,2025,19.51
+SK,N79,Agencias de viajes,2021,7.47
+SK,N79,Agencias de viajes,2023,21.48
+SK,N79,Agencias de viajes,2024,21.42
+SK,N79,Agencias de viajes,2025,29.51
+TR,C10-C12,"Alimentos, bebidas y tabaco",2021,1.97
+TR,C10-C12,"Alimentos, bebidas y tabaco",2023,4.06
+TR,C10-C12,"Alimentos, bebidas y tabaco",2024,1.37
+TR,C10-C12,"Alimentos, bebidas y tabaco",2025,4.73
+TR,C10-S951_X_K,Total (sin finanzas),2021,2.69
+TR,C10-S951_X_K,Total (sin finanzas),2023,5.51
+TR,C10-S951_X_K,Total (sin finanzas),2024,4.42
+TR,C10-S951_X_K,Total (sin finanzas),2025,7.41
+TR,C13-C15,Textil y confección,2021,2.07
+TR,C13-C15,Textil y confección,2023,6.2
+TR,C13-C15,Textil y confección,2024,2.62
+TR,C13-C15,Textil y confección,2025,4.89
+TR,C16-C18,"Madera, papel e imprenta",2021,4.11
+TR,C16-C18,"Madera, papel e imprenta",2023,5.39
+TR,C16-C18,"Madera, papel e imprenta",2024,5.47
+TR,C16-C18,"Madera, papel e imprenta",2025,7.34
+TR,C19,Refinación de petróleo,2021,4.35
+TR,C19,Refinación de petróleo,2023,7.64
+TR,C19,Refinación de petróleo,2024,7.79
+TR,C19,Refinación de petróleo,2025,16.67
+TR,C20,Química,2021,3.46
+TR,C20,Química,2023,6.12
+TR,C20,Química,2024,7.3
+TR,C20,Química,2025,11.0
+TR,C21,Farmacéutica,2021,7.18
+TR,C21,Farmacéutica,2023,8.82
+TR,C21,Farmacéutica,2024,15.69
+TR,C21,Farmacéutica,2025,18.29
+TR,C22_C23,"Caucho, plástico y minerales",2021,4.48
+TR,C22_C23,"Caucho, plástico y minerales",2023,8.32
+TR,C22_C23,"Caucho, plástico y minerales",2024,3.88
+TR,C22_C23,"Caucho, plástico y minerales",2025,9.88
+TR,C24_C25,Metales,2021,3.83
+TR,C24_C25,Metales,2023,7.0
+TR,C24_C25,Metales,2024,3.03
+TR,C24_C25,Metales,2025,6.81
+TR,C26,Electrónica,2021,9.52
+TR,C26,Electrónica,2023,16.4
+TR,C26,Electrónica,2024,19.67
+TR,C26,Electrónica,2025,23.41
+TR,C27_C28,Maquinaria y equipos eléctricos,2021,3.64
+TR,C27_C28,Maquinaria y equipos eléctricos,2023,5.85
+TR,C27_C28,Maquinaria y equipos eléctricos,2024,7.95
+TR,C27_C28,Maquinaria y equipos eléctricos,2025,9.33
+TR,C29_C30,Vehículos y transporte,2021,5.48
+TR,C29_C30,Vehículos y transporte,2023,7.88
+TR,C29_C30,Vehículos y transporte,2024,8.38
+TR,C29_C30,Vehículos y transporte,2025,7.41
+TR,C31-C33,Muebles y reparación,2021,2.49
+TR,C31-C33,Muebles y reparación,2023,3.44
+TR,C31-C33,Muebles y reparación,2024,4.76
+TR,C31-C33,Muebles y reparación,2025,6.62
+TR,D35,Energía,2021,6.72
+TR,D35,Energía,2023,8.85
+TR,D35,Energía,2024,10.52
+TR,D35,Energía,2025,11.42
+TR,E,Agua y residuos,2021,2.03
+TR,E,Agua y residuos,2023,5.2
+TR,E,Agua y residuos,2024,2.9
+TR,E,Agua y residuos,2025,4.56
+TR,F,Construcción,2021,1.74
+TR,F,Construcción,2023,4.91
+TR,F,Construcción,2024,1.75
+TR,F,Construcción,2025,3.91
+TR,G45,Comercio automotor,2021,4.74
+TR,G45,Comercio automotor,2023,3.34
+TR,G45,Comercio automotor,2024,3.01
+TR,G45,Comercio automotor,2025,11.03
+TR,G46,Comercio mayorista,2021,1.68
+TR,G46,Comercio mayorista,2023,4.68
+TR,G46,Comercio mayorista,2024,4.06
+TR,G46,Comercio mayorista,2025,5.7
+TR,G47,Comercio minorista,2021,2.54
+TR,G47,Comercio minorista,2023,4.4
+TR,G47,Comercio minorista,2024,3.18
+TR,G47,Comercio minorista,2025,7.64
+TR,H,Transporte y almacenamiento,2021,1.76
+TR,H,Transporte y almacenamiento,2023,3.53
+TR,H,Transporte y almacenamiento,2024,3.85
+TR,H,Transporte y almacenamiento,2025,4.98
+TR,I55,Alojamiento,2021,2.39
+TR,I55,Alojamiento,2023,8.0
+TR,I55,Alojamiento,2024,5.41
+TR,I55,Alojamiento,2025,13.0
+TR,J58-J60,Edición y medios,2021,2.48
+TR,J58-J60,Edición y medios,2023,14.23
+TR,J58-J60,Edición y medios,2024,18.02
+TR,J58-J60,Edición y medios,2025,30.23
+TR,J61,Telecomunicaciones,2021,5.63
+TR,J61,Telecomunicaciones,2023,15.98
+TR,J61,Telecomunicaciones,2024,23.62
+TR,J61,Telecomunicaciones,2025,22.09
+TR,J62_J63,Programación y servicios de información,2021,25.77
+TR,J62_J63,Programación y servicios de información,2023,34.52
+TR,J62_J63,Programación y servicios de información,2024,43.06
+TR,J62_J63,Programación y servicios de información,2025,55.42
+TR,L68,Inmobiliario,2021,2.1
+TR,L68,Inmobiliario,2023,8.25
+TR,L68,Inmobiliario,2024,5.09
+TR,L68,Inmobiliario,2025,6.46
+TR,M69-M71,"Legal, contable, consultoría e ingeniería",2021,2.71
+TR,M69-M71,"Legal, contable, consultoría e ingeniería",2023,5.4
+TR,M69-M71,"Legal, contable, consultoría e ingeniería",2024,5.3
+TR,M69-M71,"Legal, contable, consultoría e ingeniería",2025,9.44
+TR,M72,Investigación y desarrollo,2021,14.16
+TR,M72,Investigación y desarrollo,2023,23.9
+TR,M72,Investigación y desarrollo,2024,27.7
+TR,M72,Investigación y desarrollo,2025,32.81
+TR,M73-M75,"Publicidad, estudios de mercado y veterinaria",2021,5.76
+TR,M73-M75,"Publicidad, estudios de mercado y veterinaria",2023,10.0
+TR,M73-M75,"Publicidad, estudios de mercado y veterinaria",2024,8.38
+TR,M73-M75,"Publicidad, estudios de mercado y veterinaria",2025,18.38
+TR,N77-N82_X_N79,Servicios administrativos y de apoyo,2021,1.58
+TR,N77-N82_X_N79,Servicios administrativos y de apoyo,2023,4.94
+TR,N77-N82_X_N79,Servicios administrativos y de apoyo,2024,5.09
+TR,N77-N82_X_N79,Servicios administrativos y de apoyo,2025,8.52
+TR,N79,Agencias de viajes,2021,2.58
+TR,N79,Agencias de viajes,2023,6.56
+TR,N79,Agencias de viajes,2024,8.63
+TR,N79,Agencias de viajes,2025,8.58

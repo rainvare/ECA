@@ -1,7 +1,5 @@
 # Prueba: ¿la IA en la investigación anticipa el uso de IA en las empresas?
 
-> **Estado:** prueba con resultado negativo. Queda en la rama `uso-empresas` como registro;
-> no se integra a `main`.
 
 ## Pregunta
 
