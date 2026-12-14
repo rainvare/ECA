@@ -1,0 +1,548 @@
+{
+  "anticipacion": {
+    "2025": {
+      "rho_nivel": 0.208,
+      "p_nivel": 0.202,
+      "rho_crecimiento": 0.181,
+      "p_crecimiento": 0.117
+    },
+    "2024": {
+      "rho_nivel": 0.217,
+      "p_nivel": 0.185,
+      "rho_crecimiento": 0.186,
+      "p_crecimiento": 0.126
+    },
+    "2023": {
+      "rho_nivel": 0.196,
+      "p_nivel": 0.199,
+      "rho_crecimiento": 0.122,
+      "p_crecimiento": 0.182
+    },
+    "2022": {
+      "rho_nivel": 0.16,
+      "p_nivel": 0.272,
+      "rho_crecimiento": 0.074,
+      "p_crecimiento": 0.279
+    },
+    "2021": {
+      "rho_nivel": 0.141,
+      "p_nivel": 0.313,
+      "rho_crecimiento": 0.053,
+      "p_crecimiento": 0.326
+    },
+    "2020": {
+      "rho_nivel": 0.118,
+      "p_nivel": 0.343,
+      "rho_crecimiento": 0.056,
+      "p_crecimiento": 0.302
+    },
+    "2019": {
+      "rho_nivel": 0.099,
+      "p_nivel": 0.405,
+      "rho_crecimiento": 0.053,
+      "p_crecimiento": 0.324
+    },
+    "2018": {
+      "rho_nivel": 0.088,
+      "p_nivel": 0.428,
+      "rho_crecimiento": 0.031,
+      "p_crecimiento": 0.38
+    },
+    "2017": {
+      "rho_nivel": 0.071,
+      "p_nivel": 0.459,
+      "rho_crecimiento": 0.044,
+      "p_crecimiento": 0.348
+    },
+    "2016": {
+      "rho_nivel": 0.069,
+      "p_nivel": 0.443,
+      "rho_crecimiento": 0.029,
+      "p_crecimiento": 0.392
+    },
+    "2015": {
+      "rho_nivel": 0.068,
+      "p_nivel": 0.444,
+      "rho_crecimiento": 0.024,
+      "p_crecimiento": 0.363
+    },
+    "2014": {
+      "rho_nivel": 0.046,
+      "p_nivel": 0.497,
+      "rho_crecimiento": -0.003,
+      "p_crecimiento": 0.441
+    },
+    "2013": {
+      "rho_nivel": 0.054,
+      "p_nivel": 0.462,
+      "rho_crecimiento": -0.001,
+      "p_crecimiento": 0.405
+    },
+    "2012": {
+      "rho_nivel": 0.045,
+      "p_nivel": 0.497,
+      "rho_crecimiento": -0.025,
+      "p_crecimiento": 0.466
+    },
+    "2011": {
+      "rho_nivel": 0.014,
+      "p_nivel": 0.567,
+      "rho_crecimiento": -0.031,
+      "p_crecimiento": 0.504
+    },
+    "2010": {
+      "rho_nivel": 0.036,
+      "p_nivel": 0.53,
+      "rho_crecimiento": -0.021,
+      "p_crecimiento": 0.458
+    }
+  },
+  "prediccion": {
+    "0": {
+      "2023->2025": {
+        "n": 639,
+        "coef_modelo_con_investigación": {
+          "nivel": -0.725,
+          "pendiente": -0.0,
+          "país": 0.555,
+          "sector_UE": 0.703,
+          "investigación": 0.012,
+          "crec_investigación": 0.146
+        },
+        "metodos": {
+          "Persistencia": {
+            "MAE_pp": 13.88,
+            "sesgo_pp": -13.258
+          },
+          "Tendencia propia (curva S)": {
+            "MAE_pp": 15.201,
+            "sesgo_pp": -7.76
+          },
+          "Panel sin investigación": {
+            "MAE_pp": 13.486,
+            "sesgo_pp": -13.188
+          },
+          "Panel + señal de investigación": {
+            "MAE_pp": 13.454,
+            "sesgo_pp": -13.152
+          }
+        }
+      },
+      "2024->2025": {
+        "n": 639,
+        "coef_modelo_con_investigación": {
+          "nivel": -0.415,
+          "pendiente": -0.443,
+          "país": 0.303,
+          "sector_UE": 0.418,
+          "investigación": 0.053,
+          "crec_investigación": 0.003
+        },
+        "metodos": {
+          "Persistencia": {
+            "MAE_pp": 8.057,
+            "sesgo_pp": -6.589
+          },
+          "Tendencia propia (curva S)": {
+            "MAE_pp": 7.625,
+            "sesgo_pp": -1.921
+          },
+          "Panel sin investigación": {
+            "MAE_pp": 5.726,
+            "sesgo_pp": 2.673
+          },
+          "Panel + señal de investigación": {
+            "MAE_pp": 5.833,
+            "sesgo_pp": 2.649
+          }
+        }
+      }
+    },
+    "3": {
+      "2023->2025": {
+        "n": 639,
+        "coef_modelo_con_investigación": {
+          "nivel": -0.729,
+          "pendiente": -0.0,
+          "país": 0.558,
+          "sector_UE": 0.717,
+          "investigación": 0.012,
+          "crec_investigación": 0.237
+        },
+        "metodos": {
+          "Persistencia": {
+            "MAE_pp": 13.88,
+            "sesgo_pp": -13.258
+          },
+          "Tendencia propia (curva S)": {
+            "MAE_pp": 15.201,
+            "sesgo_pp": -7.76
+          },
+          "Panel sin investigación": {
+            "MAE_pp": 13.486,
+            "sesgo_pp": -13.188
+          },
+          "Panel + señal de investigación": {
+            "MAE_pp": 13.152,
+            "sesgo_pp": -12.818
+          }
+        }
+      },
+      "2024->2025": {
+        "n": 639,
+        "coef_modelo_con_investigación": {
+          "nivel": -0.415,
+          "pendiente": -0.444,
+          "país": 0.302,
+          "sector_UE": 0.418,
+          "investigación": 0.051,
+          "crec_investigación": 0.042
+        },
+        "metodos": {
+          "Persistencia": {
+            "MAE_pp": 8.057,
+            "sesgo_pp": -6.589
+          },
+          "Tendencia propia (curva S)": {
+            "MAE_pp": 7.625,
+            "sesgo_pp": -1.921
+          },
+          "Panel sin investigación": {
+            "MAE_pp": 5.726,
+            "sesgo_pp": 2.673
+          },
+          "Panel + señal de investigación": {
+            "MAE_pp": 5.817,
+            "sesgo_pp": 2.608
+          }
+        }
+      }
+    },
+    "5": {
+      "2023->2025": {
+        "n": 639,
+        "coef_modelo_con_investigación": {
+          "nivel": -0.735,
+          "pendiente": 0.0,
+          "país": 0.563,
+          "sector_UE": 0.715,
+          "investigación": 0.031,
+          "crec_investigación": 0.486
+        },
+        "metodos": {
+          "Persistencia": {
+            "MAE_pp": 13.88,
+            "sesgo_pp": -13.258
+          },
+          "Tendencia propia (curva S)": {
+            "MAE_pp": 15.201,
+            "sesgo_pp": -7.76
+          },
+          "Panel sin investigación": {
+            "MAE_pp": 13.486,
+            "sesgo_pp": -13.188
+          },
+          "Panel + señal de investigación": {
+            "MAE_pp": 12.613,
+            "sesgo_pp": -12.216
+          }
+        }
+      },
+      "2024->2025": {
+        "n": 639,
+        "coef_modelo_con_investigación": {
+          "nivel": -0.414,
+          "pendiente": -0.449,
+          "país": 0.298,
+          "sector_UE": 0.408,
+          "investigación": 0.055,
+          "crec_investigación": 0.195
+        },
+        "metodos": {
+          "Persistencia": {
+            "MAE_pp": 8.057,
+            "sesgo_pp": -6.589
+          },
+          "Tendencia propia (curva S)": {
+            "MAE_pp": 7.625,
+            "sesgo_pp": -1.921
+          },
+          "Panel sin investigación": {
+            "MAE_pp": 5.726,
+            "sesgo_pp": 2.673
+          },
+          "Panel + señal de investigación": {
+            "MAE_pp": 5.966,
+            "sesgo_pp": 2.734
+          }
+        }
+      }
+    },
+    "8": {
+      "2023->2025": {
+        "n": 639,
+        "coef_modelo_con_investigación": {
+          "nivel": -0.734,
+          "pendiente": -0.0,
+          "país": 0.565,
+          "sector_UE": 0.713,
+          "investigación": 0.004,
+          "crec_investigación": 0.395
+        },
+        "metodos": {
+          "Persistencia": {
+            "MAE_pp": 13.88,
+            "sesgo_pp": -13.258
+          },
+          "Tendencia propia (curva S)": {
+            "MAE_pp": 15.201,
+            "sesgo_pp": -7.76
+          },
+          "Panel sin investigación": {
+            "MAE_pp": 13.486,
+            "sesgo_pp": -13.188
+          },
+          "Panel + señal de investigación": {
+            "MAE_pp": 13.422,
+            "sesgo_pp": -13.109
+          }
+        }
+      },
+      "2024->2025": {
+        "n": 639,
+        "coef_modelo_con_investigación": {
+          "nivel": -0.441,
+          "pendiente": -0.449,
+          "país": 0.338,
+          "sector_UE": 0.417,
+          "investigación": 0.086,
+          "crec_investigación": 0.633
+        },
+        "metodos": {
+          "Persistencia": {
+            "MAE_pp": 8.057,
+            "sesgo_pp": -6.589
+          },
+          "Tendencia propia (curva S)": {
+            "MAE_pp": 7.625,
+            "sesgo_pp": -1.921
+          },
+          "Panel sin investigación": {
+            "MAE_pp": 5.726,
+            "sesgo_pp": 2.673
+          },
+          "Panel + señal de investigación": {
+            "MAE_pp": 6.837,
+            "sesgo_pp": 4.125
+          }
+        }
+      }
+    }
+  },
+  "uso_UE27": {
+    "C10-C12": {
+      "2021": 5.04,
+      "2023": 5.42,
+      "2024": 6.79,
+      "2025": 12.47
+    },
+    "C13-C15": {
+      "2021": 3.66,
+      "2023": 4.16,
+      "2024": 5.98,
+      "2025": 12.01
+    },
+    "C16-C18": {
+      "2021": 6.35,
+      "2023": 5.04,
+      "2024": 9.37,
+      "2025": 15.63
+    },
+    "C19": {
+      "2021": 17.81,
+      "2023": 13.92,
+      "2024": 20.35,
+      "2025": 30.41
+    },
+    "C20": {
+      "2021": 9.77,
+      "2023": 11.07,
+      "2024": 16.7,
+      "2025": 28.45
+    },
+    "C21": {
+      "2021": 15.73,
+      "2023": 17.32,
+      "2024": 25.82,
+      "2025": 41.32
+    },
+    "C22_C23": {
+      "2021": 7.91,
+      "2023": 7.68,
+      "2024": 11.98,
+      "2025": 16.77
+    },
+    "C24_C25": {
+      "2021": 5.94,
+      "2023": 5.68,
+      "2024": 8.59,
+      "2025": 14.33
+    },
+    "C26": {
+      "2021": 16.83,
+      "2023": 16.89,
+      "2024": 25.29,
+      "2025": 37.44
+    },
+    "C27_C28": {
+      "2021": 11.45,
+      "2023": 10.05,
+      "2024": 15.26,
+      "2025": 25.57
+    },
+    "C29_C30": {
+      "2021": 11.39,
+      "2023": 11.58,
+      "2024": 14.59,
+      "2025": 23.86
+    },
+    "C31-C33": {
+      "2021": 4.7,
+      "2023": 5.21,
+      "2024": 11.45,
+      "2025": 17.16
+    },
+    "D35": {
+      "2021": 17.66,
+      "2023": 18.43,
+      "2024": 25.68,
+      "2025": 33.57
+    },
+    "E": {
+      "2021": 6.11,
+      "2023": 5.65,
+      "2024": 8.38,
+      "2025": 13.12
+    },
+    "F": {
+      "2021": 4.62,
+      "2023": 3.2,
+      "2024": 6.09,
+      "2025": 10.79
+    },
+    "G45": {
+      "2021": 5.75,
+      "2023": 5.2,
+      "2024": 8.65,
+      "2025": 14.35
+    },
+    "G46": {
+      "2021": 6.51,
+      "2023": 7.92,
+      "2024": 14.08,
+      "2025": 23.42
+    },
+    "G47": {
+      "2021": 6.0,
+      "2023": 6.08,
+      "2024": 11.29,
+      "2025": 15.46
+    },
+    "H": {
+      "2021": 5.22,
+      "2023": 5.26,
+      "2024": 8.13,
+      "2025": 11.15
+    },
+    "I55": {
+      "2021": 5.03,
+      "2023": 6.32,
+      "2024": 12.32,
+      "2025": 21.31
+    },
+    "J58-J60": {
+      "2021": 17.97,
+      "2023": 21.33,
+      "2024": 39.68,
+      "2025": 56.2
+    },
+    "J61": {
+      "2021": 19.83,
+      "2023": 19.16,
+      "2024": 27.06,
+      "2025": 39.76
+    },
+    "J62_J63": {
+      "2021": 28.17,
+      "2023": 32.5,
+      "2024": 52.63,
+      "2025": 65.7
+    },
+    "L68": {
+      "2021": 7.11,
+      "2023": 8.5,
+      "2024": 15.45,
+      "2025": 24.76
+    },
+    "M69-M71": {
+      "2021": 18.08,
+      "2023": 18.13,
+      "2024": 29.18,
+      "2025": 37.92
+    },
+    "M73-M75": {
+      "2021": 12.5,
+      "2023": 18.58,
+      "2024": 33.66,
+      "2025": 48.02
+    },
+    "N77-N82_X_N79": {
+      "2021": 7.11,
+      "2023": 8.19,
+      "2024": 13.83,
+      "2025": 19.05
+    },
+    "N79": {
+      "2021": 8.37,
+      "2023": 11.35,
+      "2024": 24.39,
+      "2025": 34.96
+    },
+    "M72": {
+      "2021": 25.4,
+      "2023": 27.36,
+      "2024": 40.29,
+      "2025": 52.08
+    }
+  },
+  "sectores_prueba1": [
+    "C10-C12",
+    "C13-C15",
+    "C16-C18",
+    "C19",
+    "C20",
+    "C21",
+    "C22_C23",
+    "C24_C25",
+    "C26",
+    "C27_C28",
+    "C29_C30",
+    "C31-C33",
+    "D35",
+    "E",
+    "F",
+    "G45",
+    "G46",
+    "G47",
+    "H",
+    "I55",
+    "J58-J60",
+    "J61",
+    "J62_J63",
+    "L68",
+    "M69-M71",
+    "M73-M75",
+    "N77-N82_X_N79",
+    "N79"
+  ]
+}
