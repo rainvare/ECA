@@ -42,16 +42,17 @@ def get(url, params, email, cache: Path, retries=5):
     for i in range(retries):
         try:
             r = requests.get(url, params=params, timeout=60)
-            if r.status_code == 429:
-                time.sleep(2 ** i)
+            if r.status_code in (429, 500, 502, 503, 504):
+                print(f"[{r.status_code}] reintento {i + 1} {params.get('filter', '')}", flush=True)
+                time.sleep(min(60, 2 ** i))
                 continue
             r.raise_for_status()
             data = r.json()
             key.write_text(json.dumps(data))
-            time.sleep(0.11)
             return data
-        except requests.RequestException:
-            time.sleep(2 ** i)
+        except requests.RequestException as e:
+            print(f"[error] {type(e).__name__} {params.get('filter', '')}", flush=True)
+            time.sleep(min(60, 2 ** i))
     raise RuntimeError(f"falló {url} {params}")
 
 
@@ -95,6 +96,52 @@ def concepts_from_graph(path, level, min_works):
     return out
 
 
+def fetch_subfields(years, email, cache, out, workers=12):
+    """Modo recomendado: 252 subcampos de OpenAlex (taxonomía Topics).
+    Cada pedido (subcampo, año) trae todos los co-subcampos en 1 página,
+    mientras que agrupar por concepts.id devuelve miles de grupos por pedido."""
+    from concurrent.futures import ThreadPoolExecutor, as_completed
+
+    d = get(f"{BASE}/subfields", {"per_page": 200, "select": "id,display_name,field"}, email, cache)
+    subs = d["results"]
+    if d["meta"]["count"] > 200:
+        subs += get(f"{BASE}/subfields", {"per_page": 200, "page": 2,
+                                          "select": "id,display_name,field"}, email, cache)["results"]
+    ids = [short(s_["id"]) for s_ in subs]
+    index = {cid: i for i, cid in enumerate(ids)}
+    fields = sorted({s_["field"]["display_name"] for s_ in subs})
+    field = np.array([fields.index(s_["field"]["display_name"]) for s_ in subs])
+    years = np.arange(years[0], years[1] + 1)
+    N, T = len(ids), len(years)
+    W = np.zeros((T, N, N), dtype=np.float32)
+    jobs = [(t, int(y), i, cid) for t, y in enumerate(years) for i, cid in enumerate(ids)]
+
+    def one(job):
+        t, y, i, cid = job
+        # OpenAlex limita group_by a 200 grupos (sin página 2). Si un subcampo
+        # co-ocurre con más de 200, se pierden los más chicos desde su lado; como
+        # W se simetriza con max(W, W^T), el par suele recuperarse desde el otro.
+        r = get(f"{BASE}/works", {"filter": f"topics.subfield.id:{cid},publication_year:{y}",
+                                  "group_by": "topics.subfield.id", "per_page": 200},
+                email, cache, retries=8)
+        return job, r.get("group_by", [])
+
+    print(f"{N} subcampos, {len(fields)} campos, {T} años -> {len(jobs)} pedidos")
+    with ThreadPoolExecutor(workers) as ex:
+        for fut in tqdm(as_completed([ex.submit(one, j) for j in jobs]), total=len(jobs),
+                        mininterval=30):
+            (t, y, i, cid), rows = fut.result()
+            for g in rows:
+                j = index.get(short(g["key"]))
+                if j is not None and j != i:
+                    W[t, i, j] = g["count"]
+    W = np.maximum(W, W.transpose(0, 2, 1))
+    np.savez_compressed(out, W=W, years=years, field=field,
+                        names=np.array([s_["display_name"] for s_ in subs]),
+                        ids=np.array(ids), field_names=np.array(fields))
+    print("guardado", out)
+
+
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("--email", required=True)
@@ -102,13 +149,18 @@ def main():
     p.add_argument("--years", type=int, nargs=2, default=(1990, 2025))
     p.add_argument("--min-works", type=int, default=5000,
                    help="descarta conceptos muy chicos")
-    p.add_argument("--out", default="data/openalex_l1.npz")
+    p.add_argument("--out", default="data/openalex_subfields.npz")
     p.add_argument("--cache", default="data/.openalex_cache")
+    p.add_argument("--taxonomy", choices=["subfields", "concepts"], default="subfields",
+                   help="subfields (252, recomendado y rápido) o concepts (legacy, lento)")
+    p.add_argument("--workers", type=int, default=12)
     p.add_argument("--graph", default=None,
                    help="data/science_graph.json de arsmagna para tomar de ahí los conceptos")
     a = p.parse_args()
     cache = Path(a.cache)
     cache.mkdir(parents=True, exist_ok=True)
+    if a.taxonomy == "subfields":
+        return fetch_subfields(a.years, a.email, cache, a.out, a.workers)
 
     if a.graph:
         concepts = concepts_from_graph(a.graph, a.level, a.min_works)

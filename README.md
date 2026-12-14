@@ -75,16 +75,56 @@ de los saltos lejanos vienen de esas convergencias, así que hay señal que enco
 - **H-JEPA + heurísticas queda a la par de las mejores heurísticas.** La diferencia está dentro del ruido entre semillas: todavía no las supera.
 - **El baseline más simple sigue ganando en saltos lejanos:** el crecimiento de conexiones entre clusters descubiertos, sin ninguna red. Hay que ver si esto se mantiene con datos reales, donde las convergencias no son lineales como en el generador sintético. Ese es el experimento que define si el H-JEPA vale la pena.
 
-## Siguiente paso: H-JEPA en datos reales
+## Datos reales: OpenAlex 1995–2025 (`data/openalex_subfields.npz`)
+
+- **252 subcampos** de la taxonomía Topics de OpenAlex, agrupados en 26 campos.
+- **Co-ocurrencias anuales:** cuántos trabajos comparten los dos subcampos en cada año, sobre 367 millones de co-ocurrencias en total.
+- **Límite de la API:** OpenAlex devuelve como máximo 200 grupos por consulta, así que en los subcampos más conectados se pierden los pares más chicos desde su lado. Como la matriz se simetriza, el par suele recuperarse desde el otro subcampo.
+- **Qué cuenta como conexión:** el grafo real es muy denso (el 90% de los pares ya co-ocurrió alguna vez). Por eso dos subcampos se consideran **conectados** cuando, en los últimos 5 años, co-ocurren más de lo esperable por azar (lift ≥ 1, con al menos 20 trabajos). Un enlace nuevo es entonces una **convergencia emergente**.
+
+### Pastcasting real (cutoff 2017, 3 semillas, media ± desvío)
+
+Más del 90% de las convergencias nuevas son entre campos distintos.
+
+| | AUC Δ=3 | AP Δ=3 | AUC Δ=5 | AP Δ=5 |
+|---|---|---|---|---|
+| Katz | 0.811 | 0.034 | 0.782 | 0.036 |
+| Tendencia entre campos (etiquetas reales) | 0.538 | 0.009 | 0.527 | 0.014 |
+| Heurísticas (GBM) | 0.866 ± 0.002 | 0.040 ± 0.001 | 0.850 ± 0.001 | 0.057 ± 0.001 |
+| JEPA plano | 0.779 ± 0.017 | 0.029 ± 0.001 | 0.742 ± 0.013 | 0.037 ± 0.000 |
+| H-JEPA | 0.818 ± 0.011 | 0.035 ± 0.004 | 0.790 ± 0.005 | 0.044 ± 0.005 |
+| **H-JEPA + heurísticas** | **0.876 ± 0.001** | **0.046 ± 0.003** | **0.865 ± 0.003** | **0.059 ± 0.002** |
+
+**Lectura:**
+
+- **El H-JEPA solo supera al JEPA plano y a Katz**, pero no a un GBM con heurísticas.
+- **Combinado con heurísticas es el mejor en todos los horizontes.** La ventaja es chica pero estable entre semillas: +0.010 a +0.015 de AUC y hasta +15% de AP a 3 años.
+- **La tendencia entre campos, que dominaba en el mundo sintético, no sirve con datos reales** (AUC ≈ 0.53). Las convergencias reales no son movimientos lineales de campos enteros. Esto muestra los límites del generador sintético.
+- **Los clusters que descubre el modelo no coinciden con los campos de OpenAlex** (pureza 0.46): agrupa por patrones de conexión, no por disciplina.
+
+### Pronóstico "en cinco años" (`outputs/forecast_2029.csv`)
+
+`python -m tjepa.forecast --last-year 2024 --delta 5 --focus "Artificial Intelligence"`
+
+- **Entrenamiento:** usa todos los años completos hasta 2024 y promedia 3 semillas.
+- **Salida:** un ranking de los pares hoy no conectados según su probabilidad de converger hacia 2029.
+- **Cómo leer las probabilidades:** sirven para **ordenar**, no como frecuencias calibradas, porque la sonda se entrena con negativos submuestreados.
+- **IA como caso particular:** Artificial Intelligence es un hub enorme, así que el lift penaliza muchos de sus pares. Que un par aparezca "no conectado" significa que hoy está por debajo de lo esperable por azar, no que no exista.
+
+## Cómo reproducir con datos reales
 
 ```bash
-python -m tjepa.openalex --email tu@mail.com --level 1 --graph data/science_graph.json \
-    --years 1990 2025 --out data/openalex_cooc_l1.npz
-python -m tjepa.hpipeline --data data/openalex_cooc_l1.npz --cutoff 2017 --min-count 50
+# descarga (~10 min con 20 hilos, con caché reanudable)
+python -m tjepa.openalex --email tu@mail.com --years 1995 2025 --workers 20 \
+    --out data/openalex_subfields.npz
+# pastcasting
+python -m tjepa.hpipeline --data data/openalex_subfields.npz --cutoff 2017 --link lift --min-count 20
+# pronóstico
+python -m tjepa.forecast --last-year 2024 --delta 5 --focus "Artificial Intelligence"
 ```
 
-`--graph` toma los conceptos de `science_graph.json` de arsmagna, así el grafo temporal
-queda alineado con el de la app. El `.npz` queda en LFS por el `.gitattributes` de arsmagna.
+`--taxonomy concepts --graph science_graph.json` usa los Concepts legacy, como arsmagna,
+pero es mucho más lento: cada consulta devuelve miles de grupos.
 
 ## Idea original del segundo nivel
 
@@ -122,7 +162,10 @@ tjepa/
   model.py      GCN encoder, predictor GRU+horizonte, EMA, VICReg, enmascarado
   pipeline.py   preparación, entrenamiento, heurísticas, sondas, pastcasting
   synthetic.py  mundo sintético con convergencias plantadas
-  openalex.py   descarga de co-ocurrencias anuales (probado con API simulada)
+  openalex.py   descarga de co-ocurrencias anuales desde OpenAlex
+  hjepa.py      H-JEPA de dos niveles (conceptos + clusters)
+  hpipeline.py  entrenamiento y pastcasting del H-JEPA
+  forecast.py   pronóstico hacia adelante (ranking de convergencias)
   multiseed.py  evaluación con varias semillas
 outputs/        resultados en JSON
 ```

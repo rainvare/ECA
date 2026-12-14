@@ -1,0 +1,440 @@
+{
+  "Δ=1": {
+    "Katz": {
+      "AUC": [
+        0.836,
+        0.0
+      ],
+      "AP": [
+        0.029,
+        0.0
+      ],
+      "AUC_entre_campos": [
+        0.842,
+        0.0
+      ],
+      "AP_entre_campos": [
+        0.032,
+        0.0
+      ]
+    },
+    "Tendencia entre clusters (sin etiquetas)": {
+      "AUC": [
+        0.538,
+        0.0
+      ],
+      "AP": [
+        0.003,
+        0.0
+      ],
+      "AUC_entre_campos": [
+        0.537,
+        0.0
+      ],
+      "AP_entre_campos": [
+        0.003,
+        0.0
+      ]
+    },
+    "Tendencia entre campos (etiquetas reales)": {
+      "AUC": [
+        0.595,
+        0.0
+      ],
+      "AP": [
+        0.005,
+        0.0
+      ],
+      "AUC_entre_campos": [
+        0.602,
+        0.0
+      ],
+      "AP_entre_campos": [
+        0.005,
+        0.0
+      ]
+    },
+    "Heurísticas (GBM)": {
+      "AUC": [
+        0.882,
+        0.001
+      ],
+      "AP": [
+        0.017,
+        0.002
+      ],
+      "AUC_entre_campos": [
+        0.886,
+        0.001
+      ],
+      "AP_entre_campos": [
+        0.018,
+        0.001
+      ]
+    },
+    "JEPA plano": {
+      "AUC": [
+        0.79,
+        0.027
+      ],
+      "AP": [
+        0.022,
+        0.005
+      ],
+      "AUC_entre_campos": [
+        0.795,
+        0.029
+      ],
+      "AP_entre_campos": [
+        0.024,
+        0.004
+      ]
+    },
+    "JEPA plano + heurísticas": {
+      "AUC": [
+        0.89,
+        0.006
+      ],
+      "AP": [
+        0.034,
+        0.004
+      ],
+      "AUC_entre_campos": [
+        0.895,
+        0.006
+      ],
+      "AP_entre_campos": [
+        0.037,
+        0.003
+      ]
+    },
+    "H-JEPA": {
+      "AUC": [
+        0.815,
+        0.014
+      ],
+      "AP": [
+        0.019,
+        0.005
+      ],
+      "AUC_entre_campos": [
+        0.819,
+        0.015
+      ],
+      "AP_entre_campos": [
+        0.019,
+        0.005
+      ]
+    },
+    "H-JEPA + heurísticas": {
+      "AUC": [
+        0.891,
+        0.003
+      ],
+      "AP": [
+        0.033,
+        0.009
+      ],
+      "AUC_entre_campos": [
+        0.895,
+        0.003
+      ],
+      "AP_entre_campos": [
+        0.036,
+        0.01
+      ]
+    }
+  },
+  "Δ=3": {
+    "Katz": {
+      "AUC": [
+        0.811,
+        0.0
+      ],
+      "AP": [
+        0.034,
+        0.0
+      ],
+      "AUC_entre_campos": [
+        0.815,
+        0.0
+      ],
+      "AP_entre_campos": [
+        0.036,
+        0.0
+      ]
+    },
+    "Tendencia entre clusters (sin etiquetas)": {
+      "AUC": [
+        0.526,
+        0.0
+      ],
+      "AP": [
+        0.009,
+        0.0
+      ],
+      "AUC_entre_campos": [
+        0.535,
+        0.0
+      ],
+      "AP_entre_campos": [
+        0.009,
+        0.0
+      ]
+    },
+    "Tendencia entre campos (etiquetas reales)": {
+      "AUC": [
+        0.538,
+        0.0
+      ],
+      "AP": [
+        0.009,
+        0.0
+      ],
+      "AUC_entre_campos": [
+        0.547,
+        0.0
+      ],
+      "AP_entre_campos": [
+        0.009,
+        0.0
+      ]
+    },
+    "Heurísticas (GBM)": {
+      "AUC": [
+        0.866,
+        0.002
+      ],
+      "AP": [
+        0.04,
+        0.001
+      ],
+      "AUC_entre_campos": [
+        0.868,
+        0.002
+      ],
+      "AP_entre_campos": [
+        0.039,
+        0.002
+      ]
+    },
+    "JEPA plano": {
+      "AUC": [
+        0.779,
+        0.017
+      ],
+      "AP": [
+        0.029,
+        0.001
+      ],
+      "AUC_entre_campos": [
+        0.777,
+        0.02
+      ],
+      "AP_entre_campos": [
+        0.028,
+        0.001
+      ]
+    },
+    "JEPA plano + heurísticas": {
+      "AUC": [
+        0.877,
+        0.003
+      ],
+      "AP": [
+        0.054,
+        0.007
+      ],
+      "AUC_entre_campos": [
+        0.879,
+        0.003
+      ],
+      "AP_entre_campos": [
+        0.053,
+        0.005
+      ]
+    },
+    "H-JEPA": {
+      "AUC": [
+        0.818,
+        0.011
+      ],
+      "AP": [
+        0.035,
+        0.004
+      ],
+      "AUC_entre_campos": [
+        0.815,
+        0.011
+      ],
+      "AP_entre_campos": [
+        0.034,
+        0.006
+      ]
+    },
+    "H-JEPA + heurísticas": {
+      "AUC": [
+        0.876,
+        0.001
+      ],
+      "AP": [
+        0.046,
+        0.003
+      ],
+      "AUC_entre_campos": [
+        0.878,
+        0.001
+      ],
+      "AP_entre_campos": [
+        0.046,
+        0.004
+      ]
+    }
+  },
+  "Δ=5": {
+    "Katz": {
+      "AUC": [
+        0.782,
+        0.0
+      ],
+      "AP": [
+        0.036,
+        0.0
+      ],
+      "AUC_entre_campos": [
+        0.785,
+        0.0
+      ],
+      "AP_entre_campos": [
+        0.036,
+        0.0
+      ]
+    },
+    "Tendencia entre clusters (sin etiquetas)": {
+      "AUC": [
+        0.54,
+        0.0
+      ],
+      "AP": [
+        0.014,
+        0.0
+      ],
+      "AUC_entre_campos": [
+        0.539,
+        0.0
+      ],
+      "AP_entre_campos": [
+        0.012,
+        0.0
+      ]
+    },
+    "Tendencia entre campos (etiquetas reales)": {
+      "AUC": [
+        0.527,
+        0.0
+      ],
+      "AP": [
+        0.014,
+        0.0
+      ],
+      "AUC_entre_campos": [
+        0.548,
+        0.0
+      ],
+      "AP_entre_campos": [
+        0.014,
+        0.0
+      ]
+    },
+    "Heurísticas (GBM)": {
+      "AUC": [
+        0.85,
+        0.001
+      ],
+      "AP": [
+        0.057,
+        0.001
+      ],
+      "AUC_entre_campos": [
+        0.849,
+        0.001
+      ],
+      "AP_entre_campos": [
+        0.053,
+        0.001
+      ]
+    },
+    "JEPA plano": {
+      "AUC": [
+        0.742,
+        0.013
+      ],
+      "AP": [
+        0.037,
+        0.0
+      ],
+      "AUC_entre_campos": [
+        0.735,
+        0.016
+      ],
+      "AP_entre_campos": [
+        0.035,
+        0.001
+      ]
+    },
+    "JEPA plano + heurísticas": {
+      "AUC": [
+        0.862,
+        0.002
+      ],
+      "AP": [
+        0.059,
+        0.002
+      ],
+      "AUC_entre_campos": [
+        0.862,
+        0.003
+      ],
+      "AP_entre_campos": [
+        0.059,
+        0.003
+      ]
+    },
+    "H-JEPA": {
+      "AUC": [
+        0.79,
+        0.005
+      ],
+      "AP": [
+        0.044,
+        0.005
+      ],
+      "AUC_entre_campos": [
+        0.784,
+        0.006
+      ],
+      "AP_entre_campos": [
+        0.041,
+        0.006
+      ]
+    },
+    "H-JEPA + heurísticas": {
+      "AUC": [
+        0.865,
+        0.003
+      ],
+      "AP": [
+        0.059,
+        0.002
+      ],
+      "AUC_entre_campos": [
+        0.864,
+        0.003
+      ],
+      "AP_entre_campos": [
+        0.058,
+        0.002
+      ]
+    }
+  }
+}

@@ -1,0 +1,229 @@
+{
+  "data": "data/openalex_subfields.npz",
+  "cutoff": 2017,
+  "k": 26,
+  "link": "lift",
+  "min_count": 20,
+  "seed": 2,
+  "steps": 3000,
+  "seconds": 149.8,
+  "train_log": [
+    {
+      "step": 0,
+      "node": 0.025864573195576668,
+      "cluster": 0.03968721628189087,
+      "var": 1.8425995111465454,
+      "cov": 0.0018879182171076536
+    },
+    {
+      "step": 500,
+      "node": 0.0028368078637868166,
+      "cluster": 0.004923536442220211,
+      "var": 0.7981192469596863,
+      "cov": 0.3887908160686493
+    },
+    {
+      "step": 1000,
+      "node": 0.009798198007047176,
+      "cluster": 0.004443288780748844,
+      "var": 0.6020724177360535,
+      "cov": 0.45602935552597046
+    },
+    {
+      "step": 1500,
+      "node": 0.01336248591542244,
+      "cluster": 0.002277224324643612,
+      "var": 0.5372984409332275,
+      "cov": 0.4698777496814728
+    },
+    {
+      "step": 2000,
+      "node": 0.009658347815275192,
+      "cluster": 0.0021887007169425488,
+      "var": 0.48092639446258545,
+      "cov": 0.5188055038452148
+    },
+    {
+      "step": 2500,
+      "node": 0.012629032135009766,
+      "cluster": 0.0012648056726902723,
+      "var": 0.44573792815208435,
+      "cov": 0.5329339504241943
+    },
+    {
+      "step": 2999,
+      "node": 0.010063067078590393,
+      "cluster": 0.0015219526831060648,
+      "var": 0.4212130308151245,
+      "cov": 0.5201241970062256
+    }
+  ],
+  "results": {
+    "Δ=1": {
+      "n_nuevos": 59,
+      "n_nuevos_lejanos": 1,
+      "metodos": {
+        "Katz": {
+          "AUC": 0.8361,
+          "AP": 0.029,
+          "AUC_entre_campos": 0.8418,
+          "AP_entre_campos": 0.032
+        },
+        "Tendencia entre clusters (sin etiquetas)": {
+          "AUC": 0.5382,
+          "AP": 0.0031,
+          "AUC_entre_campos": 0.5373,
+          "AP_entre_campos": 0.003
+        },
+        "Tendencia entre campos (etiquetas reales)": {
+          "AUC": 0.5951,
+          "AP": 0.0048,
+          "AUC_entre_campos": 0.6019,
+          "AP_entre_campos": 0.0046
+        },
+        "Heurísticas (GBM)": {
+          "AUC": 0.8806,
+          "AP": 0.0152,
+          "AUC_entre_campos": 0.8852,
+          "AP_entre_campos": 0.0159
+        },
+        "JEPA plano": {
+          "AUC": 0.7811,
+          "AP": 0.0159,
+          "AUC_entre_campos": 0.7851,
+          "AP_entre_campos": 0.0187
+        },
+        "JEPA plano + heurísticas": {
+          "AUC": 0.896,
+          "AP": 0.0298,
+          "AUC_entre_campos": 0.9013,
+          "AP_entre_campos": 0.0332
+        },
+        "H-JEPA": {
+          "AUC": 0.8272,
+          "AP": 0.0119,
+          "AUC_entre_campos": 0.8302,
+          "AP_entre_campos": 0.0135
+        },
+        "H-JEPA + heurísticas": {
+          "AUC": 0.8869,
+          "AP": 0.0209,
+          "AUC_entre_campos": 0.8907,
+          "AP_entre_campos": 0.0225
+        }
+      },
+      "n_nuevos_entre_campos": 56
+    },
+    "Δ=3": {
+      "n_nuevos": 164,
+      "n_nuevos_lejanos": 1,
+      "metodos": {
+        "Katz": {
+          "AUC": 0.8113,
+          "AP": 0.0342,
+          "AUC_entre_campos": 0.815,
+          "AP_entre_campos": 0.036
+        },
+        "Tendencia entre clusters (sin etiquetas)": {
+          "AUC": 0.5259,
+          "AP": 0.0088,
+          "AUC_entre_campos": 0.5353,
+          "AP_entre_campos": 0.0086
+        },
+        "Tendencia entre campos (etiquetas reales)": {
+          "AUC": 0.5377,
+          "AP": 0.0093,
+          "AUC_entre_campos": 0.5473,
+          "AP_entre_campos": 0.0091
+        },
+        "Heurísticas (GBM)": {
+          "AUC": 0.8657,
+          "AP": 0.0387,
+          "AUC_entre_campos": 0.8675,
+          "AP_entre_campos": 0.0387
+        },
+        "JEPA plano": {
+          "AUC": 0.7886,
+          "AP": 0.03,
+          "AUC_entre_campos": 0.7884,
+          "AP_entre_campos": 0.0289
+        },
+        "JEPA plano + heurísticas": {
+          "AUC": 0.8816,
+          "AP": 0.0626,
+          "AUC_entre_campos": 0.8836,
+          "AP_entre_campos": 0.0574
+        },
+        "H-JEPA": {
+          "AUC": 0.8043,
+          "AP": 0.0292,
+          "AUC_entre_campos": 0.8012,
+          "AP_entre_campos": 0.0267
+        },
+        "H-JEPA + heurísticas": {
+          "AUC": 0.8751,
+          "AP": 0.0418,
+          "AUC_entre_campos": 0.8778,
+          "AP_entre_campos": 0.0433
+        }
+      },
+      "n_nuevos_entre_campos": 152
+    },
+    "Δ=5": {
+      "n_nuevos": 264,
+      "n_nuevos_lejanos": 1,
+      "metodos": {
+        "Katz": {
+          "AUC": 0.7817,
+          "AP": 0.0365,
+          "AUC_entre_campos": 0.7846,
+          "AP_entre_campos": 0.0362
+        },
+        "Tendencia entre clusters (sin etiquetas)": {
+          "AUC": 0.54,
+          "AP": 0.0135,
+          "AUC_entre_campos": 0.5391,
+          "AP_entre_campos": 0.0124
+        },
+        "Tendencia entre campos (etiquetas reales)": {
+          "AUC": 0.5268,
+          "AP": 0.0138,
+          "AUC_entre_campos": 0.5475,
+          "AP_entre_campos": 0.0138
+        },
+        "Heurísticas (GBM)": {
+          "AUC": 0.8506,
+          "AP": 0.0576,
+          "AUC_entre_campos": 0.8496,
+          "AP_entre_campos": 0.0528
+        },
+        "JEPA plano": {
+          "AUC": 0.7388,
+          "AP": 0.0368,
+          "AUC_entre_campos": 0.7381,
+          "AP_entre_campos": 0.0364
+        },
+        "JEPA plano + heurísticas": {
+          "AUC": 0.865,
+          "AP": 0.0588,
+          "AUC_entre_campos": 0.8663,
+          "AP_entre_campos": 0.0592
+        },
+        "H-JEPA": {
+          "AUC": 0.7863,
+          "AP": 0.037,
+          "AUC_entre_campos": 0.7784,
+          "AP_entre_campos": 0.0329
+        },
+        "H-JEPA + heurísticas": {
+          "AUC": 0.865,
+          "AP": 0.0569,
+          "AUC_entre_campos": 0.8648,
+          "AP_entre_campos": 0.0553
+        }
+      },
+      "n_nuevos_entre_campos": 240
+    }
+  },
+  "pureza_clusters_vs_campos": 0.464
+}

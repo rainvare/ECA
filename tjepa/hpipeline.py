@@ -15,17 +15,18 @@ from sklearn.metrics import average_precision_score, roc_auc_score
 
 from .hjepa import HierarchicalGraphJEPA, cluster_graphs, discover_clusters
 from .model import node_features, normalize_adj
-from .pipeline import (candidates, field_trend, heur_feats, heuristics, pair_feats,
+from .pipeline import (candidates, link_existence, field_trend, heur_feats, heuristics, pair_feats,
                        train_jepa)
 
 
-def prepare_all(W, smooth=3, min_count=1):
+def prepare_all(W, smooth=3, min_count=1, link="count"):
+    E = link_existence(W, link, min_count)
     W = torch.tensor(W, dtype=torch.float32)
     T = W.shape[0]
     S = torch.stack([W[max(0, t - smooth + 1):t + 1].sum(0) for t in range(T)])
     cum = torch.cumsum(W, 0)
     return dict(S=S, cum=cum, Ahat=normalize_adj(S), X=node_features(cum, S),
-                E=(cum >= min_count).numpy())
+                E=E)
 
 
 def train_hjepa(D, labels, cutoff, steps=3000, lr=2e-3, seed=0, log_every=500):
@@ -126,11 +127,18 @@ def evaluate(D, cutoff, hm, B, M, labels, flat=None, field=None, seed=0, neg_rat
         scores["H-JEPA + heurísticas"] = fit(["hnode", "hclus", "heur"])
 
         res = {"n_nuevos": int(y.sum()), "n_nuevos_lejanos": int(y[far].sum()), "metodos": {}}
+        if field is not None:
+            res["n_nuevos_entre_campos"] = int(y[field[I] != field[J]].sum())
         for k, s in scores.items():
             r = {"AUC": roc_auc_score(y, s), "AP": average_precision_score(y, s)}
-            if 0 < y[far].sum() < far.sum():
+            if 0 < y[far].sum() < far.sum() and y[far].sum() >= 5:
                 r["AUC_lejanos"] = roc_auc_score(y[far], s[far])
                 r["AP_lejanos"] = average_precision_score(y[far], s[far])
+            if field is not None:  # saltos entre campos distintos (análogo imprenta -> 3D)
+                cross = field[I] != field[J]
+                if y[cross].sum() >= 5:
+                    r["AUC_entre_campos"] = roc_auc_score(y[cross], s[cross])
+                    r["AP_entre_campos"] = average_precision_score(y[cross], s[cross])
             res["metodos"][k] = {a: round(float(b), 4) for a, b in r.items()}
         out[f"Δ={delta}"] = res
     return out
@@ -144,11 +152,11 @@ def cluster_purity(labels, field):
 
 
 def run(npz, cutoff_year, k=None, steps=3000, seed=0, min_count=1, with_flat=True,
-        out_json=None):
+        out_json=None, link="count"):
     d = np.load(npz, allow_pickle=True)
     years = d["years"]
     cutoff = int(np.where(years == cutoff_year)[0][0])
-    D = prepare_all(d["W"], min_count=min_count)
+    D = prepare_all(d["W"], min_count=min_count, link=link)
     field = d["field"] if "field" in d else None
     if k is None:
         k = int(field.max() + 1) if field is not None else 12
@@ -160,7 +168,7 @@ def run(npz, cutoff_year, k=None, steps=3000, seed=0, min_count=1, with_flat=Tru
         flat, _ = train_jepa(D["Ahat"], D["X"], cutoff, steps=steps, seed=seed)
         flat.eval()
     res = evaluate(D, cutoff, hm, B, M, labels, flat, field, seed)
-    info = dict(data=npz, cutoff=cutoff_year, k=k, seed=seed, steps=steps,
+    info = dict(data=npz, cutoff=cutoff_year, k=k, link=link, min_count=min_count, seed=seed, steps=steps,
                 seconds=round(time.time() - t0, 1), train_log=hist, results=res)
     if field is not None:
         info["pureza_clusters_vs_campos"] = round(float(cluster_purity(labels, field)), 3)
@@ -179,13 +187,14 @@ if __name__ == "__main__":
     p.add_argument("--seed", type=int, default=0)
     p.add_argument("--min-count", type=int, default=1)
     p.add_argument("--no-flat", action="store_true")
+    p.add_argument("--link", choices=["count", "lift"], default="count")
     p.add_argument("--out", default="outputs/hjepa_results.json")
     a = p.parse_args()
-    info, _, _ = run(a.data, a.cutoff, a.k, a.steps, a.seed, a.min_count, not a.no_flat, a.out)
+    info, _, _ = run(a.data, a.cutoff, a.k, a.steps, a.seed, a.min_count, not a.no_flat, a.out, a.link)
     print("pérdidas:", info["train_log"][0], "->", info["train_log"][-1])
     if "pureza_clusters_vs_campos" in info:
         print("pureza de clusters vs campos reales:", info["pureza_clusters_vs_campos"])
     for h, r in info["results"].items():
-        print(f"\n{h}  nuevos={r['n_nuevos']} lejanos={r['n_nuevos_lejanos']}")
+        print(f"\n{h}  nuevos={r['n_nuevos']} lejanos={r['n_nuevos_lejanos']} entre_campos={r.get('n_nuevos_entre_campos')}")
         for k, v in r["metodos"].items():
             print(f"  {k:42s} " + "  ".join(f"{a}={b:.3f}" for a, b in v.items()))

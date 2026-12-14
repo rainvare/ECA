@@ -21,14 +21,35 @@ from .model import TemporalGraphJEPA, node_features, normalize_adj
 
 
 # ------------------------------------------------------------------ datos
-def prepare(W: np.ndarray, smooth=3, min_count=1):
+def link_existence(W: np.ndarray, link="count", min_count=1, window=5, tau=1.0):
+    """Define cuándo "existe" la conexión i–j en cada año.
+
+    count: co-ocurrencias acumuladas >= min_count (sirve para grafos ralos).
+    lift:  en los últimos `window` años, i y j co-ocurren más de lo esperable
+           por azar (lift >= tau) y al menos min_count veces. En datos reales
+           densos un enlace "nuevo" es entonces una convergencia emergente.
+    """
+    W = np.asarray(W, dtype=np.float64)
+    if link == "count":
+        return np.cumsum(W, 0) >= min_count
+    T = W.shape[0]
+    E = np.zeros(W.shape, dtype=bool)
+    for t in range(T):
+        S = W[max(0, t - window + 1):t + 1].sum(0)
+        r = S.sum(1)
+        lift = S * S.sum() / np.maximum(np.outer(r, r), 1)
+        E[t] = (lift >= tau) & (S >= min_count)
+    return E
+
+
+def prepare(W: np.ndarray, smooth=3, min_count=1, link="count"):
     W = torch.tensor(W, dtype=torch.float32)
     T = W.shape[0]
     S = torch.stack([W[max(0, t - smooth + 1):t + 1].sum(0) for t in range(T)])
     cum = torch.cumsum(W, 0)
     Ahat = normalize_adj(S)
     X = node_features(cum, S)
-    E = (cum >= min_count).numpy()  # existencia acumulada (umbral para datos reales densos)
+    E = link_existence(W.numpy(), link, min_count)
     return Ahat, X, E
 
 
@@ -198,11 +219,11 @@ def evaluate(m, Ahat, X, E, cutoff, seed=0, neg_ratio=20, field=None):
     return results
 
 
-def run(npz_path, cutoff_year, steps=1500, seed=0, out_json=None, min_count=1):
+def run(npz_path, cutoff_year, steps=1500, seed=0, out_json=None, min_count=1, link="count"):
     d = np.load(npz_path, allow_pickle=True)
     years = d["years"]
     cutoff = int(np.where(years == cutoff_year)[0][0])
-    Ahat, X, E = prepare(d["W"], min_count=min_count)
+    Ahat, X, E = prepare(d["W"], min_count=min_count, link=link)
     t0 = time.time()
     m, hist = train_jepa(Ahat, X, cutoff, steps=steps, seed=seed)
     res = evaluate(m, Ahat, X, E, cutoff, seed=seed, field=d["field"] if "field" in d else None)
@@ -224,8 +245,9 @@ if __name__ == "__main__":
     p.add_argument("--out", default="outputs/results.json")
     p.add_argument("--min-count", type=int, default=1,
                    help="co-ocurrencias acumuladas mínimas para considerar que existe el enlace")
+    p.add_argument("--link", choices=["count", "lift"], default="count")
     a = p.parse_args()
-    out, _ = run(a.data, a.cutoff, a.steps, a.seed, a.out, a.min_count)
+    out, _ = run(a.data, a.cutoff, a.steps, a.seed, a.out, a.min_count, a.link)
     print("pérdidas:", out["train_log"][0], "->", out["train_log"][-1])
     for h, r in out["results"].items():
         print(f"\n{h}  candidatos={r['n_candidatos']} nuevos={r['n_nuevos']} lejanos={r['n_nuevos_lejanos']}  base AP={r['base_AP']}")
