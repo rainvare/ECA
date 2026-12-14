@@ -1,0 +1,340 @@
+{
+  "repos_con_manifiesto": 13920,
+  "por_industria": {
+    "Ciencia e investigación": {
+      "lib_ia": 0.3604,
+      "API de modelos de lenguaje": 0.0991,
+      "Orquestación y agentes": 0.027,
+      "RAG y bases vectoriales": 0.036,
+      "ML clásico y deep learning": 0.2613,
+      "Visión y voz": 0.027,
+      "n": 111,
+      "n_ia": 40
+    },
+    "Empleo y RR. HH.": {
+      "lib_ia": 0.3483,
+      "API de modelos de lenguaje": 0.2438,
+      "Orquestación y agentes": 0.0672,
+      "RAG y bases vectoriales": 0.0846,
+      "ML clásico y deep learning": 0.0771,
+      "Visión y voz": 0.0473,
+      "n": 402,
+      "n_ia": 140
+    },
+    "Legal": {
+      "lib_ia": 0.3158,
+      "API de modelos de lenguaje": 0.2632,
+      "Orquestación y agentes": 0.1316,
+      "RAG y bases vectoriales": 0.1579,
+      "ML clásico y deep learning": 0.0789,
+      "Visión y voz": 0.0526,
+      "n": 38,
+      "n_ia": 12
+    },
+    "Industria y manufactura": {
+      "lib_ia": 0.2919,
+      "API de modelos de lenguaje": 0.1148,
+      "Orquestación y agentes": 0.0431,
+      "RAG y bases vectoriales": 0.0526,
+      "ML clásico y deep learning": 0.134,
+      "Visión y voz": 0.1244,
+      "n": 209,
+      "n_ia": 61
+    },
+    "Energía y clima": {
+      "lib_ia": 0.2857,
+      "API de modelos de lenguaje": 0.1571,
+      "Orquestación y agentes": 0.0286,
+      "RAG y bases vectoriales": 0.0143,
+      "ML clásico y deep learning": 0.1429,
+      "Visión y voz": 0.0,
+      "n": 70,
+      "n_ia": 20
+    },
+    "Finanzas y seguros": {
+      "lib_ia": 0.2774,
+      "API de modelos de lenguaje": 0.1365,
+      "Orquestación y agentes": 0.0386,
+      "RAG y bases vectoriales": 0.0324,
+      "ML clásico y deep learning": 0.1152,
+      "Visión y voz": 0.038,
+      "n": 1788,
+      "n_ia": 496
+    },
+    "Salud": {
+      "lib_ia": 0.2478,
+      "API de modelos de lenguaje": 0.1676,
+      "Orquestación y agentes": 0.0428,
+      "RAG y bases vectoriales": 0.0392,
+      "ML clásico y deep learning": 0.0766,
+      "Visión y voz": 0.0481,
+      "n": 561,
+      "n_ia": 139
+    },
+    "Agro y alimentos": {
+      "lib_ia": 0.2454,
+      "API de modelos de lenguaje": 0.1477,
+      "Orquestación y agentes": 0.0293,
+      "RAG y bases vectoriales": 0.0228,
+      "ML clásico y deep learning": 0.0662,
+      "Visión y voz": 0.0565,
+      "n": 921,
+      "n_ia": 226
+    },
+    "Referencia (sin industria)": {
+      "lib_ia": 0.2413,
+      "API de modelos de lenguaje": 0.1338,
+      "Orquestación y agentes": 0.0549,
+      "RAG y bases vectoriales": 0.0374,
+      "ML clásico y deep learning": 0.085,
+      "Visión y voz": 0.0358,
+      "n": 2623,
+      "n_ia": 633
+    },
+    "Turismo y viajes": {
+      "lib_ia": 0.2301,
+      "API de modelos de lenguaje": 0.1799,
+      "Orquestación y agentes": 0.0669,
+      "RAG y bases vectoriales": 0.0042,
+      "ML clásico y deep learning": 0.0251,
+      "Visión y voz": 0.0084,
+      "n": 239,
+      "n_ia": 55
+    },
+    "Deporte y bienestar": {
+      "lib_ia": 0.223,
+      "API de modelos de lenguaje": 0.1479,
+      "Orquestación y agentes": 0.054,
+      "RAG y bases vectoriales": 0.0164,
+      "ML clásico y deep learning": 0.0446,
+      "Visión y voz": 0.0329,
+      "n": 426,
+      "n_ia": 95
+    },
+    "Educación": {
+      "lib_ia": 0.2198,
+      "API de modelos de lenguaje": 0.1649,
+      "Orquestación y agentes": 0.0338,
+      "RAG y bases vectoriales": 0.0315,
+      "ML clásico y deep learning": 0.0469,
+      "Visión y voz": 0.0315,
+      "n": 1747,
+      "n_ia": 384
+    },
+    "Medios y entretenimiento": {
+      "lib_ia": 0.2151,
+      "API de modelos de lenguaje": 0.1425,
+      "Orquestación y agentes": 0.0299,
+      "RAG y bases vectoriales": 0.0299,
+      "ML clásico y deep learning": 0.0655,
+      "Visión y voz": 0.0556,
+      "n": 702,
+      "n_ia": 151
+    },
+    "Marketing y ventas": {
+      "lib_ia": 0.1751,
+      "API de modelos de lenguaje": 0.13,
+      "Orquestación y agentes": 0.0265,
+      "RAG y bases vectoriales": 0.0212,
+      "ML clásico y deep learning": 0.0212,
+      "Visión y voz": 0.008,
+      "n": 377,
+      "n_ia": 66
+    },
+    "Gobierno y sector público": {
+      "lib_ia": 0.1684,
+      "API de modelos de lenguaje": 0.0947,
+      "Orquestación y agentes": 0.0421,
+      "RAG y bases vectoriales": 0.0632,
+      "ML clásico y deep learning": 0.0421,
+      "Visión y voz": 0.0316,
+      "n": 95,
+      "n_ia": 16
+    },
+    "Cripto y web3": {
+      "lib_ia": 0.1568,
+      "API de modelos de lenguaje": 0.0871,
+      "Orquestación y agentes": 0.0348,
+      "RAG y bases vectoriales": 0.0226,
+      "ML clásico y deep learning": 0.0453,
+      "Visión y voz": 0.0157,
+      "n": 574,
+      "n_ia": 90
+    },
+    "Inmobiliario y construcción": {
+      "lib_ia": 0.1515,
+      "API de modelos de lenguaje": 0.0909,
+      "Orquestación y agentes": 0.0303,
+      "RAG y bases vectoriales": 0.0606,
+      "ML clásico y deep learning": 0.0303,
+      "Visión y voz": 0.0303,
+      "n": 33,
+      "n_ia": 5
+    },
+    "Logística y transporte": {
+      "lib_ia": 0.1154,
+      "API de modelos de lenguaje": 0.0308,
+      "Orquestación y agentes": 0.0077,
+      "RAG y bases vectoriales": 0.0154,
+      "ML clásico y deep learning": 0.0538,
+      "Visión y voz": 0.0077,
+      "n": 130,
+      "n_ia": 15
+    },
+    "Comercio y retail": {
+      "lib_ia": 0.1003,
+      "API de modelos de lenguaje": 0.0715,
+      "Orquestación y agentes": 0.0179,
+      "RAG y bases vectoriales": 0.0139,
+      "ML clásico y deep learning": 0.0218,
+      "Visión y voz": 0.0129,
+      "n": 1007,
+      "n_ia": 101
+    },
+    "Videojuegos": {
+      "lib_ia": 0.0873,
+      "API de modelos de lenguaje": 0.0621,
+      "Orquestación y agentes": 0.0091,
+      "RAG y bases vectoriales": 0.0048,
+      "ML clásico y deep learning": 0.0171,
+      "Visión y voz": 0.0129,
+      "n": 1867,
+      "n_ia": 163
+    }
+  },
+  "cohortes": {
+    "tasa_total": {
+      "2025-05": 0.295,
+      "2025-06": 0.2057,
+      "2025-07": 0.2221,
+      "2025-08": 0.2009,
+      "2025-09": 0.1953,
+      "2025-10": 0.2126,
+      "2025-11": 0.1994,
+      "2025-12": 0.2119,
+      "2026-01": 0.1877,
+      "2026-02": 0.2064,
+      "2026-03": 0.2236
+    },
+    "n": {
+      "2025-05": 139,
+      "2025-06": 802,
+      "2025-07": 788,
+      "2025-08": 1135,
+      "2025-09": 1014,
+      "2025-10": 1364,
+      "2025-11": 1279,
+      "2025-12": 1194,
+      "2026-01": 1316,
+      "2026-02": 2316,
+      "2026-03": 2513
+    },
+    "familias": {
+      "API de modelos de lenguaje": {
+        "2025-05": 0.2014,
+        "2025-06": 0.1072,
+        "2025-07": 0.1371,
+        "2025-08": 0.1181,
+        "2025-09": 0.1134,
+        "2025-10": 0.1232,
+        "2025-11": 0.1251,
+        "2025-12": 0.1357,
+        "2026-01": 0.1094,
+        "2026-02": 0.1313,
+        "2026-03": 0.1421
+      },
+      "Orquestación y agentes": {
+        "2025-05": 0.1007,
+        "2025-06": 0.0287,
+        "2025-07": 0.0431,
+        "2025-08": 0.0194,
+        "2025-09": 0.0404,
+        "2025-10": 0.0279,
+        "2025-11": 0.0407,
+        "2025-12": 0.0369,
+        "2026-01": 0.0365,
+        "2026-02": 0.0354,
+        "2026-03": 0.0386
+      },
+      "RAG y bases vectoriales": {
+        "2025-05": 0.0647,
+        "2025-06": 0.0324,
+        "2025-07": 0.0292,
+        "2025-08": 0.0194,
+        "2025-09": 0.0276,
+        "2025-10": 0.0345,
+        "2025-11": 0.0289,
+        "2025-12": 0.0352,
+        "2026-01": 0.0266,
+        "2026-02": 0.0263,
+        "2026-03": 0.0235
+      },
+      "ML clásico y deep learning": {
+        "2025-05": 0.0791,
+        "2025-06": 0.081,
+        "2025-07": 0.0635,
+        "2025-08": 0.0758,
+        "2025-09": 0.0611,
+        "2025-10": 0.0784,
+        "2025-11": 0.0602,
+        "2025-12": 0.0637,
+        "2026-01": 0.0547,
+        "2026-02": 0.0583,
+        "2026-03": 0.0569
+      },
+      "Visión y voz": {
+        "2025-05": 0.0144,
+        "2025-06": 0.0387,
+        "2025-07": 0.0381,
+        "2025-08": 0.0388,
+        "2025-09": 0.0256,
+        "2025-10": 0.0337,
+        "2025-11": 0.0344,
+        "2025-12": 0.0352,
+        "2026-01": 0.0274,
+        "2026-02": 0.0263,
+        "2026-03": 0.0366
+      }
+    }
+  },
+  "backtest_cohortes": {
+    "Total": {
+      "persistencia": 0.05056522777298658,
+      "tendencia": 0.2074219005123302,
+      "pendiente_mensual_ajuste": -0.05411384252803412
+    },
+    "API de modelos de lenguaje": {
+      "persistencia": 0.09674490027998515,
+      "tendencia": 0.3546623500005318,
+      "pendiente_mensual_ajuste": -0.06973693371368142
+    },
+    "Orquestación y agentes": {
+      "persistencia": 0.2797160186427355,
+      "tendencia": 0.9494582488733551,
+      "pendiente_mensual_ajuste": -0.17701409896147943
+    },
+    "RAG y bases vectoriales": {
+      "persistencia": 0.25897481370249986,
+      "tendencia": 0.5479262921419452,
+      "pendiente_mensual_ajuste": -0.115559023414729
+    },
+    "ML clásico y deep learning": {
+      "persistencia": 0.29697405631295526,
+      "tendencia": 0.09274053842059023,
+      "pendiente_mensual_ajuste": -0.020337704305246743
+    },
+    "Visión y voz": {
+      "persistencia": 0.08209148141976058,
+      "tendencia": 0.449094779489769,
+      "pendiente_mensual_ajuste": 0.08702109249245188
+    }
+  },
+  "cambio_anualizado_tendencia": {
+    "Total": -0.1736692740941702,
+    "API de modelos de lenguaje": -0.12620377299079832,
+    "Orquestación y agentes": -0.2920639475458455,
+    "RAG y bases vectoriales": -0.4168468693403883,
+    "ML clásico y deep learning": -0.3376396253159786,
+    "Visión y voz": 0.2772174163268273
+  }
+}

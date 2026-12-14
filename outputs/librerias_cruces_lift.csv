@@ -1,0 +1,20 @@
+grupo,API de modelos de lenguaje,Orquestación y agentes,RAG y bases vectoriales,ML clásico y deep learning,Visión y voz
+Agro y alimentos,0.96,0.76,0.72,0.92,1.45
+Ciencia e investigación,0.44,0.48,0.77,2.48,0.47
+Comercio y retail,1.14,1.14,1.07,0.75,0.81
+Cripto y web3,0.89,1.42,1.11,0.99,0.63
+Deporte y bienestar,1.06,1.55,0.57,0.69,0.93
+Educación,1.2,0.98,1.1,0.73,0.9
+Empleo y RR. HH.,1.12,1.23,1.87,0.76,0.86
+Energía y clima,0.88,0.64,0.39,1.71,0.0
+Finanzas y seguros,0.79,0.89,0.9,1.42,0.86
+Gobierno y sector público,0.9,1.6,2.89,0.86,1.18
+Industria y manufactura,0.63,0.94,1.39,1.57,2.69
+Inmobiliario y construcción,0.96,1.28,3.08,0.69,1.26
+Legal,1.33,2.66,3.86,0.86,1.05
+Logística y transporte,0.43,0.43,1.03,1.6,0.42
+Marketing y ventas,1.19,0.97,0.93,0.42,0.29
+Medios y entretenimiento,1.06,0.89,1.07,1.04,1.63
+Salud,1.08,1.1,1.22,1.06,1.22
+Turismo y viajes,1.25,1.86,0.14,0.37,0.23
+Videojuegos,1.14,0.67,0.43,0.67,0.93
