@@ -2,3 +2,4 @@ data/.openalex_cache/
 __pycache__/
 *.pyc
 *.log
+data/github/prs_light.parquet

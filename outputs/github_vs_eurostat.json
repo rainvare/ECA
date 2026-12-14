@@ -1,0 +1,19 @@
+{
+  "pares": {
+    "Comercio y retail": "G47",
+    "Logística y transporte": "H",
+    "Turismo y viajes": "I55",
+    "Medios y entretenimiento": "J58-J60",
+    "Inmobiliario y construcción": "L68",
+    "Legal": "M69-M71",
+    "Marketing y ventas": "M73-M75",
+    "Empleo y RR. HH.": "N77-N82_X_N79",
+    "Industria y manufactura": "C26-C33",
+    "Energía y clima": "D35",
+    "Agro y alimentos": "C10-C12"
+  },
+  "rho_nivel": 0.44545454545454555,
+  "p_nivel": 0.0918,
+  "rho_crec": 0.30000000000000004,
+  "p_crec": 0.1924
+}

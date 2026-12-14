@@ -1,0 +1,350 @@
+{
+  "repos_clasificados": 23435,
+  "repos_total": 957209,
+  "backtest_participacion": {
+    "Persistencia": {
+      "error_log_mediano": 0.09951750874495247,
+      "MAE_relativo": 0.1528021839168161,
+      "spearman_cambio": null
+    },
+    "Tendencia log-lineal": {
+      "error_log_mediano": 0.26043016515323103,
+      "MAE_relativo": 1.8083541811131814,
+      "spearman_cambio": -0.29473684210526313
+    },
+    "Tendencia amortiguada (50%)": {
+      "error_log_mediano": 0.18046006517333502,
+      "MAE_relativo": 0.4720328037234124,
+      "spearman_cambio": -0.29473684210526313
+    }
+  },
+  "backtest_tasa_ia": {
+    "Persistencia": {
+      "error_log_mediano": 0.2683987907917875,
+      "MAE_relativo": NaN,
+      "spearman_cambio": null
+    },
+    "Tendencia log-lineal": {
+      "error_log_mediano": 0.5769618249359236,
+      "MAE_relativo": Infinity,
+      "spearman_cambio": 0.36315789473684207
+    },
+    "Tendencia amortiguada (50%)": {
+      "error_log_mediano": 0.40995657801069174,
+      "MAE_relativo": NaN,
+      "spearman_cambio": 0.36315789473684207
+    }
+  },
+  "modelo_participacion": "Persistencia",
+  "modelo_tasa_ia": "Persistencia",
+  "proyeccion_participacion_2027_03": {
+    "Agro y alimentos": {
+      "actual": 0.08024691358024691,
+      "proyeccion": 0.08024691358024691,
+      "p10": 0.06225374404400211,
+      "p90": 0.11402098400837511
+    },
+    "Ciencia e investigación": {
+      "actual": 0.009587601786183347,
+      "proyeccion": 0.009587601786183347,
+      "p10": 0.007437845033080449,
+      "p90": 0.013622801690034998
+    },
+    "Comercio y retail": {
+      "actual": 0.08339900183871815,
+      "proyeccion": 0.08339900183871815,
+      "p10": 0.06469906295898746,
+      "p90": 0.11849971333112636
+    },
+    "Cripto y web3": {
+      "actual": 0.04452324665090623,
+      "proyeccion": 0.04452324665090623,
+      "p10": 0.03454012967416811,
+      "p90": 0.06326205168386116
+    },
+    "Deporte y bienestar": {
+      "actual": 0.0391384292093512,
+      "proyeccion": 0.0391384292093512,
+      "p10": 0.030362709861068135,
+      "p90": 0.05561088909082781
+    },
+    "Educación": {
+      "actual": 0.1461780929866036,
+      "proyeccion": 0.1461780929866036,
+      "p10": 0.11340166468244574,
+      "p90": 0.2077010723425884
+    },
+    "Empleo y RR. HH.": {
+      "actual": 0.03729971105857631,
+      "proyeccion": 0.03729971105857631,
+      "p10": 0.02893627382732668,
+      "p90": 0.052998296985889586
+    },
+    "Energía y clima": {
+      "actual": 0.006304176516942475,
+      "proyeccion": 0.006304176516942475,
+      "p10": 0.0048906378299707065,
+      "p90": 0.008957458645502465
+    },
+    "Finanzas y seguros": {
+      "actual": 0.15156291042815864,
+      "proyeccion": 0.15156291042815864,
+      "p10": 0.11757908449554572,
+      "p90": 0.21535223493562172
+    },
+    "Gobierno y sector público": {
+      "actual": 0.008274231678486997,
+      "proyeccion": 0.008274231678486997,
+      "p10": 0.006418962151836551,
+      "p90": 0.011756664472221984
+    },
+    "Industria y manufactura": {
+      "actual": 0.024560021013921723,
+      "proyeccion": 0.024560021013921723,
+      "p10": 0.019053109879260875,
+      "p90": 0.03489676597310335
+    },
+    "Inmobiliario y construcción": {
+      "actual": 0.0031520882584712374,
+      "proyeccion": 0.0031520882584712374,
+      "p10": 0.0024453189149853533,
+      "p90": 0.004478729322751233
+    },
+    "Legal": {
+      "actual": 0.003283425269240872,
+      "proyeccion": 0.003283425269240872,
+      "p10": 0.0025472072031097427,
+      "p90": 0.004665343044532534
+    },
+    "Logística y transporte": {
+      "actual": 0.010375623850801156,
+      "proyeccion": 0.010375623850801156,
+      "p10": 0.008049174761826787,
+      "p90": 0.014742484020722806
+    },
+    "Marketing y ventas": {
+      "actual": 0.03716837404780667,
+      "proyeccion": 0.03716837404780667,
+      "p10": 0.028834385539202288,
+      "p90": 0.05281168326410828
+    },
+    "Medios y entretenimiento": {
+      "actual": 0.057656947727869716,
+      "proyeccion": 0.057656947727869716,
+      "p10": 0.04472895848660709,
+      "p90": 0.08192342386199129
+    },
+    "Salud": {
+      "actual": 0.046361964801681116,
+      "proyeccion": 0.046361964801681116,
+      "p10": 0.03596656570790957,
+      "p90": 0.06587464378879938
+    },
+    "Turismo y viajes": {
+      "actual": 0.01667980036774363,
+      "proyeccion": 0.01667980036774363,
+      "p10": 0.012939812591797491,
+      "p90": 0.023699942666225268
+    },
+    "Videojuegos": {
+      "actual": 0.19424743892829,
+      "proyeccion": 0.19424743892829,
+      "p10": 0.15069277813597237,
+      "p90": 0.2760016945145447
+    }
+  },
+  "proyeccion_tasa_ia_2027_03": {
+    "Agro y alimentos": {
+      "actual": 0.09001636661211129,
+      "proyeccion": 0.09001636661211129,
+      "p10": 0.036578100081915706,
+      "p90": 0.19623310916527967
+    },
+    "Ciencia e investigación": {
+      "actual": 0.1780821917808219,
+      "proyeccion": 0.1780821917808219,
+      "p10": 0.07236359874238019,
+      "p90": 0.38821409367367776
+    },
+    "Comercio y retail": {
+      "actual": 0.050393700787401574,
+      "proyeccion": 0.050393700787401574,
+      "p10": 0.020477452048722,
+      "p90": 0.10985682893055256
+    },
+    "Cripto y web3": {
+      "actual": 0.07079646017699115,
+      "proyeccion": 0.07079646017699115,
+      "p10": 0.028768101882607235,
+      "p90": 0.15433426188252405
+    },
+    "Deporte y bienestar": {
+      "actual": 0.09395973154362416,
+      "proyeccion": 0.09395973154362416,
+      "p10": 0.03818048420997034,
+      "p90": 0.20482953212932303
+    },
+    "Educación": {
+      "actual": 0.10152740341419586,
+      "proyeccion": 0.10152740341419586,
+      "p10": 0.04125560342980815,
+      "p90": 0.2213268407432558
+    },
+    "Empleo y RR. HH.": {
+      "actual": 0.17253521126760563,
+      "proyeccion": 0.17253521126760563,
+      "p10": 0.07010958632218145,
+      "p90": 0.37612183452620407
+    },
+    "Energía y clima": {
+      "actual": 0.25,
+      "proyeccion": 0.25,
+      "p10": 0.1015873597729568,
+      "p90": 0.5449928622726631
+    },
+    "Finanzas y seguros": {
+      "actual": 0.134315424610052,
+      "proyeccion": 0.134315424610052,
+      "p10": 0.05457899745167523,
+      "p90": 0.2928037908224013
+    },
+    "Gobierno y sector público": {
+      "actual": 0.1111111111111111,
+      "proyeccion": 0.1111111111111111,
+      "p10": 0.045149937676869686,
+      "p90": 0.24221904989896137
+    },
+    "Industria y manufactura": {
+      "actual": 0.0855614973262032,
+      "proyeccion": 0.0855614973262032,
+      "p10": 0.03476786644635954,
+      "p90": 0.18652162131256916
+    },
+    "Inmobiliario y construcción": {
+      "actual": 0.08333333333333333,
+      "proyeccion": 0.08333333333333333,
+      "p10": 0.03386245325765226,
+      "p90": 0.18166428742422103
+    },
+    "Legal": {
+      "actual": 0.12,
+      "proyeccion": 0.12,
+      "p10": 0.048761932691019264,
+      "p90": 0.26159657389087826
+    },
+    "Logística y transporte": {
+      "actual": 0.02531645569620253,
+      "proyeccion": 0.02531645569620253,
+      "p10": 0.010287327571944992,
+      "p90": 0.05518915060988993
+    },
+    "Marketing y ventas": {
+      "actual": 0.11307420494699646,
+      "proyeccion": 0.11307420494699646,
+      "p10": 0.04594763975596632,
+      "p90": 0.24649853841307728
+    },
+    "Medios y entretenimiento": {
+      "actual": 0.11389521640091116,
+      "proyeccion": 0.11389521640091116,
+      "p10": 0.04628125729975253,
+      "p90": 0.24828831994198772
+    },
+    "Salud": {
+      "actual": 0.09915014164305949,
+      "proyeccion": 0.09915014164305949,
+      "p10": 0.04028960444253244,
+      "p90": 0.21614447795516384
+    },
+    "Turismo y viajes": {
+      "actual": 0.07086614173228346,
+      "proyeccion": 0.07086614173228346,
+      "p10": 0.028796416943515313,
+      "p90": 0.15448616568358953
+    },
+    "Videojuegos": {
+      "actual": 0.036511156186612576,
+      "proyeccion": 0.036511156186612576,
+      "p10": 0.014836287837024117,
+      "p90": 0.07959327806010495
+    }
+  },
+  "tasa_ia_total": {
+    "Agro y alimentos": {
+      "mean": 0.0885,
+      "size": 1830
+    },
+    "Ciencia e investigación": {
+      "mean": 0.1357,
+      "size": 221
+    },
+    "Comercio y retail": {
+      "mean": 0.0327,
+      "size": 1985
+    },
+    "Cripto y web3": {
+      "mean": 0.0769,
+      "size": 1014
+    },
+    "Deporte y bienestar": {
+      "mean": 0.0708,
+      "size": 833
+    },
+    "Educación": {
+      "mean": 0.0801,
+      "size": 3670
+    },
+    "Empleo y RR. HH.": {
+      "mean": 0.1331,
+      "size": 706
+    },
+    "Energía y clima": {
+      "mean": 0.1618,
+      "size": 136
+    },
+    "Finanzas y seguros": {
+      "mean": 0.1103,
+      "size": 3272
+    },
+    "Gobierno y sector público": {
+      "mean": 0.0893,
+      "size": 168
+    },
+    "Industria y manufactura": {
+      "mean": 0.0772,
+      "size": 557
+    },
+    "Inmobiliario y construcción": {
+      "mean": 0.0656,
+      "size": 61
+    },
+    "Legal": {
+      "mean": 0.1,
+      "size": 80
+    },
+    "Logística y transporte": {
+      "mean": 0.0551,
+      "size": 254
+    },
+    "Marketing y ventas": {
+      "mean": 0.0921,
+      "size": 662
+    },
+    "Medios y entretenimiento": {
+      "mean": 0.0797,
+      "size": 1330
+    },
+    "Salud": {
+      "mean": 0.0892,
+      "size": 1143
+    },
+    "Turismo y viajes": {
+      "mean": 0.072,
+      "size": 500
+    },
+    "Videojuegos": {
+      "mean": 0.0301,
+      "size": 5013
+    }
+  }
+}
