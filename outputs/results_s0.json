@@ -1,0 +1,368 @@
+{
+  "data": "data/synthetic_s0.npz",
+  "cutoff": 2017,
+  "seed": 0,
+  "steps": 3000,
+  "train_seconds": 81.4,
+  "train_log": [
+    {
+      "step": 0,
+      "pred": 0.6823269128799438,
+      "var": 0.6760229468345642,
+      "cov": 0.025570098310709
+    },
+    {
+      "step": 250,
+      "pred": 0.1558961570262909,
+      "var": 0.09437207132577896,
+      "cov": 0.3733307719230652
+    },
+    {
+      "step": 500,
+      "pred": 0.25323882699012756,
+      "var": 0.057778701186180115,
+      "cov": 0.4004329741001129
+    },
+    {
+      "step": 750,
+      "pred": 0.23209449648857117,
+      "var": 0.014984150417149067,
+      "cov": 0.19142667949199677
+    },
+    {
+      "step": 1000,
+      "pred": 0.2638455033302307,
+      "var": 0.04890212044119835,
+      "cov": 0.24214228987693787
+    },
+    {
+      "step": 1250,
+      "pred": 0.2161276489496231,
+      "var": 0.0027761850506067276,
+      "cov": 0.17074038088321686
+    },
+    {
+      "step": 1500,
+      "pred": 0.15178756415843964,
+      "var": 0.008163148537278175,
+      "cov": 0.16551193594932556
+    },
+    {
+      "step": 1750,
+      "pred": 0.13967370986938477,
+      "var": 0.0006320234388113022,
+      "cov": 0.1087288111448288
+    },
+    {
+      "step": 2000,
+      "pred": 0.19823099672794342,
+      "var": 0.012532453052699566,
+      "cov": 0.1572437733411789
+    },
+    {
+      "step": 2250,
+      "pred": 0.25067076086997986,
+      "var": 0.0015115970745682716,
+      "cov": 0.1256076842546463
+    },
+    {
+      "step": 2500,
+      "pred": 0.20859286189079285,
+      "var": 0.002968784421682358,
+      "cov": 0.09759347140789032
+    },
+    {
+      "step": 2750,
+      "pred": 0.13695043325424194,
+      "var": 0.0012798216193914413,
+      "cov": 0.10513876378536224
+    },
+    {
+      "step": 2999,
+      "pred": 0.16965389251708984,
+      "var": 0.0014632213860750198,
+      "cov": 0.10141777247190475
+    }
+  ],
+  "results": {
+    "Δ=1": {
+      "n_candidatos": 43507,
+      "n_nuevos": 43,
+      "n_nuevos_lejanos": 11,
+      "metodos": {
+        "CN": {
+          "AUC": 0.8489,
+          "AP": 0.0277,
+          "AUC_lejanos": 0.5,
+          "AP_lejanos": 0.0003,
+          "Precision@k": 0.0698
+        },
+        "AdamicAdar": {
+          "AUC": 0.8497,
+          "AP": 0.0252,
+          "AUC_lejanos": 0.5,
+          "AP_lejanos": 0.0003,
+          "Precision@k": 0.0233
+        },
+        "PrefAttach": {
+          "AUC": 0.5741,
+          "AP": 0.0013,
+          "AUC_lejanos": 0.4883,
+          "AP_lejanos": 0.0003,
+          "Precision@k": 0.0
+        },
+        "Katz": {
+          "AUC": 0.9271,
+          "AP": 0.0315,
+          "AUC_lejanos": 0.8293,
+          "AP_lejanos": 0.0029,
+          "Precision@k": 0.0698
+        },
+        "Tendencia entre campos": {
+          "AUC": 0.9523,
+          "AP": 0.0112,
+          "AUC_lejanos": 0.9659,
+          "AP_lejanos": 0.0053,
+          "Precision@k": 0.0
+        },
+        "Heurísticas (LR)": {
+          "AUC": 0.8708,
+          "AP": 0.0273,
+          "AUC_lejanos": 0.6093,
+          "AP_lejanos": 0.0023,
+          "Precision@k": 0.0465
+        },
+        "Embedding actual (sin predictor)": {
+          "AUC": 0.735,
+          "AP": 0.0044,
+          "AUC_lejanos": 0.6093,
+          "AP_lejanos": 0.0011,
+          "Precision@k": 0.0
+        },
+        "JEPA (predicho)": {
+          "AUC": 0.7632,
+          "AP": 0.0074,
+          "AUC_lejanos": 0.6225,
+          "AP_lejanos": 0.0008,
+          "Precision@k": 0.0
+        },
+        "JEPA + heurísticas": {
+          "AUC": 0.9008,
+          "AP": 0.0139,
+          "AUC_lejanos": 0.75,
+          "AP_lejanos": 0.0023,
+          "Precision@k": 0.0
+        },
+        "Heurísticas (GBM)": {
+          "AUC": 0.9366,
+          "AP": 0.0173,
+          "AUC_lejanos": 0.8637,
+          "AP_lejanos": 0.0033,
+          "Precision@k": 0.0
+        },
+        "JEPA (GBM)": {
+          "AUC": 0.7324,
+          "AP": 0.0083,
+          "AUC_lejanos": 0.5871,
+          "AP_lejanos": 0.0016,
+          "Precision@k": 0.0
+        },
+        "JEPA + heurísticas (GBM)": {
+          "AUC": 0.9297,
+          "AP": 0.0137,
+          "AUC_lejanos": 0.8709,
+          "AP_lejanos": 0.0049,
+          "Precision@k": 0.0
+        }
+      },
+      "base_AP": 0.001,
+      "base_AP_lejanos": 0.0003
+    },
+    "Δ=3": {
+      "n_candidatos": 43507,
+      "n_nuevos": 132,
+      "n_nuevos_lejanos": 35,
+      "metodos": {
+        "CN": {
+          "AUC": 0.8448,
+          "AP": 0.061,
+          "AUC_lejanos": 0.5,
+          "AP_lejanos": 0.0009,
+          "Precision@k": 0.1288
+        },
+        "AdamicAdar": {
+          "AUC": 0.8452,
+          "AP": 0.0624,
+          "AUC_lejanos": 0.5,
+          "AP_lejanos": 0.0009,
+          "Precision@k": 0.1212
+        },
+        "PrefAttach": {
+          "AUC": 0.6022,
+          "AP": 0.0045,
+          "AUC_lejanos": 0.566,
+          "AP_lejanos": 0.0017,
+          "Precision@k": 0.0
+        },
+        "Katz": {
+          "AUC": 0.9314,
+          "AP": 0.0699,
+          "AUC_lejanos": 0.8503,
+          "AP_lejanos": 0.0084,
+          "Precision@k": 0.1061
+        },
+        "Tendencia entre campos": {
+          "AUC": 0.9516,
+          "AP": 0.0329,
+          "AUC_lejanos": 0.964,
+          "AP_lejanos": 0.0141,
+          "Precision@k": 0.0379
+        },
+        "Heurísticas (LR)": {
+          "AUC": 0.8651,
+          "AP": 0.0467,
+          "AUC_lejanos": 0.5997,
+          "AP_lejanos": 0.0051,
+          "Precision@k": 0.0909
+        },
+        "Embedding actual (sin predictor)": {
+          "AUC": 0.7124,
+          "AP": 0.0134,
+          "AUC_lejanos": 0.6206,
+          "AP_lejanos": 0.0025,
+          "Precision@k": 0.0303
+        },
+        "JEPA (predicho)": {
+          "AUC": 0.7973,
+          "AP": 0.0314,
+          "AUC_lejanos": 0.691,
+          "AP_lejanos": 0.0027,
+          "Precision@k": 0.0379
+        },
+        "JEPA + heurísticas": {
+          "AUC": 0.9021,
+          "AP": 0.0394,
+          "AUC_lejanos": 0.7801,
+          "AP_lejanos": 0.0036,
+          "Precision@k": 0.0455
+        },
+        "Heurísticas (GBM)": {
+          "AUC": 0.9335,
+          "AP": 0.0566,
+          "AUC_lejanos": 0.8584,
+          "AP_lejanos": 0.007,
+          "Precision@k": 0.0985
+        },
+        "JEPA (GBM)": {
+          "AUC": 0.8047,
+          "AP": 0.0334,
+          "AUC_lejanos": 0.6866,
+          "AP_lejanos": 0.0028,
+          "Precision@k": 0.053
+        },
+        "JEPA + heurísticas (GBM)": {
+          "AUC": 0.9375,
+          "AP": 0.0453,
+          "AUC_lejanos": 0.9091,
+          "AP_lejanos": 0.013,
+          "Precision@k": 0.0606
+        }
+      },
+      "base_AP": 0.003,
+      "base_AP_lejanos": 0.0009
+    },
+    "Δ=5": {
+      "n_candidatos": 43507,
+      "n_nuevos": 236,
+      "n_nuevos_lejanos": 55,
+      "metodos": {
+        "CN": {
+          "AUC": 0.8623,
+          "AP": 0.1064,
+          "AUC_lejanos": 0.5,
+          "AP_lejanos": 0.0014,
+          "Precision@k": 0.1695
+        },
+        "AdamicAdar": {
+          "AUC": 0.8626,
+          "AP": 0.1148,
+          "AUC_lejanos": 0.5,
+          "AP_lejanos": 0.0014,
+          "Precision@k": 0.1822
+        },
+        "PrefAttach": {
+          "AUC": 0.605,
+          "AP": 0.0079,
+          "AUC_lejanos": 0.5574,
+          "AP_lejanos": 0.0027,
+          "Precision@k": 0.0085
+        },
+        "Katz": {
+          "AUC": 0.9238,
+          "AP": 0.1201,
+          "AUC_lejanos": 0.7827,
+          "AP_lejanos": 0.0101,
+          "Precision@k": 0.178
+        },
+        "Tendencia entre campos": {
+          "AUC": 0.952,
+          "AP": 0.0595,
+          "AUC_lejanos": 0.9538,
+          "AP_lejanos": 0.0226,
+          "Precision@k": 0.0678
+        },
+        "Heurísticas (LR)": {
+          "AUC": 0.874,
+          "AP": 0.0801,
+          "AUC_lejanos": 0.5795,
+          "AP_lejanos": 0.0071,
+          "Precision@k": 0.1229
+        },
+        "Embedding actual (sin predictor)": {
+          "AUC": 0.7006,
+          "AP": 0.0216,
+          "AUC_lejanos": 0.5972,
+          "AP_lejanos": 0.0029,
+          "Precision@k": 0.0593
+        },
+        "JEPA (predicho)": {
+          "AUC": 0.8149,
+          "AP": 0.0582,
+          "AUC_lejanos": 0.707,
+          "AP_lejanos": 0.005,
+          "Precision@k": 0.0932
+        },
+        "JEPA + heurísticas": {
+          "AUC": 0.9092,
+          "AP": 0.0749,
+          "AUC_lejanos": 0.7766,
+          "AP_lejanos": 0.0075,
+          "Precision@k": 0.0975
+        },
+        "Heurísticas (GBM)": {
+          "AUC": 0.9194,
+          "AP": 0.1075,
+          "AUC_lejanos": 0.7645,
+          "AP_lejanos": 0.0101,
+          "Precision@k": 0.178
+        },
+        "JEPA (GBM)": {
+          "AUC": 0.824,
+          "AP": 0.0607,
+          "AUC_lejanos": 0.7111,
+          "AP_lejanos": 0.0045,
+          "Precision@k": 0.1059
+        },
+        "JEPA + heurísticas (GBM)": {
+          "AUC": 0.9233,
+          "AP": 0.0801,
+          "AUC_lejanos": 0.8431,
+          "AP_lejanos": 0.0183,
+          "Precision@k": 0.1186
+        }
+      },
+      "base_AP": 0.0054,
+      "base_AP_lejanos": 0.0014
+    }
+  }
+}

@@ -1,0 +1,126 @@
+# tech-jepa — Temporal Graph JEPA para anticipar convergencias tecnológicas
+
+Prototipo **no generativo** para predecir qué conceptos científicos o tecnológicos
+se van a conectar en los próximos años (el análogo de "imprenta → impresión 3D").
+Está pensado para usarse encima del grafo de OpenAlex de **arsmagna**.
+
+## Idea
+
+No reconstruimos el grafo futuro. Predecimos la **representación latente** que
+tendrá cada concepto dentro de Δ años y después leemos de ahí qué pares se van a acercar.
+
+```
+historia A(t-4..t) ──GCN contexto──> Z ──GRU──> h_i ──predictor(Δ)──> ẑ_i(t+Δ)
+grafo A(t+Δ)       ──GCN objetivo (EMA, sin gradiente)──────────────> z̄_i(t+Δ)
+pérdida = ||norm(ẑ) − norm(z̄)||²  + VICReg (anti-colapso)
+```
+
+- **Horizontes Δ ∈ {1, 3, 5}:** un solo predictor condicionado por horizonte (idea de jerarquía temporal de H-JEPA).
+- **Enmascarado:** se descarta el 20% de las aristas del contexto, al estilo I-JEPA.
+- **Entradas estructurales:** grado, fuerza y una proyección aleatoria fija de la vecindad. No se usan embeddings de ID, porque con ellos el modelo memorizaba identidades y no aprendía dinámica.
+- **Lectura (sonda):** se entrena con los embeddings congelados para predecir enlaces nuevos (regresión logística o GBM).
+
+## Validación: pastcasting sin fugas
+
+Todo se entrena solo con años ≤ cutoff (2017). Después se pregunta qué pares de
+conceptos sin conexión en 2017 se conectan en 2018, 2020 o 2022. El modelo nunca vio esos años.
+
+Se reportan AUC y AP sobre todos los enlaces nuevos y sobre los **saltos lejanos**:
+pares sin ningún vecino en común en el cutoff, que son el análogo de imprenta → 3D.
+
+## Resultados (datos sintéticos, 3 semillas, media ± desvío)
+
+El generador sintético planta 5 convergencias entre campos lejanos. Cerca del 70%
+de los saltos lejanos vienen de esas convergencias, así que hay señal que encontrar.
+
+| Δ = 5 años | AUC | AP | AUC lejanos |
+|---|---|---|---|
+| Katz (heurística clásica) | 0.937 ± 0.015 | 0.122 | 0.781 ± 0.063 |
+| Heurísticas (GBM) | 0.937 ± 0.015 | 0.106 | 0.788 ± 0.047 |
+| Tendencia entre campos* | 0.947 ± 0.007 | 0.071 | **0.867 ± 0.068** |
+| Embedding actual (sin predictor) | 0.697 ± 0.018 | 0.027 | 0.520 ± 0.061 |
+| **JEPA (predicho)** | 0.798 ± 0.012 | 0.055 | 0.578 ± 0.098 |
+| JEPA + heurísticas (GBM) | 0.923 ± 0.007 | 0.076 | 0.777 ± 0.061 |
+
+\* Usa las etiquetas de campo verdaderas; con OpenAlex serían los ancestros de nivel 0, más gruesos. Es una cota optimista.
+
+**Lectura honesta:**
+
+1. **El predictor JEPA aprende dinámica real.** Los embeddings predichos superan siempre a los actuales (AUC 0.70 → 0.80, con desvío bajo). El modelo de mundo latente funciona.
+2. **No le gana a las heurísticas estructurales.** Katz o Adamic-Adar siguen siendo mejores para la mayoría de los enlaces nuevos, que son cierres locales.
+3. **No capta todavía los saltos lejanos.** Con la semilla 0 parecía que sí (0.84 vs 0.76), pero con 3 semillas la ventaja desaparece. Lo que sí los capta es la *tendencia entre campos*: las convergencias son un fenómeno **a nivel campo**, no a nivel nodo.
+
+## H-JEPA de dos niveles (`tjepa/hjepa.py`, `tjepa/hpipeline.py`)
+
+- **Nivel 2, clusters:** los conceptos se agrupan **sin etiquetas** mediante clustering espectral del grafo acumulado hasta el cutoff. La pureza frente a los campos reales fue de 0.98 a 0.99. Cada cluster se representa por su densidad de conexiones con los demás clusters más el pooling de los embeddings de sus conceptos. Un JEPA propio, con una historia de 8 años, predice el latente futuro de cada cluster.
+- **Nivel 1, conceptos:** el predictor de cada concepto recibe hacia dónde se mueve su cluster (latente predicho y desplazamiento).
+- **Sonda:** usa rasgos de los dos niveles, incluido cuánto se acercan los clusters de i y j según el modelo.
+
+### Resultados H-JEPA (3 semillas, media ± desvío)
+
+| | AUC Δ=3 | AUC lejanos Δ=3 | AUC Δ=5 | AUC lejanos Δ=5 |
+|---|---|---|---|---|
+| Katz | 0.946 ± 0.013 | 0.835 ± 0.059 | 0.937 ± 0.015 | 0.781 ± 0.063 |
+| Heurísticas (GBM) | 0.947 ± 0.009 | 0.829 ± 0.032 | 0.940 ± 0.011 | 0.800 ± 0.029 |
+| Tendencia entre clusters (sin etiquetas) | 0.947 ± 0.007 | **0.874 ± 0.071** | 0.944 ± 0.009 | **0.849 ± 0.079** |
+| JEPA plano | 0.803 ± 0.013 | 0.593 ± 0.083 | 0.805 ± 0.014 | 0.584 ± 0.093 |
+| **H-JEPA** | 0.939 ± 0.010 | 0.821 ± 0.049 | 0.921 ± 0.025 | 0.730 ± 0.064 |
+| **H-JEPA + heurísticas** | 0.945 ± 0.008 | 0.846 ± 0.074 | 0.934 ± 0.014 | 0.799 ± 0.063 |
+
+**Lectura:**
+
+- **El nivel de clusters es la mejora clave:** el JEPA pasa de 0.80 a 0.92–0.94 de AUC, y en saltos lejanos de ~0.59 a 0.73–0.82.
+- **H-JEPA + heurísticas queda a la par de las mejores heurísticas.** La diferencia está dentro del ruido entre semillas: todavía no las supera.
+- **El baseline más simple sigue ganando en saltos lejanos:** el crecimiento de conexiones entre clusters descubiertos, sin ninguna red. Hay que ver si esto se mantiene con datos reales, donde las convergencias no son lineales como en el generador sintético. Ese es el experimento que define si el H-JEPA vale la pena.
+
+## Siguiente paso: H-JEPA en datos reales
+
+```bash
+python -m tjepa.openalex --email tu@mail.com --level 1 --graph data/science_graph.json \
+    --years 1990 2025 --out data/openalex_cooc_l1.npz
+python -m tjepa.hpipeline --data data/openalex_cooc_l1.npz --cutoff 2017 --min-count 50
+```
+
+`--graph` toma los conceptos de `science_graph.json` de arsmagna, así el grafo temporal
+queda alineado con el de la app. El `.npz` queda en LFS por el `.gitattributes` de arsmagna.
+
+## Idea original del segundo nivel
+
+El punto 3 indica qué cambiar. Hay que agregar un **segundo nivel JEPA sobre los
+campos**, que prediga el embedding futuro de cada campo agregado (pooling de sus
+conceptos) a horizontes más largos. El nivel de nodo después se condiciona con
+esa predicción. Así el JEPA aprende la "tendencia entre campos" en lugar de
+depender de etiquetas, y puede descubrir convergencias entre agrupamientos que
+nadie definió.
+
+## Uso
+
+```bash
+pip install torch numpy scikit-learn requests tqdm
+
+# 1) sintético (valida la mecánica, ~1 min en CPU)
+python -m tjepa.synthetic --out data/synthetic_s0.npz
+python -m tjepa.pipeline --data data/synthetic_s0.npz --cutoff 2017 --steps 3000
+python -m tjepa.multiseed          # 3 semillas, ~4 min
+
+# 2) datos reales de OpenAlex (correr en tu máquina, ~25 min, con caché)
+python -m tjepa.openalex --email tu@mail.com --level 1 --years 1990 2025 --out data/openalex_l1.npz
+python -m tjepa.pipeline --data data/openalex_l1.npz --cutoff 2017 --min-count 50
+```
+
+Con datos reales, los conceptos de nivel 1 co-ocurren casi todos entre sí a lo
+largo de 36 años. Por eso `--min-count` define desde cuántas co-ocurrencias
+acumuladas se considera que "existe" la conexión. Conviene probar varios umbrales,
+o pasar a nivel 2, que es más ralo.
+
+## Estructura
+
+```
+tjepa/
+  model.py      GCN encoder, predictor GRU+horizonte, EMA, VICReg, enmascarado
+  pipeline.py   preparación, entrenamiento, heurísticas, sondas, pastcasting
+  synthetic.py  mundo sintético con convergencias plantadas
+  openalex.py   descarga de co-ocurrencias anuales (probado con API simulada)
+  multiseed.py  evaluación con varias semillas
+outputs/        resultados en JSON
+```
