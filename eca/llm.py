@@ -9,6 +9,11 @@ de entorno o argumentos:
     ECA_LLM_MODEL        modelo de chat
     ECA_EMBED_MODEL      modelo de embeddings (opcional)
 
+Cada cliente lleva la cuenta de llamadas, tokens y segundos en `cliente.uso`, para auditar costo y
+latencia. Todo el cálculo estadístico de la librería (proyecciones, benchmarks, suavizado,
+diagnóstico) funciona sin cliente; el modelo de lenguaje solo se usa para clasificar textos libres
+y, si hay modelo de embeddings, para ordenar oportunidades.
+
 La librería nunca envía datos a ningún lado salvo que se cree un ClienteIA y se lo pase
 explícitamente a una función.
 """
@@ -17,6 +22,7 @@ from __future__ import annotations
 import json
 import os
 import re
+import time
 
 import requests
 
@@ -29,6 +35,7 @@ class ClienteIA:
         self.modelo = modelo or os.environ.get("ECA_LLM_MODEL")
         self.modelo_embeddings = modelo_embeddings or os.environ.get("ECA_EMBED_MODEL")
         self.timeout = timeout
+        self.uso = {"llamadas": 0, "tokens_entrada": 0, "tokens_salida": 0, "segundos": 0.0}
         if not self.modelo:
             raise ValueError("Falta el modelo: pasá `modelo=` o definí ECA_LLM_MODEL.")
 
@@ -36,9 +43,16 @@ class ClienteIA:
         h = {"Content-Type": "application/json"}
         if self.api_key:
             h["Authorization"] = f"Bearer {self.api_key}"
+        t0 = time.perf_counter()
         r = requests.post(f"{self.base_url}/{ruta}", headers=h, json=cuerpo, timeout=self.timeout)
         r.raise_for_status()
-        return r.json()
+        d = r.json()
+        u = d.get("usage") or {}
+        self.uso["llamadas"] += 1
+        self.uso["tokens_entrada"] += int(u.get("prompt_tokens", 0) or 0)
+        self.uso["tokens_salida"] += int(u.get("completion_tokens", 0) or 0)
+        self.uso["segundos"] += round(time.perf_counter() - t0, 3)
+        return d
 
     def chat(self, mensajes: list[dict], temperatura: float = 0.0, json_mode: bool = False) -> str:
         cuerpo = {"model": self.modelo, "messages": mensajes, "temperature": temperatura}

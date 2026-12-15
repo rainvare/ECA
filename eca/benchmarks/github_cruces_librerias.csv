@@ -1,96 +1,96 @@
-industria,familia_libreria,pct,lift
-Agro y alimentos,API de modelos de lenguaje,0.602,0.96
-Agro y alimentos,Orquestación y agentes,0.119,0.76
-Agro y alimentos,RAG y bases vectoriales,0.093,0.72
-Agro y alimentos,ML clásico y deep learning,0.27,0.92
-Agro y alimentos,Visión y voz,0.23,1.45
-Ciencia e investigación,API de modelos de lenguaje,0.275,0.44
-Ciencia e investigación,Orquestación y agentes,0.075,0.48
-Ciencia e investigación,RAG y bases vectoriales,0.1,0.77
-Ciencia e investigación,ML clásico y deep learning,0.725,2.48
-Ciencia e investigación,Visión y voz,0.075,0.47
-Comercio y retail,API de modelos de lenguaje,0.713,1.14
-Comercio y retail,Orquestación y agentes,0.178,1.14
-Comercio y retail,RAG y bases vectoriales,0.139,1.07
-Comercio y retail,ML clásico y deep learning,0.218,0.75
-Comercio y retail,Visión y voz,0.129,0.81
-Cripto y web3,API de modelos de lenguaje,0.556,0.89
-Cripto y web3,Orquestación y agentes,0.222,1.42
-Cripto y web3,RAG y bases vectoriales,0.144,1.11
-Cripto y web3,ML clásico y deep learning,0.289,0.99
-Cripto y web3,Visión y voz,0.1,0.63
-Deporte y bienestar,API de modelos de lenguaje,0.663,1.06
-Deporte y bienestar,Orquestación y agentes,0.242,1.55
-Deporte y bienestar,RAG y bases vectoriales,0.074,0.57
-Deporte y bienestar,ML clásico y deep learning,0.2,0.69
-Deporte y bienestar,Visión y voz,0.147,0.93
-Educación,API de modelos de lenguaje,0.75,1.2
-Educación,Orquestación y agentes,0.154,0.98
-Educación,RAG y bases vectoriales,0.143,1.1
-Educación,ML clásico y deep learning,0.214,0.73
-Educación,Visión y voz,0.143,0.9
-Empleo y RR. HH.,API de modelos de lenguaje,0.7,1.12
-Empleo y RR. HH.,Orquestación y agentes,0.193,1.23
-Empleo y RR. HH.,RAG y bases vectoriales,0.243,1.87
-Empleo y RR. HH.,ML clásico y deep learning,0.221,0.76
-Empleo y RR. HH.,Visión y voz,0.136,0.86
-Energía y clima,API de modelos de lenguaje,0.55,0.88
-Energía y clima,Orquestación y agentes,0.1,0.64
-Energía y clima,RAG y bases vectoriales,0.05,0.39
-Energía y clima,ML clásico y deep learning,0.5,1.71
-Energía y clima,Visión y voz,0.0,0.0
-Finanzas y seguros,API de modelos de lenguaje,0.492,0.79
-Finanzas y seguros,Orquestación y agentes,0.139,0.89
-Finanzas y seguros,RAG y bases vectoriales,0.117,0.9
-Finanzas y seguros,ML clásico y deep learning,0.415,1.42
-Finanzas y seguros,Visión y voz,0.137,0.86
-Gobierno y sector público,API de modelos de lenguaje,0.562,0.9
-Gobierno y sector público,Orquestación y agentes,0.25,1.6
-Gobierno y sector público,RAG y bases vectoriales,0.375,2.89
-Gobierno y sector público,ML clásico y deep learning,0.25,0.86
-Gobierno y sector público,Visión y voz,0.188,1.18
-Industria y manufactura,API de modelos de lenguaje,0.393,0.63
-Industria y manufactura,Orquestación y agentes,0.148,0.94
-Industria y manufactura,RAG y bases vectoriales,0.18,1.39
-Industria y manufactura,ML clásico y deep learning,0.459,1.57
-Industria y manufactura,Visión y voz,0.426,2.69
-Inmobiliario y construcción,API de modelos de lenguaje,0.6,0.96
-Inmobiliario y construcción,Orquestación y agentes,0.2,1.28
-Inmobiliario y construcción,RAG y bases vectoriales,0.4,3.08
-Inmobiliario y construcción,ML clásico y deep learning,0.2,0.69
-Inmobiliario y construcción,Visión y voz,0.2,1.26
-Legal,API de modelos de lenguaje,0.833,1.33
-Legal,Orquestación y agentes,0.417,2.66
-Legal,RAG y bases vectoriales,0.5,3.86
-Legal,ML clásico y deep learning,0.25,0.86
-Legal,Visión y voz,0.167,1.05
-Logística y transporte,API de modelos de lenguaje,0.267,0.43
-Logística y transporte,Orquestación y agentes,0.067,0.43
-Logística y transporte,RAG y bases vectoriales,0.133,1.03
-Logística y transporte,ML clásico y deep learning,0.467,1.6
-Logística y transporte,Visión y voz,0.067,0.42
-Marketing y ventas,API de modelos de lenguaje,0.742,1.19
-Marketing y ventas,Orquestación y agentes,0.152,0.97
-Marketing y ventas,RAG y bases vectoriales,0.121,0.93
-Marketing y ventas,ML clásico y deep learning,0.121,0.42
-Marketing y ventas,Visión y voz,0.045,0.29
-Medios y entretenimiento,API de modelos de lenguaje,0.662,1.06
-Medios y entretenimiento,Orquestación y agentes,0.139,0.89
-Medios y entretenimiento,RAG y bases vectoriales,0.139,1.07
-Medios y entretenimiento,ML clásico y deep learning,0.305,1.04
-Medios y entretenimiento,Visión y voz,0.258,1.63
-Salud,API de modelos de lenguaje,0.676,1.08
-Salud,Orquestación y agentes,0.173,1.1
-Salud,RAG y bases vectoriales,0.158,1.22
-Salud,ML clásico y deep learning,0.309,1.06
-Salud,Visión y voz,0.194,1.22
-Turismo y viajes,API de modelos de lenguaje,0.782,1.25
-Turismo y viajes,Orquestación y agentes,0.291,1.86
-Turismo y viajes,RAG y bases vectoriales,0.018,0.14
-Turismo y viajes,ML clásico y deep learning,0.109,0.37
-Turismo y viajes,Visión y voz,0.036,0.23
-Videojuegos,API de modelos de lenguaje,0.712,1.14
-Videojuegos,Orquestación y agentes,0.104,0.67
-Videojuegos,RAG y bases vectoriales,0.055,0.43
-Videojuegos,ML clásico y deep learning,0.196,0.67
-Videojuegos,Visión y voz,0.147,0.93
+industria,familia_libreria,pct,lift,n_repos_ia
+Agro y alimentos,API de modelos de lenguaje,0.602,0.96,226
+Agro y alimentos,Orquestación y agentes,0.119,0.76,226
+Agro y alimentos,RAG y bases vectoriales,0.093,0.72,226
+Agro y alimentos,ML clásico y deep learning,0.27,0.92,226
+Agro y alimentos,Visión y voz,0.23,1.45,226
+Ciencia e investigación,API de modelos de lenguaje,0.275,0.44,40
+Ciencia e investigación,Orquestación y agentes,0.075,0.48,40
+Ciencia e investigación,RAG y bases vectoriales,0.1,0.77,40
+Ciencia e investigación,ML clásico y deep learning,0.725,2.48,40
+Ciencia e investigación,Visión y voz,0.075,0.47,40
+Comercio y retail,API de modelos de lenguaje,0.713,1.14,101
+Comercio y retail,Orquestación y agentes,0.178,1.14,101
+Comercio y retail,RAG y bases vectoriales,0.139,1.07,101
+Comercio y retail,ML clásico y deep learning,0.218,0.75,101
+Comercio y retail,Visión y voz,0.129,0.81,101
+Cripto y web3,API de modelos de lenguaje,0.556,0.89,90
+Cripto y web3,Orquestación y agentes,0.222,1.42,90
+Cripto y web3,RAG y bases vectoriales,0.144,1.11,90
+Cripto y web3,ML clásico y deep learning,0.289,0.99,90
+Cripto y web3,Visión y voz,0.1,0.63,90
+Deporte y bienestar,API de modelos de lenguaje,0.663,1.06,95
+Deporte y bienestar,Orquestación y agentes,0.242,1.55,95
+Deporte y bienestar,RAG y bases vectoriales,0.074,0.57,95
+Deporte y bienestar,ML clásico y deep learning,0.2,0.69,95
+Deporte y bienestar,Visión y voz,0.147,0.93,95
+Educación,API de modelos de lenguaje,0.75,1.2,384
+Educación,Orquestación y agentes,0.154,0.98,384
+Educación,RAG y bases vectoriales,0.143,1.1,384
+Educación,ML clásico y deep learning,0.214,0.73,384
+Educación,Visión y voz,0.143,0.9,384
+Empleo y RR. HH.,API de modelos de lenguaje,0.7,1.12,140
+Empleo y RR. HH.,Orquestación y agentes,0.193,1.23,140
+Empleo y RR. HH.,RAG y bases vectoriales,0.243,1.87,140
+Empleo y RR. HH.,ML clásico y deep learning,0.221,0.76,140
+Empleo y RR. HH.,Visión y voz,0.136,0.86,140
+Energía y clima,API de modelos de lenguaje,0.55,0.88,20
+Energía y clima,Orquestación y agentes,0.1,0.64,20
+Energía y clima,RAG y bases vectoriales,0.05,0.39,20
+Energía y clima,ML clásico y deep learning,0.5,1.71,20
+Energía y clima,Visión y voz,0.0,0.0,20
+Finanzas y seguros,API de modelos de lenguaje,0.492,0.79,496
+Finanzas y seguros,Orquestación y agentes,0.139,0.89,496
+Finanzas y seguros,RAG y bases vectoriales,0.117,0.9,496
+Finanzas y seguros,ML clásico y deep learning,0.415,1.42,496
+Finanzas y seguros,Visión y voz,0.137,0.86,496
+Gobierno y sector público,API de modelos de lenguaje,0.562,0.9,16
+Gobierno y sector público,Orquestación y agentes,0.25,1.6,16
+Gobierno y sector público,RAG y bases vectoriales,0.375,2.89,16
+Gobierno y sector público,ML clásico y deep learning,0.25,0.86,16
+Gobierno y sector público,Visión y voz,0.188,1.18,16
+Industria y manufactura,API de modelos de lenguaje,0.393,0.63,61
+Industria y manufactura,Orquestación y agentes,0.148,0.94,61
+Industria y manufactura,RAG y bases vectoriales,0.18,1.39,61
+Industria y manufactura,ML clásico y deep learning,0.459,1.57,61
+Industria y manufactura,Visión y voz,0.426,2.69,61
+Inmobiliario y construcción,API de modelos de lenguaje,0.6,0.96,5
+Inmobiliario y construcción,Orquestación y agentes,0.2,1.28,5
+Inmobiliario y construcción,RAG y bases vectoriales,0.4,3.08,5
+Inmobiliario y construcción,ML clásico y deep learning,0.2,0.69,5
+Inmobiliario y construcción,Visión y voz,0.2,1.26,5
+Legal,API de modelos de lenguaje,0.833,1.33,12
+Legal,Orquestación y agentes,0.417,2.66,12
+Legal,RAG y bases vectoriales,0.5,3.86,12
+Legal,ML clásico y deep learning,0.25,0.86,12
+Legal,Visión y voz,0.167,1.05,12
+Logística y transporte,API de modelos de lenguaje,0.267,0.43,15
+Logística y transporte,Orquestación y agentes,0.067,0.43,15
+Logística y transporte,RAG y bases vectoriales,0.133,1.03,15
+Logística y transporte,ML clásico y deep learning,0.467,1.6,15
+Logística y transporte,Visión y voz,0.067,0.42,15
+Marketing y ventas,API de modelos de lenguaje,0.742,1.19,66
+Marketing y ventas,Orquestación y agentes,0.152,0.97,66
+Marketing y ventas,RAG y bases vectoriales,0.121,0.93,66
+Marketing y ventas,ML clásico y deep learning,0.121,0.42,66
+Marketing y ventas,Visión y voz,0.045,0.29,66
+Medios y entretenimiento,API de modelos de lenguaje,0.662,1.06,151
+Medios y entretenimiento,Orquestación y agentes,0.139,0.89,151
+Medios y entretenimiento,RAG y bases vectoriales,0.139,1.07,151
+Medios y entretenimiento,ML clásico y deep learning,0.305,1.04,151
+Medios y entretenimiento,Visión y voz,0.258,1.63,151
+Salud,API de modelos de lenguaje,0.676,1.08,139
+Salud,Orquestación y agentes,0.173,1.1,139
+Salud,RAG y bases vectoriales,0.158,1.22,139
+Salud,ML clásico y deep learning,0.309,1.06,139
+Salud,Visión y voz,0.194,1.22,139
+Turismo y viajes,API de modelos de lenguaje,0.782,1.25,55
+Turismo y viajes,Orquestación y agentes,0.291,1.86,55
+Turismo y viajes,RAG y bases vectoriales,0.018,0.14,55
+Turismo y viajes,ML clásico y deep learning,0.109,0.37,55
+Turismo y viajes,Visión y voz,0.036,0.23,55
+Videojuegos,API de modelos de lenguaje,0.712,1.14,163
+Videojuegos,Orquestación y agentes,0.104,0.67,163
+Videojuegos,RAG y bases vectoriales,0.055,0.43,163
+Videojuegos,ML clásico y deep learning,0.196,0.67,163
+Videojuegos,Visión y voz,0.147,0.93,163

@@ -191,6 +191,11 @@ Los dos componentes que importan son los rasgos estructurales (−0,056 sin ello
 grupos (−0,044). El enmascarado de aristas no ayuda en este corte (+0,010 sin él) y es candidato
 a eliminarse. Combinado con heurísticas, ninguna ablación cambia la AUC de forma apreciable.
 
+**Explicabilidad.** Cada convergencia pronosticada se acompaña de sus disciplinas puente: las
+conectadas con ambas cuyo vínculo se viene fortaleciendo (`tjepa/puentes.py`). Por ejemplo,
+química analítica ↔ microbiología aplicada se acercan vía catálisis y espectroscopía. Esto no
+explica al modelo por dentro, pero da una hipótesis verificable por especialistas.
+
 **Lectura.** La mejora de combinar el H-JEPA con heurísticas es pequeña pero aparece en los
 cuatro cortes con intervalos que excluyen el cero: las representaciones jerárquicas aportan
 información que las heurísticas no tienen. El H-JEPA solo es peor que un GBM con heurísticas, y

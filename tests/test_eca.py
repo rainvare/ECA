@@ -91,3 +91,49 @@ def test_servidor_mcp_expone_herramientas():
     nombres = {t.name for t in asyncio.run(mcp.list_tools())}
     assert {"eca_proyectar_adopcion", "eca_benchmark_industria", "eca_oportunidades",
             "eca_clasificar_textos"} <= nombres
+
+
+def test_cliente_ia_registra_uso(monkeypatch):
+    def fake_post(url, headers, json, timeout):
+        return _Resp({"choices": [{"message": {"content": "ok"}}], "usage": {"prompt_tokens": 7, "completion_tokens": 3}})
+
+    monkeypatch.setattr("eca.llm.requests.post", fake_post)
+    c = eca.ClienteIA(base_url="http://x/v1", api_key="", modelo="m")
+    c.chat([{"role": "user", "content": "hola"}])
+    assert c.uso["llamadas"] == 1 and c.uso["tokens_entrada"] == 7 and c.uso["tokens_salida"] == 3
+
+
+def test_nivel_evidencia_y_suavizado():
+    assert eca.nivel_evidencia(8, "AIDev")["nivel"] == "señal débil"
+    assert eca.nivel_evidencia(4200, "AIDev")["nivel"] == "alta"
+    assert eca.suavizar(5, 5, 0.2, prior=0) == 1.0
+    assert 0.2 < eca.suavizar(5, 5, 0.2, prior=20) < 0.5
+    crudo = eca.cruces("aplicaciones", prior=0, industria="Legal")
+    suave = eca.cruces("aplicaciones", prior=20, industria="Legal")
+    assert (abs(suave.lift - 1) <= abs(crudo.lift - 1) + 1e-9).all()
+
+
+def test_alias_de_industrias():
+    assert datos.resolver_industria("estudio contable") == "Finanzas y seguros"
+    assert datos.resolver_industria("estudio jurídico") == "Legal"
+
+
+def test_diagnostico_ejecutivo():
+    d = eca.diagnostico("legal", pct_adopcion=15, procesos="contratos y expedientes")
+    assert d.industria == "Legal" and d.posicion["lectura"] == "por debajo del sector"
+    assert any(e["nivel"] == "señal débil" for e in d.evidencia)
+    assert d.siguientes_pasos and "Diagnóstico" in d.a_markdown()
+    ref = eca.cargar_benchmark(pd.DataFrame({"anio": [2023, 2025], "pct": [0.05, 0.11]}))
+    d2 = eca.diagnostico("contabilidad", pct_adopcion=20, referencia=ref)
+    assert d2.sector_hoy["pct_empresas_ia"] == 11 and d2.posicion["diferencia_pp"] == 9
+    assert eca.pendiente_referencia(ref) > 0
+
+
+def test_mcp_devuelve_sintesis_y_evidencia():
+    pytest.importorskip("mcp")
+    from eca.mcp_server import eca_benchmark_industria, eca_diagnostico
+
+    r = eca_diagnostico("clínica", pct_adopcion=10)
+    assert r["sintesis"] and r["evidencia"] and r["preguntas_para_el_equipo"]
+    b = eca_benchmark_industria("legal")
+    assert "Legal" in b["sintesis"] and b["evidencia"]

@@ -5,7 +5,9 @@
     eca oportunidades --descripcion "Estudio contable con 40 empleados..." [--industria Finanzas] [--api]
     eca clasificar textos.txt [--api]
     eca posicionar 35 --industria "Marketing y ventas"
-    eca mcp
+    eca diagnostico "estudio jurídico" --adopcion 15 --procesos "contratos y expedientes"
+    eca mcp                  # stdio
+    eca mcp --http --port 8000   # remoto
 """
 from __future__ import annotations
 
@@ -53,7 +55,18 @@ def main(argv=None):
     e.add_argument("--pais", default="EU27_2020")
 
     sp.add_parser("industrias", help="lista de industrias")
-    sp.add_parser("mcp", help="inicia el servidor MCP (stdio)")
+    m = sp.add_parser("mcp", help="inicia el servidor MCP (stdio, o HTTP con --http)")
+    m.add_argument("--http", action="store_true", help="servidor remoto (streamable HTTP) en /mcp")
+    m.add_argument("--host", default="127.0.0.1")
+    m.add_argument("--port", type=int, default=8000)
+
+    g = sp.add_parser("diagnostico", help="diagnóstico ejecutivo de tu organización")
+    g.add_argument("industria")
+    g.add_argument("--adopcion", type=float, default=None, help="%% de equipos o procesos que ya usan IA")
+    g.add_argument("--procesos", default=None, help="descripción libre de los procesos principales")
+    g.add_argument("--pais", default="EU27_2020")
+    g.add_argument("--referencia", default=None, help="CSV propio con columnas anio,pct (reemplaza a Eurostat)")
+    g.add_argument("--json", action="store_true", help="salida JSON en lugar de Markdown")
 
     args = p.parse_args(argv)
     from .llm import cliente_desde_entorno
@@ -91,10 +104,17 @@ def main(argv=None):
         from . import datos
 
         print("\n".join(datos.industrias()))
+    elif args.cmd == "diagnostico":
+        from .diagnostico import diagnostico
+        from .evidencia import cargar_benchmark
+
+        ref = cargar_benchmark(args.referencia) if args.referencia else None
+        d = diagnostico(args.industria, args.adopcion, args.procesos, args.pais, ref)
+        _print(d.a_dict()) if args.json else print(d.a_markdown())
     elif args.cmd == "mcp":
         from .mcp_server import main as run
 
-        run()
+        run(args.http, args.host, args.port)
 
 
 if __name__ == "__main__":

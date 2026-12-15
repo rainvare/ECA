@@ -100,11 +100,15 @@ def main():
             d[k] = [r(v * 100, 3) for v in P[:, i]]
             d["p"][k] = [r(il(c) * 100, 3), r(il(c + q[0]) * 100, 3), r(il(c + q[1]) * 100, 3)]
         disc.append(d)
-    D["disc"], D["anios"] = disc, years
-    idx = {d["n"]: j for j, d in enumerate(disc)}
-    f = pd.read_csv("outputs/forecast_2029.csv")
-    D["conv"] = [[idx[x.subcampo_a], idx[x.subcampo_b], r(x.prob, 3), int(x.rank)] for x in f.itertuples()
-                 if x.subcampo_a in idx and x.subcampo_b in idx][:3000]
+    nombres = [str(x) for x in sf["names"]]
+    gi_ = {n: i for i, n in enumerate(nombres)}
+    for d in disc:
+        d["g"] = gi_[d["n"]]
+    D["disc"], D["anios"], D["nombres"] = disc, years, nombres
+    f = pd.read_csv("outputs/forecast_2029_puentes.csv")
+    D["conv"] = [[gi_[x.subcampo_a], gi_[x.subcampo_b], int(x.rank), round(x.lift_actual * 100), round(x.lift_hace_5 * 100),
+                  [gi_[k] for k in str(x.puentes).split("; ") if k in gi_], int(x.n_puentes)] for x in f.itertuples()]
+    D["ind"] = {k: {"nace": v["nace"], "sub": v["subcampos"]} for k, v in datos.industrias().items()}
 
     # empresas
     eu = pd.read_csv("eca/benchmarks/empresas_eurostat.csv")

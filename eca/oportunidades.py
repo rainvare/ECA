@@ -5,11 +5,15 @@ import numpy as np
 import pandas as pd
 
 from . import datos
+from .evidencia import PRIOR_DEFECTO, cruces, madurez_relativa, nivel_evidencia
 from .proyeccion import logit
 
 
-def benchmark(industria: str, pais: str = "EU27_2020") -> dict:
-    """Reúne la evidencia del proyecto para una industria: investigación, empresas y GitHub."""
+def benchmark(industria: str, pais: str = "EU27_2020", prior: float = PRIOR_DEFECTO) -> dict:
+    """Reúne la evidencia del proyecto para una industria: investigación, empresas y GitHub.
+
+    prior: fuerza del suavizado bayesiano de los cruces de GitHub (0 = proporciones crudas).
+    Cada bloque viene con su fuente, tamaño de muestra y nivel de evidencia en `evidencia`."""
     ind = datos.resolver_industria(industria)
     meta = datos.industrias()[ind]
     inv = datos.investigacion_subcampos()
@@ -31,10 +35,12 @@ def benchmark(industria: str, pais: str = "EU27_2020") -> dict:
                              "pct_empresas_ia": serie, "pendiente_logit_anual": pend})
     gi = datos.github_industrias()
     gh = gi.loc[ind].dropna().round(4).to_dict() if ind in gi.index else {}
-    cr = datos.github_cruces("aplicaciones")
-    cr = cr[(cr.industria == ind) & (cr.lift >= 1.3)].sort_values("lift", ascending=False)
-    cl = datos.github_cruces("librerias")
-    cl = cl[(cl.industria == ind) & (cl.lift >= 1.3)].sort_values("lift", ascending=False)
+    cr = cruces("aplicaciones", prior, ind)
+    cr = cr[cr.lift >= 1.3].sort_values("lift", ascending=False)
+    cl = cruces("librerias", prior, ind)
+    cl = cl[cl.lift >= 1.3].sort_values("lift", ascending=False)
+    n_t = int(datos.github_cruces("aplicaciones").query("industria == @ind").n_repos_ia.max() or 0)
+    n_l = int(datos.github_cruces("librerias").query("industria == @ind").n_repos_ia.max() or 0)
     conv = datos.convergencias_2029()
     conv = conv[conv.subcampo_a.isin(meta["subcampos"]) | conv.subcampo_b.isin(meta["subcampos"])].head(5)
     return {
@@ -42,9 +48,18 @@ def benchmark(industria: str, pais: str = "EU27_2020") -> dict:
         "investigacion": investigacion,
         "empresas": empresas,
         "github": gh,
-        "aplicaciones_distintivas": cr[["aplicacion", "pct", "lift"]].to_dict(orient="records"),
-        "librerias_distintivas": cl[["familia_libreria", "pct", "lift"]].to_dict(orient="records"),
-        "convergencias_2029": conv[["subcampo_a", "subcampo_b", "prob"]].to_dict(orient="records"),
+        "aplicaciones_distintivas": cr[["aplicacion", "pct", "pct_crudo", "lift"]].to_dict(orient="records"),
+        "librerias_distintivas": cl[["familia_libreria", "pct", "pct_crudo", "lift"]].to_dict(orient="records"),
+        "convergencias_2029": conv[["subcampo_a", "subcampo_b", "prob", "puentes"]].to_dict(orient="records"),
+        "evidencia": {
+            "investigacion": {"fuente": "OpenAlex", "nivel": "media",
+                              "texto": "Curva S validada: error mediano 27% (2020→2025); no superó a la persistencia en 2015→2020."},
+            "empresas": {"fuente": f"Eurostat ({pais})", "nivel": "alta" if empresas else "sin dato",
+                         "madurez_relativa": madurez_relativa(meta["nace"], pais) if meta["nace"] else None},
+            "github_aplicaciones": nivel_evidencia(n_t, "AIDev, títulos de PR", "repositorios con IA"),
+            "github_librerias": nivel_evidencia(n_l, "AIDev, librerías declaradas", "repositorios con IA"),
+            "suavizado_prior": prior,
+        },
         "implementaciones": [i for i in datos.implementaciones() if i["industria"] == ind],
         "nota": ("La investigación anticipa poco la adopción empresarial (no validado); GitHub refleja lo que "
                  "construyen desarrolladores con agentes de código. Ver RESULTADOS_*.md del proyecto."),
@@ -88,10 +103,17 @@ def _similitud(consulta: str, docs: list[str], cliente=None) -> np.ndarray:
     return (X[:-1] @ X[-1].T).toarray().ravel()
 
 
-def posicionar(pct_organizacion: float, industria: str, pais: str = "EU27_2020") -> dict:
+def posicionar(pct_organizacion: float, industria: str, pais: str = "EU27_2020", referencia=None) -> dict:
     """Compara el % de adopción de una organización (equipos, procesos o empleados que usan IA) con las
     empresas de su sector en Eurostat 2025. Es una referencia gruesa: Eurostat mide empresas que usan
-    al menos una tecnología de IA, no la intensidad de uso."""
+    al menos una tecnología de IA, no la intensidad de uso.
+
+    referencia: benchmark propio (un % o una serie de `cargar_benchmark`) en lugar de Eurostat."""
+    if referencia is not None:
+        p = pct_organizacion / 100 if pct_organizacion > 1 else pct_organizacion
+        ref = float(referencia.iloc[-1]) if hasattr(referencia, "iloc") else float(referencia)
+        return {"industria": datos.resolver_industria(industria), "pct_organizacion": round(p * 100, 1),
+                "comparacion": [{"sector": "benchmark propio", "pct_sector": ref, "diferencia_pp": round(p * 100 - ref, 1)}]}
     b = benchmark(industria, pais)
     p = pct_organizacion / 100 if pct_organizacion > 1 else pct_organizacion
     comps = []

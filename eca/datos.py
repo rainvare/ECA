@@ -63,8 +63,26 @@ def implementaciones() -> list[dict]:
         return json.load(f)
 
 
+ALIAS = {
+    "contab": "Finanzas y seguros", "banc": "Finanzas y seguros", "seguro": "Finanzas y seguros", "fintech": "Finanzas y seguros",
+    "abogad": "Legal", "jurid": "Legal", "juríd": "Legal", "notar": "Legal",
+    "hospital": "Salud", "clínic": "Salud", "clinic": "Salud", "farmac": "Salud", "médic": "Salud",
+    "escuela": "Educación", "universidad": "Educación", "educa": "Educación",
+    "tienda": "Comercio y retail", "retail": "Comercio y retail", "ecommerce": "Comercio y retail", "comercio": "Comercio y retail",
+    "construc": "Inmobiliario y construcción", "inmobil": "Inmobiliario y construcción",
+    "logíst": "Logística y transporte", "logist": "Logística y transporte", "transporte": "Logística y transporte",
+    "energ": "Energía y clima", "agro": "Agro y alimentos", "aliment": "Agro y alimentos", "fábrica": "Industria y manufactura",
+    "manufact": "Industria y manufactura", "industria": "Industria y manufactura", "juego": "Videojuegos",
+    "medio": "Medios y entretenimiento", "periodis": "Medios y entretenimiento", "marketing": "Marketing y ventas",
+    "ventas": "Marketing y ventas", "recursos humanos": "Empleo y RR. HH.", "rrhh": "Empleo y RR. HH.",
+    "gobierno": "Gobierno y sector público", "municip": "Gobierno y sector público", "público": "Gobierno y sector público",
+    "turismo": "Turismo y viajes", "hotel": "Turismo y viajes", "deporte": "Deporte y bienestar", "investigación": "Ciencia e investigación",
+}
+
+
 def resolver_industria(nombre: str) -> str:
-    """Devuelve el nombre canónico de una industria a partir de un texto aproximado."""
+    """Devuelve el nombre canónico de una industria a partir de un texto aproximado
+    (acepta sinónimos comunes, como 'contabilidad' o 'estudio jurídico')."""
     nombres = list(industrias())
     n = nombre.strip().lower()
     for k in nombres:
@@ -72,5 +90,8 @@ def resolver_industria(nombre: str) -> str:
             return k
     for k in nombres:
         if n in k.lower() or k.lower().split(" ")[0] in n:
+            return k
+    for a, k in ALIAS.items():
+        if a in n:
             return k
     raise ValueError(f"Industria desconocida: {nombre!r}. Opciones: {', '.join(nombres)}")

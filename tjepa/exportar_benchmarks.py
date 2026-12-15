@@ -39,17 +39,22 @@ def main():
     ind.index.name = "industria"
     ind.round(4).to_csv(OUT + "github_industrias.csv")
     pct = pd.read_csv("outputs/github_cruces_pct.csv", index_col=0)
-    lift = pd.read_csv("outputs/github_cruces_lift.csv", index_col=0).drop(columns="n_repos_ia")
+    lift = pd.read_csv("outputs/github_cruces_lift.csv", index_col=0)
+    n_t = lift.pop("n_repos_ia")
     cr = pct.stack().rename("pct").to_frame().join(lift.stack().rename("lift"))
+    cr["n_repos_ia"] = [int(n_t[i]) for i, _ in cr.index]
     cr.index.names = ["industria", "aplicacion"]
     cr.round(3).to_csv(OUT + "github_cruces_aplicaciones.csv")
-    lp = pd.read_csv("outputs/librerias_cruces_pct.csv", index_col=0).drop(columns="n_repos_ia")
+    lp = pd.read_csv("outputs/librerias_cruces_pct.csv", index_col=0)
+    n_l = lp.pop("n_repos_ia")
     ll = pd.read_csv("outputs/librerias_cruces_lift.csv", index_col=0)
     cl = lp.stack().rename("pct").to_frame().join(ll.stack().rename("lift"))
+    cl["n_repos_ia"] = [int(n_l[i]) for i, _ in cl.index]
     cl.index.names = ["industria", "familia_libreria"]
     cl.round(3).to_csv(OUT + "github_cruces_librerias.csv")
     # convergencias H-JEPA hacia 2029 (top 500)
-    pd.read_csv("outputs/forecast_2029.csv").head(500).to_csv(OUT + "convergencias_2029.csv", index=False)
+    f = pd.read_csv("outputs/forecast_2029_puentes.csv").head(500)
+    f.drop(columns=["explicacion"]).to_csv(OUT + "convergencias_2029.csv", index=False)
     print("exportado")
 
 

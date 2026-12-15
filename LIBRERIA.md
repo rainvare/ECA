@@ -1,5 +1,9 @@
 # Librería `eca`: proyectá la IA en tu organización
 
+ECA tiene tres capas para tres públicos. La **web** cuenta los hallazgos. La **librería**
+(esta página) es el motor para analistas y equipos de datos. El **servidor MCP** lleva la
+evidencia a quien decide, a través del asistente de IA que ya usa.
+
 `eca` lleva la evidencia de este proyecto a una organización concreta. Sirve para:
 
 1. **Proyectar la adopción de IA** de la organización (equipos, procesos o empleados que la usan) con el mismo método validado del proyecto: curva S, elección del método por backtest sobre la propia serie y rangos del 80% a partir de errores observados.
@@ -41,6 +45,43 @@ eca.oportunidades("Estudio contable de 40 personas; conciliación bancaria y aud
 
 # 4. Compararse con el sector
 eca.posicionar(30, industria="Marketing y ventas")
+
+# 5. Diagnóstico ejecutivo (determinístico, sin modelo de lenguaje)
+d = eca.diagnostico("estudio jurídico", pct_adopcion=15, procesos="contratos y expedientes", pais="ES")
+print(d.a_markdown())   # síntesis, espacios vacíos, nivel de evidencia y preguntas para el equipo
+d.a_dict()              # lo mismo, estructurado
+```
+
+## Evidencia trazable y suavizado
+
+Cada bloque informa su fuente, su tamaño de muestra y un nivel de evidencia: **alta** (≥200
+casos), **media** (≥50), **baja** (≥15) o **señal débil** (<15: tomarlo como hipótesis).
+
+```python
+eca.nivel_evidencia(8, "AIDev", "repos con IA")   # {'nivel': 'señal débil', 'texto': ...}
+eca.cruces("aplicaciones", prior=20)              # industria × tipo de IA, suavizado
+eca.cruces("librerias", prior=0, industria="Legal")   # sin suavizar
+eca.benchmark("Legal", prior=50)                  # suavizado más fuerte
+```
+
+`prior` es la cantidad de repositorios ficticios con la tasa global que se suman a cada industria
+(bayes empírico): con pocos datos, la industria se acerca al promedio en lugar de exagerar. Todas
+las funciones devuelven `DataFrame` o `dict` serializables a JSON.
+
+## Fuera de Europa: benchmarks propios
+
+Eurostat describe empresas europeas. Hay dos formas de usar ECA en otros países:
+
+1. **Madurez relativa:** `eca.madurez_relativa(["M69-M71"])` dice cuántas veces más IA usa el
+   sector que el promedio de las empresas. Esa posición entre sectores viaja mejor entre países que
+   el nivel absoluto.
+2. **Benchmark propio:** una encuesta local o de una cámara sectorial.
+
+```python
+ref = eca.cargar_benchmark("encuesta_camara.csv")   # columnas anio, pct
+eca.diagnostico("retail", pct_adopcion=12, referencia=ref)
+eca.posicionar(12, "retail", referencia=ref)
+eca.proyectar(serie, pendiente_ref=eca.pendiente_referencia(ref, periodos_por_anio=12))
 ```
 
 ### Series cortas
@@ -70,11 +111,35 @@ oportunidades("Hospital de 200 camas con guardia y diagnóstico por imagen", cli
 La clasificación con API devuelve también la clasificación por palabras clave y si coinciden.
 Así se puede auditar el modelo. **Ningún dato sale de la máquina** si no se crea un `ClienteIA`.
 
+El cálculo estadístico (proyecciones, benchmarks, suavizado, diagnóstico) nunca usa el modelo de
+lenguaje. El cliente lleva la cuenta de costo y latencia:
+
+```python
+c.uso   # {'llamadas': 12, 'tokens_entrada': 3400, 'tokens_salida': 610, 'segundos': 8.2}
+```
+
 ## Servidor MCP
 
+Cada herramienta devuelve una `sintesis` en lenguaje natural, la `evidencia` (fuente, tamaño
+de muestra y nivel) y los `datos` estructurados. El servidor le indica al asistente que transmita
+el nivel de evidencia y que presente las señales débiles como hipótesis.
+
 ```bash
-eca mcp            # stdio
+eca mcp                                   # local (stdio), para el asistente de una persona
+eca mcp --http --host 0.0.0.0 --port 8000 # remoto: http://servidor:8000/mcp
+docker build -t eca . && docker run -p 8000:8000 eca
 ```
+
+El modo remoto es para que el equipo de TI lo conecte una vez al asistente corporativo y la
+dirección lo use sin instalar nada. Si se expone fuera de la red interna, conviene ponerlo detrás
+de un proxy con autenticación.
+
+Preguntas que la dirección puede hacerle a su asistente con ECA conectado:
+
+- "¿En qué están usando IA las empresas de mi sector y qué oportunidades estamos ignorando?"
+- "Somos un estudio jurídico con 15% de los equipos usando IA. ¿Cómo estamos frente al sector?"
+- "Con estos datos mensuales de uso, ¿dónde vamos a estar en un año?"
+- "¿Qué tan confiable es ese dato?"
 
 Configuración típica de un cliente MCP:
 
@@ -85,6 +150,7 @@ Configuración típica de un cliente MCP:
 
 | Herramienta | Qué hace |
 |---|---|
+| `eca_diagnostico` | Síntesis ejecutiva: sector, posición, espacios vacíos, evidencia y preguntas para el equipo |
 | `eca_proyectar_adopcion` | Proyecta una serie de adopción con backtest y rango del 80% |
 | `eca_benchmark_industria` | Investigación, empresas por país y GitHub para una industria |
 | `eca_oportunidades` | Implementaciones posibles ordenadas por similitud con la organización |
@@ -105,7 +171,9 @@ eca clasificar ejemplos/procesos.txt [--api]
 eca oportunidades --descripcion "..." [--industria Salud] [--api]
 eca benchmark Legal --pais ES
 eca posicionar 30 --industria "Marketing y ventas"
+eca diagnostico "estudio jurídico" --adopcion 15 --procesos "contratos y expedientes" [--referencia local.csv] [--json]
 eca industrias
+eca mcp [--http --port 8000]
 ```
 
 ## Qué está validado y qué no

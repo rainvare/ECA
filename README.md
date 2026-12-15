@@ -7,6 +7,7 @@
 | | |
 |---|---|
 | **Dashboard** | [`docs/index.html`](docs/index.html): investigación, resultados y pronósticos en una página. Se publica con GitHub Pages (Settings → Pages → rama `main`, carpeta `/docs`) |
+| **Tres capas** | La web cuenta los hallazgos y tiene un diagnóstico sin código; la librería es el motor para equipos de datos; el servidor MCP (local o remoto con `eca mcp --http` o Docker) lleva la evidencia al asistente de IA de quien decide |
 | **Librería `eca`** | [LIBRERIA.md](LIBRERIA.md): proyectá la adopción de IA en tu organización, compará con tu sector, encontrá implementaciones; conecta con la API de IA de tu organización y funciona como servidor MCP |
 | **Pronóstico 2030** | [REPORTE_IA_2030.md](REPORTE_IA_2030.md): IA en la investigación por disciplina, con backtests |
 | **Implementaciones** | [IMPLEMENTACIONES_IA.md](IMPLEMENTACIONES_IA.md): catálogo por industria (maduras, oportunidades, tempranas) |
@@ -15,6 +16,7 @@
 | **Cuaderno** | [notebooks/ECA_reproducible.ipynb](notebooks/ECA_reproducible.ipynb): reproduce los resultados principales sin descargar nada |
 | **Rigor del H-JEPA** | `python -m tjepa.rigor`: 4 cortes temporales × 3 semillas, bootstrap pareado, Precision@K y ablaciones (`outputs/rigor_resultados.json`) |
 | **Robustez** | `python -m tjepa.robustez_medicion --analizar`: IA como herramienta y como objeto de estudio |
+| **Explicabilidad** | `python -m tjepa.puentes`: para cada convergencia pronosticada, las disciplinas puente que la impulsan y cuánto se acercó el par |
 | **Validación experta** | [validacion/](validacion/INSTRUCCIONES.md): kit a ciegas para que especialistas evalúen las convergencias pronosticadas. La clave de métodos está en `clave_metodos.csv`: no compartirla con quienes evalúan |
 | **Pruebas negativas** | [RESULTADOS_USO_EMPRESAS.md](RESULTADOS_USO_EMPRESAS.md): la investigación no anticipa la adopción empresarial |
 
