@@ -5,7 +5,9 @@ clásicas y H-JEPA + heurísticas, este último leído de outputs/forecast_2029.
 mezcla sin indicar de qué método viene cada par y escribe:
 
     validacion/pares_a_evaluar.csv   lo que ven los especialistas (sin método ni puntaje)
-    validacion/clave_metodos.csv     qué método propuso cada par (no compartir)
+    validacion/clave_metodos.csv     qué método propuso cada par: NO se sube al repositorio
+                                     (está en .gitignore); se publica solo su huella SHA-256
+    validacion/huella_clave.txt      la huella, para demostrar después que la clave no cambió
     validacion/INSTRUCCIONES.md      consigna y escala
 
 Después de recibir las respuestas:
@@ -54,7 +56,11 @@ Devolvé el archivo como `respuestas_<tu_nombre>.csv`, sin cambiar la columna `i
 """
 
 
-def construir(top: int, data: str, ultimo: int, delta: int, seed: int = 0):
+def construir(top: int, data: str, ultimo: int, delta: int, seed: int | None = None):
+    # el orden y los ids dependen de una semilla privada: con el código público no se puede
+    # reconstruir qué método propuso cada par
+    if seed is None:
+        seed = int.from_bytes(os.urandom(4), "little")
     d = np.load(data, allow_pickle=True)
     years = list(d["years"])
     last = years.index(ultimo)
@@ -66,7 +72,7 @@ def construir(top: int, data: str, ultimo: int, delta: int, seed: int = 0):
     H, _ = heuristics(E[last])
     clave = {(names[i], names[j]) for i, j in zip(I, J)}
     katz = H["Katz"][I, J]
-    rng = np.random.default_rng(seed)
+    rng = np.random.default_rng(0)
 
     Xtr, ytr = [], []
     for tp in range(4, last - delta + 1):
@@ -77,7 +83,7 @@ def construir(top: int, data: str, ultimo: int, delta: int, seed: int = 0):
         idx = np.concatenate([pos, neg])
         Xtr.append(heur_feats(Ht, Ii[idx], Jj[idx]))
         ytr.append(y[idx])
-    s_gbm = gbm(np.concatenate(Xtr), np.concatenate(ytr), heur_feats(H, I, J), seed)
+    s_gbm = gbm(np.concatenate(Xtr), np.concatenate(ytr), heur_feats(H, I, J), 0)
 
     metodos = {"Katz": np.argsort(-katz)[:top], "Heurísticas (GBM)": np.argsort(-s_gbm)[:top]}
     filas = []
@@ -91,7 +97,7 @@ def construir(top: int, data: str, ultimo: int, delta: int, seed: int = 0):
 
     k = pd.DataFrame(filas, columns=["a", "b", "metodo", "puesto"])
     k["par"] = [" | ".join(sorted(p)) for p in zip(k.a, k.b)]
-    pares = k.drop_duplicates("par")[["par"]].sample(frac=1, random_state=seed).reset_index(drop=True)
+    pares = k.drop_duplicates("par")[["par"]].sample(frac=1, random_state=seed % 2**32).reset_index(drop=True)
     pares["id"] = [f"P{n:03d}" for n in range(1, len(pares) + 1)]
     k = k.merge(pares, on="par")
     os.makedirs(CARPETA, exist_ok=True)
@@ -100,6 +106,10 @@ def construir(top: int, data: str, ultimo: int, delta: int, seed: int = 0):
         .to_csv(f"{CARPETA}/pares_a_evaluar.csv", index=False)
     k[["id", "par", "metodo", "puesto"]].sort_values(["metodo", "puesto"]).to_csv(f"{CARPETA}/clave_metodos.csv", index=False)
     open(f"{CARPETA}/INSTRUCCIONES.md", "w", encoding="utf-8").write(INSTRUCCIONES)
+    import hashlib
+    h = hashlib.sha256(open(f"{CARPETA}/clave_metodos.csv", "rb").read()).hexdigest()
+    open(f"{CARPETA}/huella_clave.txt", "w").write(
+        f"SHA-256 de clave_metodos.csv: {h}\nSe publica antes de la evaluación para poder verificar que la clave no se modificó después.\n")
     print(f"{len(pares)} pares únicos de {len(k)} propuestas ({top} por método) en {CARPETA}/")
 
 

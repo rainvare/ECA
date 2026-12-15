@@ -5,3 +5,4 @@ __pycache__/
 data/github/prs_light.parquet
 .pytest_cache/
 *.egg-info/
+validacion/clave_metodos.csv

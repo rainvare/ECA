@@ -1,0 +1,2 @@
+SHA-256 de clave_metodos.csv: c964731de856fa5cc11121004e54c445c4f2241702a2322fb37f79ec4b229864
+Se publica antes de la evaluación para poder verificar que la clave no se modificó después.

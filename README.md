@@ -17,7 +17,7 @@
 | **Rigor del H-JEPA** | `python -m tjepa.rigor`: 4 cortes temporales × 3 semillas, bootstrap pareado, Precision@K y ablaciones (`outputs/rigor_resultados.json`) |
 | **Robustez** | `python -m tjepa.robustez_medicion --analizar`: IA como herramienta y como objeto de estudio |
 | **Explicabilidad** | `python -m tjepa.puentes`: para cada convergencia pronosticada, las disciplinas puente que la impulsan y cuánto se acercó el par |
-| **Validación experta** | [validacion/](validacion/INSTRUCCIONES.md): kit a ciegas para que especialistas evalúen las convergencias pronosticadas. La clave de métodos está en `clave_metodos.csv`: no compartirla con quienes evalúan |
+| **Validación experta** | [validacion/](validacion/INSTRUCCIONES.md): kit a ciegas para que especialistas evalúen las convergencias pronosticadas. La clave de métodos no está en el repositorio (se genera con una semilla privada); solo se publica su huella SHA-256 para verificarla después |
 | **Pruebas negativas** | [RESULTADOS_USO_EMPRESAS.md](RESULTADOS_USO_EMPRESAS.md): la investigación no anticipa la adopción empresarial |
 
 ```bash

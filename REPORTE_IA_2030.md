@@ -3,7 +3,7 @@
 **Pregunta:** ¿en qué disciplinas va a estar implementada la IA hacia 2030, y con qué evidencia lo sabemos?
 
 **Respuesta corta:** la proporción de investigación científica que incorpora IA como tema central
-pasaría de **2,7% (2025) a ~5% (2030)**, con un rango de 80% entre **3,1% y 11,9%**. El rango está
+pasaría de **2,7% (2025, promedio de las 248 disciplinas; 2,6% sobre todos los trabajos) a ~5% (2030)**, con un rango de 80% entre **3,1% y 11,9%**. El rango está
 sesgado hacia arriba porque en los backtests la realidad tendió a superar las proyecciones.
 El mayor salto relativo no ocurre en informática, donde la IA ya está madura, sino en
 **ciencias sociales, educación, economía, gestión y odontología**.
