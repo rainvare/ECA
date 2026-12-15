@@ -53,6 +53,7 @@ nav a:hover{background:var(--card)}
 @media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}}
 .hero h1{font-size:clamp(32px,4.6vw,50px)}
 .kicker{font-size:14px;color:var(--soft);margin-bottom:10px}
+.regimen{border-left:3px solid var(--acc);padding:4px 0 4px 14px;font-size:15px;color:var(--soft);margin-top:4px}
 .kpis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 24px;margin-top:20px}
 .kpi b{display:block;font-family:"Space Grotesk";font-size:clamp(28px,3.6vw,40px);line-height:1}
 .kpi b.acc{color:var(--acc2)}.kpi span{font-size:14px;color:var(--soft)}
@@ -66,7 +67,8 @@ nav a:hover{background:var(--card)}
 <div>
 <div class="kicker">ECA · En Cinco Años · Inteligencia tecnológica y prospectiva estratégica</div>
 <h1>La IA en la ciencia pasaría de 2,6% a entre 3% y 12% en 2030</h1>
-<p class="lead">El escenario central es <b>cerca del 5%</b>: la duplicación es lo más probable, pero el rango es amplio y así hay que leerlo. La proyección se validó contra el pasado (de 2020 a 2025 erró un 27%, mediana) y se sostiene si se cuenta solo la IA usada como herramienta dentro de cada disciplina.</p>
+<p class="lead">El escenario central es <b>cerca del 5%</b>, pero el rango es la afirmación: cualquier valor entre 3% y 12% es plausible. La proyección se validó contra el pasado (de 2020 a 2025 erró un 27%, mediana) y se sostiene si se cuenta solo la IA usada como herramienta.</p>
+<p class="regimen"><b>Y puede haber un salto.</b> Las empresas europeas con IA pasaron de 8% a 20% en dos años y ningún modelo lo anticipó. Las curvas S suponen continuidad: ante otro cambio de régimen, en la ciencia o en las empresas, estas proyecciones quedan cortas.</p>
 <div class="kpis">
 <div class="kpi"><b>2,6%</b><span>trabajos científicos con IA en 2025</span></div>
 <div class="kpi"><b class="acc">3–12%</b><span>rango 80% para 2030 · central ~5%</span></div>
@@ -107,6 +109,7 @@ nav a:hover{background:var(--card)}
 #explorador input[list]{flex:1 1 260px}
 #cDisc{height:300px}
 .dfig{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px 18px;margin:10px 0 4px}
+.dfig .rg80 b{color:var(--acc2)}
 .dfig b{display:block;font-family:"Space Grotesk";font-size:26px;line-height:1.1}.dfig span{font-size:13px;color:var(--soft)}
 .db{display:grid;grid-template-columns:minmax(110px,230px) minmax(0,1fr) 60px;gap:4px 12px;align-items:center;font-size:14px}
 .db .tr{position:relative;height:22px;cursor:pointer}
@@ -144,6 +147,7 @@ details{margin-top:18px}summary{cursor:pointer;font-weight:600;min-height:44px;d
 <details open><summary>Todos los campos de un vistazo (escala logarítmica)</summary>
 <div class="leg" style="margin:6px 0 10px"><span><i style="background:var(--old);height:10px;width:10px;border-radius:50%"></i>2020</span><span><i style="height:10px;width:10px;border-radius:50%"></i>2025</span><span><i style="background:var(--acc);height:10px;width:10px;border-radius:50%"></i>2030</span><span><i style="background:var(--acc);opacity:.25;height:10px"></i>Rango 80%</span></div>
 <div class="axis" id="axC"></div><div class="db" id="dbC"></div>
+<p class="note">La franja rosa es el rango del 80%: es la parte que hay que leer, no el punto. La tabla completa de las 248 disciplinas, con su rango, está en <a href="https://github.com/rainvare/ECA/blob/main/outputs/ia_proyeccion_2030.csv">ia_proyeccion_2030.csv</a>.</p>
 </details>
 </div></section>
 
@@ -510,8 +514,10 @@ const drawDisc=line($("#cDisc"),()=>{const d=DS[dsel],s=d[ddef],p=d.p[ddef];cons
   tip:k=>k<=2025?`<b>${k}</b>: ${f1(s[YR.indexOf(k)])}%`:`<b>2030</b>: ${f1(p[0])}% (rango ${f1(p[1])}–${f1(p[2])}%)`}});
 const showDisc=()=>{const d=DS[dsel],s=d[ddef],p=d.p[ddef],i20=YR.indexOf(2020);
  $("#dNom").textContent=d.n;$("#dCampo").textContent=`${d.c} · ${d.w.toLocaleString("es")} trabajos en 2025`;
- $("#dFig").innerHTML=[[f1(s[i20])+"%","2020"],[f1(s[s.length-1])+"%","2025"],[f1(p[0])+"%","2030 (central)"],[f1(p[1])+"–"+f1(p[2])+"%","rango 80%"]].map(([a,b])=>`<div><b>${a}</b><span>${b}</span></div>`).join("");
- $("#dDef").textContent=DEF[ddef];
+ $("#dFig").innerHTML=[[f1(p[1])+"–"+f1(p[2])+"%","rango 80% en 2030"],[f1(p[0])+"%","escenario central"],[f1(s[s.length-1])+"%","2025"],[f1(s[i20])+"%","2020"]].map(([a,b],i)=>`<div${i===0?' class="rg80"':""}><b>${a}</b><span>${b}</span></div>`).join("");
+ const nIA=Math.round(d.w*s[s.length-1]/100),nv=nIA>=200?"alta":nIA>=50?"media":nIA>=15?"baja":"débil";
+ $("#dDef").innerHTML=`<span class="badge ${nv}">${nv==="débil"?"señal débil":nv}</span>${nIA.toLocaleString("es")} trabajos con IA en 2025. ${nv==="débil"||nv==="baja"?"Con tan pocos casos, la serie es ruidosa: leé la proyección como orden de magnitud. ":""}El rango sale de los errores de todas las disciplinas al proyectar el pasado, por eso es parecido en todas en escala relativa. ${DEF[ddef]}`;
+ 
  const cv=D.conv.filter(x=>x[0]===d.g||x[1]===d.g).slice(0,5);
  $("#dConv").innerHTML=cv.length?`<h3 style="font-size:16px;margin-top:12px">Convergencias que el H-JEPA anticipa hacia 2029</h3><div class="cvs">${cv.map(x=>`<details><summary><span>${esc(D.nombres[x[0]===d.g?x[1]:x[0]])}</span><span class="note">puesto ${x[2]}</span></summary><p>Hoy co-ocurren al ${x[3]}% de lo esperable por azar (${x[3]>x[4]*1.05?"subió":x[3]<x[4]*.95?"bajó":"se mantuvo"} desde ${x[4]}% hace cinco años). ${x[5].length?`Las acercan ${x[6]} disciplinas conectadas con ambas; las más fuertes: <b>${x[5].map(k=>esc(D.nombres[k])).join(", ")}</b>.`:"No hay disciplinas conectadas con ambas: sería un salto lejano."}</p></details>`).join("")}</div><p class="note">Tocá cada par para ver por qué. Pares que hoy co-ocurren menos de lo esperable por azar, ordenados por puntaje del modelo (puesto entre ~26.000 pares); no es una probabilidad.</p>`:"";
  drawDisc()};
