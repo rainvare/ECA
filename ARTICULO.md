@@ -232,8 +232,11 @@ implementaciones posibles por industria, cada una con su evidencia (ver IMPLEMEN
   ciegas en `validacion/`) y con citas cruzadas.
 - **Cambios de régimen.** Ningún modelo anticipó la aceleración posterior a 2020. Si ocurre otro
   salto, las proyecciones lo van a subestimar; si la difusión se frena, la curva S va a sobreestimar.
-- **Identificación de la curva S.** Con la difusión todavía en su fase inicial, el techo de la curva
-  no se puede estimar; por eso se extrapola la pendiente logit y se reporta un rango empírico amplio.
+- **Techo de la curva S.** La escala logit sobre proporciones supone un techo del 100%. En
+  disciplinas donde el techo real es menor (odontología, veterinaria), la logit estándar y una
+  logística con K < 1 son casi indistinguibles mientras la penetración está entre 2% y 10%, y fijar
+  el techo evita estimar K con datos que todavía no lo identifican. Si una disciplina se acerca a su
+  techo real, la proyección la va a sobreestimar.
 - **Muestras sesgadas.** AIDev contiene solo repositorios públicos que ya usan agentes de código, en
   una ventana de 11 meses. Eurostat mide uso declarado por empresas de 10 o más empleados.
 - **Clasificación por palabras clave.** Precisión ~84%; los errores no se distribuyen al azar entre

@@ -313,7 +313,7 @@ docker run -p 8000:8000 eca
 <div class="row">
 <div><label for="sf">Frecuencia</label><select id="sf"><option value="12">Mensual</option><option value="4">Trimestral</option><option value="1">Anual</option></select></div>
 <div><label for="sh">Horizonte</label><select id="sh"><option>6</option><option selected>12</option><option>24</option></select></div>
-<div><label for="si">Sector de referencia (Eurostat)</label><select id="si"><option value="">Ninguno</option></select></div>
+<div><label for="si">Sector de referencia (Eurostat, se toma del diagnóstico)</label><select id="si"><option value="">Ninguno</option></select></div>
 </div>
 <button id="sGo" style="margin-top:14px">Proyectar</button>
 </div>
@@ -375,7 +375,10 @@ p = eca.proyectar(serie, horizonte=12)     # DataFrame con p, p10, p90</pre></di
 .bars{display:grid;gap:8px}
 .bar{display:grid;grid-template-columns:minmax(120px,230px) minmax(0,1fr) 56px;gap:10px;align-items:center;font-size:14px}
 .bar .t{height:16px;border-radius:0 4px 4px 0;background:currentColor;opacity:.45}.bar.hi .t{background:var(--acc);opacity:1}
-.bar .v{text-align:right;font-variant-numeric:tabular-nums}
+.bar .v{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}.bar .v small{opacity:.7}
+.pkt{position:relative;height:16px}.pkt .t{height:16px}.pkt i{position:absolute;top:-3px;bottom:-3px;width:2px;background:currentColor;opacity:.8}
+.bar{grid-template-columns:minmax(120px,230px) minmax(0,1fr) 74px!important}
+@media(max-width:600px){.bar{grid-template-columns:minmax(0,42%) minmax(0,1fr) 70px!important}}
 </style>
 <style>
 #notas{background:var(--card)}
@@ -422,6 +425,7 @@ details.nota p{max-width:80ch}
 <tr><td>GBM con rasgos del H-JEPA</td><td class="n">39%</td><td class="n">44%</td></tr>
 </tbody></table></div>
 <p class="note">La curva S acierta cuando la difusión acelera y falla cuando está quieta. Ningún modelo aprendido le ganó.</p>
+<p><b>Sobre el techo.</b> Trabajar en escala logit sobre la proporción supone un techo de saturación del 100%. En disciplinas como odontología o veterinaria el techo real seguramente es más bajo. Pero mientras la penetración está entre 2% y 10%, una logística con techo K &lt; 100% y la logit estándar dan prácticamente la misma trayectoria a cinco años, y fijar el techo evita estimar K con datos que todavía no lo identifican. Si alguna disciplina se acerca a su techo, la proyección la va a sobreestimar.</p>
 </details>
 <details class="nota"><summary>Qué se cuenta como "IA": tres definiciones</summary>
 <p><b>Cualquier mención</b> (principal): el trabajo tiene IA entre sus hasta 3 temas. <b>Como herramienta</b>: el tema principal es la disciplina y la IA es secundaria. <b>Como objeto</b>: el tema principal es la IA y el trabajo toca la disciplina. Con la definición de herramienta, la IA pasa de 2,4% a 5,5% en 2030; el orden de las disciplinas coincide en un 94% con la medida principal. Las tres se pueden comparar en el explorador.</p>
@@ -549,8 +553,8 @@ const roFo=new ResizeObserver(forest);roFo.observe($("#forest"));
 for(const b of $$("[data-k]"))b.onclick=()=>{ck=+b.dataset.k;press("[data-k]",b);forest()};
 const MET=["Katz","Heurísticas (GBM)","H-JEPA","H-JEPA + heurísticas"];
 const showPk=()=>{const key="P_at_"+pk;const prom=m=>CK.reduce((s,c)=>s+RG.cortes[c].metodos[m][key],0)/CK.length;const base=CK.reduce((s,c)=>s+RG.cortes[c].base_P,0)/CK.length;
- $("#pk").innerHTML=MET.map(m=>{const v=prom(m);return `<div class="bar${m==="H-JEPA + heurísticas"?" hi":""}"><span>${m}</span><div class="t" style="width:${v/.3*100}%"></div><span class="v">${Math.round(v*100)}%</span></div>`}).join("");
- $("#pkNota").textContent=`De las ${pk} convergencias mejor puntuadas, qué parte ocurrió de verdad en los 5 años siguientes (promedio de los ${CK.length} cortes). Al azar sería ${(base*100).toFixed(1).replace(".",",")}%.`};
+ $("#pk").innerHTML=MET.map(m=>{const v=prom(m);return `<div class="bar${m==="H-JEPA + heurísticas"?" hi":""}"><span>${m}</span><div class="pkt"><div class="t" style="width:${v/.3*100}%"></div><i style="left:${base/.3*100}%"></i></div><span class="v">${Math.round(v*100)}% <small>×${Math.round(v/base)}</small></span></div>`}).join("")+`<div class="bar"><span class="note">Azar</span><div class="pkt"><i style="left:${base/.3*100}%"></i></div><span class="v note">${(base*100).toFixed(0)}%</span></div>`;
+ $("#pkNota").innerHTML=`De las ${pk} convergencias mejor puntuadas, qué parte ocurrió de verdad en los 5 años siguientes (promedio de los ${CK.length} cortes). Solo ~${(base*100).toFixed(0)}% de los pares sin conexión converge: elegir al azar acertaría ${(base*100).toFixed(1).replace(".",",")}% (línea vertical). <b>×N</b> = cuántas veces mejor que el azar.`};
 for(const b of $$("[data-p]"))b.onclick=()=>{pk=+b.dataset.p;press("[data-p]",b);showPk()};showPk();
 const AB=RG.ablaciones;
 $("#abl").innerHTML=Object.entries(AB).map(([k,v])=>`<div class="bar${k==="H-JEPA completo"?" hi":""}"><span>${esc(k)}</span><div class="t" style="width:${Math.max(0,(v.AUC_modelo-.5)/.5*100)}%"></div><span class="v">${v.AUC_modelo.toFixed(3).replace(".",",")}</span></div>`).join("")+`<p class="note">AUC del modelo solo, sin heurísticas (0,5 = azar). ${D.ablNota}</p>`;
@@ -675,7 +679,10 @@ function diag(){
  ULT=`## Diagnóstico de IA · ${ind}\n\n${R.join(" ")}\n\n**Dónde hay espacio**\n${esp.map(e=>`- ${e.implementacion} (${e.etapa}): ${e.evidencia}`).join("\n")}\n\n**Qué tan sólida es la evidencia**\n${ev.map(e=>"- "+tx(e)).join("\n")}\n\n**Preguntas para el equipo**\n${P.map(q=>"- "+q).join("\n")}\n\nFuente: ECA, github.com/rainvare/ECA`;
  $("#gCopy").onclick=async()=>{const b=$("#gCopy");try{await navigator.clipboard.writeText(ULT);b.textContent="Copiado"}catch(e){b.textContent="No se pudo copiar"}setTimeout(()=>b.textContent="Copiar informe",1800)};
 }
-$("#gGo").onclick=diag;for(const id of["#gInd","#gPais"])$(id).onchange=diag;diag();
+const heredar=()=>{if($("#si").dataset.manual)return;const i=$("#gInd").value;$("#si").value=D.pendientes[i]!=null?i:"";sim()};
+$("#si").addEventListener("change",()=>{$("#si").dataset.manual=1});
+$("#gGo").addEventListener("click",heredar);$("#gInd").addEventListener("change",heredar);
+$("#gGo").onclick=diag;for(const id of["#gInd","#gPais"])$(id).onchange=diag;diag();heredar();
 for(const b of $$("[data-c]"))b.onclick=async()=>{try{await navigator.clipboard.writeText($("#"+b.dataset.c).textContent);b.textContent="Copiado"}catch(e){b.textContent="Seleccioná y copiá"}setTimeout(()=>b.textContent="Copiar",1800)};
 }
 </script>
