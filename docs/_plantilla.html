@@ -7,26 +7,28 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#dff1f7,#06222e);--ink:light-dark(#06222e,#dff1f7);--soft:light-dark(#3d5a66,#9fc2cf);--card:light-dark(#ffffff,#0b2f3d);--line:light-dark(#b9d6e0,#1d4a5b);--acc:#ff2e7e;--acc2:light-dark(#d6005e,#ff6fa6);--ok:light-dark(#0a7a55,#4fd1a5)}
+:root{color-scheme:light dark;--bg:light-dark(#dff1f7,#06222e);--ink:light-dark(#06222e,#dff1f7);--soft:light-dark(#3d5a66,#9fc2cf);--card:light-dark(#ffffff,#0b2f3d);--line:light-dark(#b9d6e0,#1d4a5b);--acc:#ff2e7e;--acc2:light-dark(#d6005e,#ff6fa6);--old:light-dark(#8fb3c0,#5f8796)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:64px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;font-weight:700;line-height:1.08;margin:0 0 .4em}
-h2{font-size:clamp(26px,3.4vw,40px)}h3{font-size:19px}
-p{margin:.3em 0 .9em;max-width:70ch}
-a{color:var(--acc2)}
+h2{font-size:clamp(26px,3.4vw,40px)}h3{font-size:19px;margin-top:6px}
+p{margin:.3em 0 .9em;max-width:72ch}a{color:var(--acc2)}
 .band{padding-block:clamp(28px,4vw,60px);padding-inline:max(5vw,16px)}
 .wrap{max-width:1240px;margin:0 auto}
-.lead{color:var(--soft);font-size:17px}
-.scroll{overflow-x:auto}
-.note{font-size:13px;color:var(--soft)}
+.lead{color:var(--soft);font-size:17px}.note{font-size:13px;color:var(--soft)}
+.scroll,pre{overflow-x:auto}
 .grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:clamp(18px,3vw,40px);align-items:start}
 table{border-collapse:collapse;width:100%;font-size:14px}th,td{padding:7px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{font-weight:600;color:var(--soft)}td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
-button,select,input{font:inherit;font-size:16px;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;min-height:44px;padding:8px 12px}
+button,select,input,textarea{font:inherit;font-size:16px;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;min-height:44px;padding:8px 12px}
 button{cursor:pointer}button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 :focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-.tip{position:fixed;pointer-events:none;background:var(--ink);color:var(--bg);font-size:13px;padding:6px 9px;border-radius:6px;opacity:0;transition:opacity .1s;z-index:9;max-width:260px}
+.seg{display:inline-flex;flex-wrap:wrap;gap:6px}
+.leg{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--soft);margin-top:6px}
+.leg i{display:inline-block;width:18px;height:3px;vertical-align:middle;margin-right:6px;background:var(--ink)}
+.chart{width:100%;display:block}
+.tip{position:fixed;pointer-events:none;background:var(--ink);color:var(--bg);font-size:13px;padding:6px 9px;border-radius:6px;opacity:0;transition:opacity .1s;z-index:9;max-width:280px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--soft)}.stack td:empty{display:none}}
 </style>
@@ -36,131 +38,188 @@ button{cursor:pointer}button[aria-pressed=true]{background:var(--ink);color:var(
 
 <style>
 nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
-nav .in{display:flex;gap:4px;align-items:center;max-width:1240px;margin:0 auto;padding:6px max(5vw,16px);white-space:nowrap}
+nav .in{display:flex;gap:2px;align-items:center;max-width:1240px;margin:0 auto;padding:6px max(5vw,16px);white-space:nowrap}
 nav b{font-family:"Space Grotesk";font-size:18px;margin-right:12px;flex:none}
-nav a{color:var(--ink);text-decoration:none;padding:10px 10px;border-radius:6px;font-size:14px;flex:none}
+nav a{color:var(--ink);text-decoration:none;padding:10px 9px;border-radius:6px;font-size:14px;flex:none}
 nav a:hover{background:var(--card)}
 @media(max-width:900px){nav{position:static}}
 </style>
 <nav><div class="in scroll"><b>ECA</b>
-<a href="#pronostico">Pronóstico</a><a href="#campos">Por campo</a><a href="#disciplinas">Disciplinas</a><a href="#convergencias">Convergencias</a><a href="#empresas">Empresas</a><a href="#github">GitHub</a><a href="#implementaciones">Implementaciones</a><a href="#evidencia">Evidencia</a><a href="#usar">Usar en tu organización</a>
+<a href="#idea">Idea</a><a href="#historia">Historia</a><a href="#explorador">Explorador</a><a href="#arquitectura">Arquitectura</a><a href="#convergencias">Convergencias</a><a href="#empresas">Empresas</a><a href="#github">GitHub</a><a href="#implementaciones">Implementaciones</a><a href="#evidencia">Evidencia</a><a href="#organizacion">Tu organización</a>
 </div></nav>
 
 <style>
-.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(20px,4vw,56px);align-items:center}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.45fr);gap:clamp(20px,4vw,56px);align-items:center}
 @media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}}
-.hero h1{font-size:clamp(34px,5vw,52px)}
-.kpis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 24px;margin-top:22px}
-.kpi b{display:block;font-family:"Space Grotesk";font-size:clamp(30px,4vw,44px);line-height:1}
-.kpi b.acc{color:var(--acc2)}
-.kpi span{font-size:14px;color:var(--soft)}
-#chartGlobal{width:100%;height:clamp(260px,38vw,420px);display:block}
-.leg{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--soft);margin-top:6px}
-.leg i{display:inline-block;width:18px;height:3px;vertical-align:middle;margin-right:6px;background:var(--ink)}
+.hero h1{font-size:clamp(32px,4.6vw,50px)}
+.kicker{font-size:14px;color:var(--soft);margin-bottom:10px}
+.kpis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 24px;margin-top:20px}
+.kpi b{display:block;font-family:"Space Grotesk";font-size:clamp(28px,3.6vw,40px);line-height:1}
+.kpi b.acc{color:var(--acc2)}.kpi span{font-size:14px;color:var(--soft)}
+#cGlobal{height:clamp(260px,36vw,400px)}
+.idea{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px;margin-top:clamp(24px,4vw,44px);border-top:1px solid var(--line);padding-top:22px}
+.idea b{font-family:"Space Grotesk";font-size:17px;display:block}.idea p{font-size:15px;color:var(--soft);margin:4px 0 0}
 </style>
-<section class="band" id="pronostico"><div class="wrap hero">
+<section class="band" id="idea"><div class="wrap">
+<div class="hero">
 <div>
-<h1>La IA en la ciencia se duplica hacia 2030</h1>
-<p class="lead">La parte de la investigación científica que tiene a la IA como tema central pasaría del 2,6% en 2025 a cerca del 5% en 2030. La proyección se validó proyectando el pasado: de 2020 a 2025 erró un 27% (mediana).</p>
+<div class="kicker">ECA · En Cinco Años · Inteligencia tecnológica y prospectiva estratégica</div>
+<h1>La IA en la ciencia pasaría de 2,6% a entre 3% y 12% en 2030</h1>
+<p class="lead">El escenario central es <b>cerca del 5%</b>: la duplicación es lo más probable, pero el rango es amplio y así hay que leerlo. La proyección se validó contra el pasado (de 2020 a 2025 erró un 27%, mediana) y se sostiene si se cuenta solo la IA usada como herramienta dentro de cada disciplina.</p>
 <div class="kpis">
-<div class="kpi"><b>2,6%</b><span>trabajos científicos con IA en 2025 (OpenAlex)</span></div>
-<div class="kpi"><b class="acc">~5%</b><span>proyección 2030 · rango 80%: 3,1–11,9%</span></div>
-<div class="kpi"><b>8% → 20%</b><span>empresas de la UE que usan IA, 2023 → 2025 (Eurostat)</span></div>
-<div class="kpi"><b>1 de 5</b><span>proyectos con agentes de código pone IA en el producto (GitHub)</span></div>
+<div class="kpi"><b>2,6%</b><span>trabajos científicos con IA en 2025</span></div>
+<div class="kpi"><b class="acc">3–12%</b><span>rango 80% para 2030 · central ~5%</span></div>
+<div class="kpi"><b>8% → 20%</b><span>empresas de la UE con IA, 2023 → 2025</span></div>
+<div class="kpi"><b>ρ = 0,22</b><span>la ciencia de un sector no anticipa la adopción de sus empresas</span></div>
 </div>
 </div>
 <figure style="margin:0">
-<svg id="chartGlobal" role="img" aria-label="Porcentaje de trabajos científicos con IA, 1995 a 2025, y proyección a 2030"></svg>
-<div class="leg"><span><i></i>Observado (OpenAlex)</span><span><i style="background:var(--acc)"></i>Proyección curva S</span><span><i style="background:var(--acc);opacity:.25;height:10px"></i>Rango 80% (errores de backtest)</span></div>
+<svg id="cGlobal" class="chart" role="img" aria-label="Porcentaje de trabajos científicos con IA, 1995 a 2025, y proyección a 2030 con rango"></svg>
+<div class="leg"><span><i></i>Observado (OpenAlex)</span><span><i style="background:var(--acc)"></i>Escenario central</span><span><i style="background:var(--acc);opacity:.25;height:10px"></i>Rango 80% (errores de backtest)</span></div>
 </figure>
+</div>
+<div class="idea">
+<div><b>La idea</b><p>La imprenta empezó reproduciendo textos y terminó imprimiendo objetos en 3D. ECA busca esas convergencias antes de que sean evidentes: qué disciplinas se van a encontrar con la IA.</p></div>
+<div><b>El método</b><p>Modelos no generativos validados contra el pasado: curvas S por disciplina y un H-JEPA que predice cómo evoluciona el grafo de la ciencia.</p></div>
+<div><b>Las fuentes</b><p>Ciencia (OpenAlex, 1995–2025), desarrollo de software (7,7 millones de PRs en GitHub) y empresas (Eurostat, 2021–2025).</p></div>
+<div><b>La herramienta</b><p>Una librería y un servidor MCP para que una organización proyecte su propia adopción con el mismo método.</p></div>
+</div>
 </div></section>
 
 <style>
-#campos{background:var(--card)}
-.db{display:grid;grid-template-columns:minmax(120px,240px) minmax(0,1fr) 64px;gap:4px 12px;align-items:center;font-size:14px}
-.db .tr{position:relative;height:22px}
+#historia{background:var(--ink);color:var(--bg)}
+#historia .lead,#historia .note{color:color-mix(in srgb,var(--bg) 72%,var(--ink))}
+#flujo{height:clamp(300px,34vw,380px)}
+#flujo .nodo{cursor:pointer}#flujo .nodo:hover rect,#flujo .nodo:focus rect{stroke:var(--acc);stroke-width:3}
+.det{min-height:84px;border-left:3px solid var(--acc);padding:8px 16px;margin-top:10px}
+</style>
+<section class="band" id="historia"><div class="wrap">
+<h2>El cuello de botella no es producir conocimiento, es transferirlo</h2>
+<p class="lead">Lo que pasa en la ciencia no anticipa lo que adoptan las empresas de ese sector. Lo que se construye en GitHub se parece algo más a lo que usan las empresas, pero tampoco alcanza para predecirlo. Tocá cada parte para ver la evidencia.</p>
+<svg id="flujo" class="chart" role="img" aria-label="Diagrama: ciencia, desarrollo de software y empresas, con la fuerza de cada vínculo medido"></svg>
+<div class="det" id="flujoDet" aria-live="polite"></div>
+</div></section>
+
+<style>
+#explorador .top{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:12px 0}
+#explorador input[list]{flex:1 1 260px}
+#cDisc{height:300px}
+.dfig{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px 18px;margin:10px 0 4px}
+.dfig b{display:block;font-family:"Space Grotesk";font-size:26px;line-height:1.1}.dfig span{font-size:13px;color:var(--soft)}
+.db{display:grid;grid-template-columns:minmax(110px,230px) minmax(0,1fr) 60px;gap:4px 12px;align-items:center;font-size:14px}
+.db .tr{position:relative;height:22px;cursor:pointer}
 .db .tr::before{content:"";position:absolute;left:0;right:0;top:50%;border-top:1px dashed var(--line)}
 .db .rg{position:absolute;top:6px;height:10px;background:var(--acc);opacity:.18;border-radius:5px}
 .db .ln{position:absolute;top:10px;height:2px;background:var(--soft)}
-.db .dt{position:absolute;top:4px;width:14px;height:14px;margin-left:-7px;border-radius:50%;border:2px solid var(--card)}
+.db .dt{position:absolute;top:4px;width:14px;height:14px;margin-left:-7px;border-radius:50%;border:2px solid var(--bg)}
 .db .v{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
-.axis{display:grid;grid-template-columns:minmax(120px,240px) minmax(0,1fr) 64px;gap:12px;font-size:12px;color:var(--soft)}
+.axis{display:grid;grid-template-columns:minmax(110px,230px) minmax(0,1fr) 60px;gap:12px;font-size:12px;color:var(--soft)}
 .axis div{position:relative;height:18px}.axis span{position:absolute;transform:translateX(-50%)}
+@media(max-width:600px){.db,.axis{grid-template-columns:minmax(0,42%) minmax(0,1fr) 44px!important;font-size:13px}#flujo{height:430px!important}}
+details{margin-top:18px}summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
 </style>
-<section class="band" id="campos"><div class="wrap">
-<h2>La frontera de la IA está en las disciplinas humanas e institucionales</h2>
-<p class="lead">Penetración de la IA por campo científico, ponderada por volumen. Computación ya está madura. El mayor salto relativo hacia 2030 está en ciencias sociales, economía, gestión, odontología y veterinaria.</p>
-<div class="leg" style="margin-bottom:12px"><span><i style="background:#8fb3c0;height:10px;width:10px;border-radius:50%"></i>2020</span><span><i style="height:10px;width:10px;border-radius:50%"></i>2025</span><span><i style="background:var(--acc);height:10px;width:10px;border-radius:50%"></i>Proyección 2030</span><span><i style="background:var(--acc);opacity:.25;height:10px"></i>Rango 80%</span></div>
-<div class="axis" id="axCampos"></div>
-<div class="db" id="dbCampos"></div>
-<p class="note">Escala logarítmica. Fuente: OpenAlex Topics, 252 subcampos; proyección por curva S en cada subcampo.</p>
+<section class="band" id="explorador"><div class="wrap">
+<h2>Explorá cada disciplina</h2>
+<p class="lead">Elegí una de las 245 disciplinas con al menos 1.000 trabajos por año. De los 252 subcampos de OpenAlex quedan afuera la IA misma y los que no llegan a ese volumen. También podés cambiar qué se cuenta como "IA".</p>
+<div class="top">
+<input id="qd" list="ld" placeholder="Disciplina (en inglés, p. ej. Law, Radiology, Education)" aria-label="Elegir disciplina"><datalist id="ld"></datalist>
+<div class="seg" role="group" aria-label="Definición de IA">
+<button id="d_o" aria-pressed="true" data-d="o">Cualquier mención</button><button id="d_h" aria-pressed="false" data-d="h">Como herramienta</button><button id="d_b" aria-pressed="false" data-d="b">Como objeto</button>
+</div></div>
+<div class="grid2">
+<div>
+<svg id="cDisc" class="chart" role="img" aria-label="Serie de la disciplina elegida y su proyección"></svg>
+<div class="leg"><span><i></i>Observado</span><span><i style="background:var(--acc)"></i>Proyección 2030</span><span><i style="background:var(--acc);opacity:.25;height:10px"></i>Rango 80%</span></div>
+</div>
+<div>
+<h3 id="dNom"></h3><div class="note" id="dCampo"></div>
+<div class="dfig" id="dFig"></div>
+<p class="note" id="dDef"></p>
+<div id="dConv"></div>
+</div>
+</div>
+<details open><summary>Todos los campos de un vistazo (escala logarítmica)</summary>
+<div class="leg" style="margin:6px 0 10px"><span><i style="background:var(--old);height:10px;width:10px;border-radius:50%"></i>2020</span><span><i style="height:10px;width:10px;border-radius:50%"></i>2025</span><span><i style="background:var(--acc);height:10px;width:10px;border-radius:50%"></i>2030</span><span><i style="background:var(--acc);opacity:.25;height:10px"></i>Rango 80%</span></div>
+<div class="axis" id="axC"></div><div class="db" id="dbC"></div>
+</details>
 </div></section>
 
 <style>
-.ctl{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0}
-.ctl input{flex:1 1 220px}
-.mult{font-weight:600;color:var(--acc2)}
+#arquitectura{background:var(--card)}
+#arq{height:clamp(320px,40vw,440px)}
+#arq .b{cursor:pointer}
+#arq .b rect{fill:var(--bg);stroke:var(--line);stroke-width:1.5;transition:fill .15s}
+#arq .b.on rect{fill:var(--ink);stroke:var(--ink)}#arq .b.on text{fill:var(--bg)}
+#arq .b text{fill:var(--ink);font-size:13px}
+.pasos{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:10px}
+.paso{border-left:3px solid var(--acc);padding:6px 14px;min-height:96px;margin-top:10px}
+.paso b{font-family:"Space Grotesk";font-size:18px}
 </style>
-<section class="band" id="disciplinas"><div class="wrap">
-<h2>Las 248 disciplinas, una por una</h2>
-<p class="lead">Buscá una disciplina u ordená por la proyección, el aumento o el multiplicador. Los rangos salen de los errores observados al proyectar el pasado.</p>
-<div class="ctl"><input id="q" type="search" placeholder="Buscar disciplina o campo (en inglés, p. ej. Law, Radiology)" aria-label="Buscar disciplina">
-<select id="ord" aria-label="Ordenar"><option value="5">Mayor proyección 2030</option><option value="d">Mayor aumento 2025→2030</option><option value="m">Mayor multiplicador</option><option value="2">Más trabajos</option></select></div>
-<div class="scroll"><table class="stack" id="tSub"><thead><tr><th>Disciplina</th><th>Campo</th><th class="n">2020</th><th class="n">2025</th><th class="n">2030</th><th class="n">Rango 80%</th><th class="n">×</th></tr></thead><tbody></tbody></table></div>
-<button id="mas" style="margin-top:12px">Ver todas</button>
+<section class="band" id="arquitectura"><div class="wrap">
+<h2>Arquitectura: un H-JEPA sobre el grafo de la ciencia</h2>
+<p class="lead">No genera textos ni grafos. Predice la <b>representación latente</b> que va a tener cada disciplina dentro de 1, 3 o 5 años, en dos niveles: disciplinas y grupos de disciplinas. Después lee de ahí qué pares se van a acercar. Recorré los pasos.</p>
+<svg id="arq" class="chart" role="img" aria-label="Diagrama de la arquitectura H-JEPA"></svg>
+<div class="pasos"><button id="pPrev">Anterior</button><button id="pNext">Siguiente</button><span class="note" id="pNum"></span></div>
+<div class="paso" id="pTxt" aria-live="polite"></div>
 </div></section>
 
 <style>
 #convergencias{background:var(--ink);color:var(--bg)}
-#convergencias .lead,#convergencias .note,#convergencias th{color:color-mix(in srgb,var(--bg) 70%,var(--ink))}
-#convergencias td,#convergencias th{border-color:color-mix(in srgb,var(--bg) 25%,var(--ink))}
+#convergencias .lead,#convergencias .note,#convergencias th{color:color-mix(in srgb,var(--bg) 72%,var(--ink))}
+#convergencias td,#convergencias th{border-color:color-mix(in srgb,var(--bg) 22%,var(--ink))}
+#convergencias button,#convergencias select{background:color-mix(in srgb,var(--bg) 10%,var(--ink));color:var(--bg);border-color:color-mix(in srgb,var(--bg) 30%,var(--ink))}
+#convergencias button[aria-pressed=true]{background:var(--bg);color:var(--ink)}
+#forest{height:260px}
 .bars{display:grid;gap:8px}
-.bar{display:grid;grid-template-columns:minmax(110px,190px) minmax(0,1fr) 52px;gap:10px;align-items:center;font-size:14px}
-.bar .t{height:18px;border-radius:0 4px 4px 0;background:currentColor;opacity:.5}
-.bar.hi .t{background:var(--acc);opacity:1}
+.bar{display:grid;grid-template-columns:minmax(120px,230px) minmax(0,1fr) 56px;gap:10px;align-items:center;font-size:14px}
+.bar .t{height:16px;border-radius:0 4px 4px 0;background:currentColor;opacity:.45}.bar.hi .t{background:var(--acc);opacity:1}
 .bar .v{text-align:right;font-variant-numeric:tabular-nums}
 </style>
 <section class="band" id="convergencias"><div class="wrap">
-<h2>Qué disciplinas van a converger: el H-JEPA</h2>
-<p class="lead">El H-JEPA es un modelo no generativo con dos niveles, disciplinas y grupos de disciplinas. Aprende cómo evoluciona el grafo de co-ocurrencias de OpenAlex. Se entrenó con datos hasta 2017 y se evaluó con las convergencias de 2018 a 2022, que nunca vio.</p>
+<h2 id="convTit">¿El H-JEPA anticipa convergencias?</h2>
+<p class="lead">Se entrenó con datos hasta un año de corte y se evaluó con las convergencias de los 5 años siguientes, que el modelo nunca vio. Se repitió con 4 cortes y 3 semillas. Los intervalos del 95% salen de un bootstrap pareado sobre los mismos pares.</p>
 <div class="grid2">
 <div>
-<h3>Qué tan bien anticipa (AUC a 5 años, 3 semillas)</h3>
-<div class="bars" id="bHj"></div>
-<p class="note">0,5 = azar. Combinado con heurísticas de grafos es el mejor en todos los horizontes, por poco pero de forma estable. Solo, supera al JEPA plano y a Katz.</p>
+<h3>Ventaja en AUC por corte temporal</h3>
+<div class="seg" role="group" aria-label="Comparación"><button aria-pressed="true" data-k="0">H-JEPA + heurísticas vs. heurísticas</button><button aria-pressed="false" data-k="1">H-JEPA vs. Katz</button></div>
+<svg id="forest" class="chart" role="img" aria-label="Diferencia de AUC con intervalo del 95% por corte temporal"></svg>
+<p class="note" id="forestNota"></p>
 </div>
 <div>
-<h3>Disciplinas más cerca de converger con la IA hacia 2029</h3>
-<div class="scroll"><table id="tConv"><thead><tr><th>Disciplina</th><th class="n">Puesto global</th><th class="n">Puntaje</th></tr></thead><tbody></tbody></table></div>
-<p class="note">Pares que hoy co-ocurren menos de lo esperable por azar. El puntaje sirve para ordenar, no es una probabilidad calibrada.</p>
+<h3>Precisión en las primeras K predicciones</h3>
+<div class="seg" role="group" aria-label="K"><button aria-pressed="false" data-p="10">K = 10</button><button aria-pressed="true" data-p="50">K = 50</button><button aria-pressed="false" data-p="100">K = 100</button></div>
+<div class="bars" id="pk" style="margin-top:12px"></div>
+<p class="note" id="pkNota"></p>
+<h3 style="margin-top:22px">Qué aporta cada componente (corte 2017)</h3>
+<div class="bars" id="abl"></div>
 </div>
 </div>
 </div></section>
 
 <style>
-#chartEu{width:100%;height:220px;display:block}
 .pais{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:6px 16px;font-size:13px}
-.pais div{display:grid;grid-template-columns:28px minmax(0,1fr) 40px;gap:6px;align-items:center}
+.pais button{display:grid;grid-template-columns:28px minmax(0,1fr) 40px;gap:6px;align-items:center;min-height:30px;padding:2px 4px;border:0;background:none;text-align:left;font-size:13px;color:var(--ink)}
+.pais button[aria-pressed=true]{background:var(--card);outline:2px solid var(--acc)}
 .pais .t{height:10px;background:var(--ink);border-radius:0 3px 3px 0}
 .callout{border-left:4px solid var(--acc);padding:10px 16px;background:var(--card);margin:18px 0;border-radius:0 8px 8px 0}
 </style>
 <section class="band" id="empresas"><div class="wrap">
 <h2>Las empresas europeas pasaron de 8% a 20% en dos años</h2>
-<p class="lead">Porcentaje de empresas con 10 o más empleados que usan al menos una tecnología de IA (Eurostat). El salto de 2023 a 2025 no lo anticipó ningún modelo: fue un cambio de régimen.</p>
+<p class="lead">Porcentaje de empresas con 10 o más empleados que usan al menos una tecnología de IA (Eurostat). El salto de 2023 a 2025 fue un cambio de régimen que ningún modelo anticipó. Elegí un país para ver sus sectores.</p>
 <div class="grid2">
 <div>
-<h3>Por sector, UE27: 2021 → 2025</h3>
-<div class="axis" id="axEu" style="grid-template-columns:minmax(120px,220px) minmax(0,1fr) 48px"></div>
-<div class="db" id="dbEu" style="grid-template-columns:minmax(120px,220px) minmax(0,1fr) 48px"></div>
-<div class="leg"><span><i style="background:#8fb3c0;height:10px;width:10px;border-radius:50%"></i>2021</span><span><i style="height:10px;width:10px;border-radius:50%"></i>2025</span></div>
+<h3 id="euTit">Por sector</h3>
+<div class="axis" id="axEu" style="grid-template-columns:minmax(110px,220px) minmax(0,1fr) 46px"></div>
+<div class="db" id="dbEu" style="grid-template-columns:minmax(110px,220px) minmax(0,1fr) 46px"></div>
+<div class="leg"><span><i style="background:var(--old);height:10px;width:10px;border-radius:50%"></i>Primer año disponible (desde 2021)</span><span><i style="height:10px;width:10px;border-radius:50%"></i>2025</span></div>
 </div>
 <div>
-<h3>Por país, 2025</h3>
+<h3>Total por país, 2025</h3>
 <div class="pais" id="pais"></div>
-</div>
-</div>
-<div class="callout"><b>Prueba negativa.</b> La IA en la investigación de cada sector <b>no anticipa</b> su adopción empresarial. La correlación es débil, no significativa, y se debilita cuanto más atrás se mira.
+<div class="callout"><b>Prueba negativa.</b> La IA en la investigación de un sector <b>no anticipa</b> su adopción empresarial. La correlación es débil, no significativa y se debilita cuanto más atrás se mira.
 <div class="scroll" style="margin-top:8px"><table id="tNeg"><thead><tr><th>Investigación en</th><th class="n">ρ con uso 2025</th><th class="n">p</th></tr></thead><tbody></tbody></table></div></div>
+</div>
+</div>
 </div></section>
 
 <style>
@@ -168,16 +227,17 @@ nav a:hover{background:var(--card)}
 .hm{border-collapse:separate;border-spacing:3px;font-size:13px}
 .hm td,.hm th{border:0;padding:6px 6px;text-align:center}
 .hm th{font-weight:500;font-size:12px;vertical-align:bottom}
-.hm td.l{text-align:left;white-space:nowrap}
+.hm td.l{text-align:left;white-space:nowrap}.hm td.l small{color:var(--soft)}
 .hm td.c{border-radius:4px;font-variant-numeric:tabular-nums}
 .hm td.s{outline:2px solid var(--acc);font-weight:700}
-.twin{display:grid;grid-template-columns:minmax(120px,200px) minmax(0,1fr) 44px;gap:4px 10px;align-items:center;font-size:14px}
+.hm tr.low td.c{opacity:.4}
+.twin{display:grid;grid-template-columns:minmax(110px,200px) minmax(0,1fr) 44px;gap:4px 10px;align-items:center;font-size:14px}
 .twin .t{height:9px;border-radius:0 3px 3px 0}
-#chartCo{width:100%;height:200px;display:block}
+#cCo{height:210px}
 </style>
 <section class="band" id="github"><div class="wrap">
 <h2>Qué IA se construye en cada industria</h2>
-<p class="lead">Analicé 7,7 millones de PRs hechos por agentes de código en 957 mil repositorios (AIDev, may-2025 a mar-2026). Cada repositorio se clasificó por industria con palabras clave (~84% de precisión) y se leyeron las librerías de IA que declara.</p>
+<p class="lead">7,7 millones de PRs hechos por agentes de código en 957 mil repositorios públicos (AIDev, may-2025 a mar-2026). Es una muestra de quienes ya adoptaron agentes, no de todo el software. Cada repositorio se clasificó por industria con palabras clave (~84% de precisión).</p>
 <div class="grid2">
 <div>
 <h3>Proyectos que ponen IA en el producto</h3>
@@ -185,19 +245,20 @@ nav a:hover{background:var(--card)}
 <div class="leg"><span><i style="height:9px"></i>Por librerías declaradas</span><span><i style="background:var(--acc);height:9px"></i>Por títulos de PR</span></div>
 </div>
 <div>
-<h3>La proporción no crece</h3>
-<svg id="chartCo" role="img" aria-label="Proporción de proyectos con librerías de IA según el mes de adopción de agentes"></svg>
+<h3>En 11 meses, la proporción no cambió</h3>
+<svg id="cCo" class="chart" role="img" aria-label="Proporción de proyectos con librerías de IA por cohorte mensual"></svg>
 <div class="leg"><span><i></i>Alguna librería de IA</span><span><i style="background:var(--acc)"></i>APIs de modelos de lenguaje</span></div>
-<p class="note">Agrupando los proyectos por el mes de su primer PR con agentes, se mantiene en 20–22%. En el backtest, suponer que nada cambia le gana a la tendencia en 5 de 6 familias. Crece el volumen de proyectos, no la proporción con IA.</p>
+<p class="note">Suponer que nada cambia le ganó a la tendencia en 5 de 6 familias. Once meses pueden ser un ciclo corto y no un techo: hace falta una serie más larga.</p>
 </div>
 </div>
-<h3 style="margin-top:28px">Cruces industria × tipo de aplicación</h3>
-<p class="note">Qué parte de los repos con IA de cada industria construye cada tipo de aplicación. Con borde: cruce distintivo (lift ≥ 1,5). Legal e inmobiliario tienen muy pocos repos con IA (menos de 15): sus porcentajes son poco estables.</p>
+<h3 style="margin-top:26px">Cruces industria × tipo de IA</h3>
+<div class="seg" role="group" aria-label="Medición"><button aria-pressed="true" data-m="t">Tipos de aplicación (títulos)</button><button aria-pressed="false" data-m="l">Familias de librerías</button></div>
+<p class="note">% de los repos con IA de cada industria, con <b>suavizado bayesiano</b>: cada industria suma 20 repos ficticios con la tasa global, así los grupos chicos se acercan al promedio. Atenuadas: industrias con menos de 15 repos con IA. Con borde: cruce distintivo (lift suavizado ≥ 1,4).</p>
 <div class="scroll"><table class="hm" id="hm"></table></div>
 </div></section>
 
 <style>
-.chips{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+.flt{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0}
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:16px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px}
 .card h3{font-size:18px;margin:6px 0 8px}
@@ -207,174 +268,263 @@ nav a:hover{background:var(--card)}
 </style>
 <section class="band" id="implementaciones"><div class="wrap">
 <h2>Implementaciones posibles, con su evidencia</h2>
-<p class="lead">Se cruzan tres fuentes: lo que ya se construye en GitHub, la IA en la investigación de cada disciplina y el uso en las empresas. <b>Maduras</b>: se pueden implementar hoy. <b>Oportunidades</b>: hay demanda creciente y poca oferta. <b>Tempranas</b>: poca evidencia todavía.</p>
-<div class="chips" id="chips"></div>
+<p class="lead"><b>Maduras</b>: se pueden implementar hoy. <b>Oportunidades</b>: hay demanda creciente y poca oferta en código abierto. <b>Tempranas</b>: poca evidencia todavía. Son hipótesis con evidencia, no predicciones validadas.</p>
+<div class="flt"><div class="seg" id="chips" role="group" aria-label="Etapa"></div><select id="fInd" aria-label="Industria"><option value="">Todas las industrias</option></select></div>
 <div class="cards" id="cards"></div>
-<p class="note">Las oportunidades son hipótesis con evidencia, no predicciones validadas.</p>
 </div></section>
 
 <style>
 #evidencia{background:var(--ink);color:var(--bg)}
-#evidencia .lead,#evidencia .note{color:color-mix(in srgb,var(--bg) 70%,var(--ink))}
-.ev{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
-.ev div{border-top:3px solid var(--bg);padding-top:10px}
-.ev div.no{border-top-color:var(--acc)}
-.ev b{font-family:"Space Grotesk";font-size:18px;display:block;margin-bottom:4px}
-.ev p{font-size:15px;margin:0}
+#evidencia .lead,#evidencia .note{color:color-mix(in srgb,var(--bg) 72%,var(--ink))}
+.ev{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:18px}
+.ev div{border-top:3px solid var(--bg);padding-top:10px}.ev div.no{border-top-color:var(--acc)}.ev div.lim{border-top-style:dashed;border-top-color:color-mix(in srgb,var(--bg) 60%,var(--ink))}
+.ev b{font-family:"Space Grotesk";font-size:18px;display:block;margin-bottom:4px}.ev p{font-size:15px;margin:0}
 </style>
 <section class="band" id="evidencia"><div class="wrap">
-<h2>Qué funcionó y qué no</h2>
-<p class="lead">Cada resultado se validó proyectando el pasado con datos que el modelo no había visto. Las pruebas negativas también cuentan como evidencia.</p>
-<div class="ev">
-<div><b>Funcionó: curva S por disciplina</b><p>Es el mejor proyector de la IA en la investigación. Error relativo mediano del 27% de 2020 a 2025, contra 47% de suponer que nada cambia.</p></div>
-<div><b>Funcionó, por poco: H-JEPA + heurísticas</b><p>Es el mejor para anticipar convergencias entre disciplinas (AUC 0,876 a 3 años y 0,865 a 5 años), con una ventaja chica pero estable.</p></div>
-<div><b>Funcionó: mapa de cruces en GitHub</b><p>Dos mediciones independientes, títulos y librerías, ordenan las industrias casi igual (ρ = 0,78).</p></div>
-<div class="no"><b>No funcionó: investigación → empresas</b><p>La IA en la investigación de un sector no anticipa su adopción empresarial (ρ ≤ 0,22, no significativa).</p></div>
-<div class="no"><b>No funcionó: tendencias en GitHub</b><p>En 11 meses, la composición por industria y la tasa de IA fueron estables. Suponer que nada cambia le ganó a la tendencia.</p></div>
-<div class="no"><b>No se anticipó: el salto posterior a 2020</b><p>Ningún modelo aprendido anticipó la aceleración de los modelos de lenguaje. Si hay otro cambio de régimen, las proyecciones lo van a subestimar.</p></div>
-</div>
+<h2>Qué funcionó, qué no y qué no sabemos</h2>
+<p class="lead">Cada resultado se validó proyectando el pasado con datos que el modelo no había visto. Las pruebas negativas y las limitaciones tienen el mismo peso que los hallazgos. Línea continua: funcionó. Rosa: no funcionó. Punteada: limitación abierta.</p>
+<div class="ev" id="evList"></div>
 </div></section>
 
 <style>
-pre{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;font-size:13px;line-height:1.5;margin:0;overflow-x:auto}
-.code{position:relative;margin:10px 0 20px}
-.code button{position:absolute;top:8px;right:8px;min-height:36px;padding:4px 10px;font-size:13px}
+#organizacion .sim{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:clamp(18px,3vw,40px)}
+@media(max-width:860px){#organizacion .sim{grid-template-columns:minmax(0,1fr)}}
+#organizacion textarea{width:100%;min-height:150px;font-family:ui-monospace,monospace;font-size:14px}
+#organizacion label{display:block;font-size:14px;color:var(--soft);margin:10px 0 4px}
+#organizacion .row{display:flex;gap:10px;flex-wrap:wrap}
+#cSim{height:280px}
+.res{font-size:15px;margin-top:8px}
+pre{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;font-size:13px;line-height:1.5;margin:0}
+.code{position:relative;margin:10px 0 20px}.code pre{padding-top:48px}.code button{position:absolute;top:8px;right:8px;min-height:36px;padding:4px 10px;font-size:13px}
 footer{font-size:13px;color:var(--soft)}
 </style>
-<section class="band" id="usar"><div class="wrap">
+<section class="band" id="organizacion"><div class="wrap">
 <h2>Proyectá la IA en tu organización</h2>
-<p class="lead">La librería <code>eca</code> aplica el mismo método a tus propios datos. Proyecta tu adopción con backtest, te compara con tu sector, encuentra implementaciones y clasifica tus proyectos. Puede usar la API de IA de tu organización (cualquier endpoint compatible con OpenAI, también Ollama local) y funciona como servidor MCP para tu asistente.</p>
-<div class="grid2">
+<p class="lead">Este simulador usa el mismo método que la librería <code>eca</code>. Prueba persistencia, curva S y curva S amortiguada sobre tu propia serie, elige la que mejor habría acertado en el pasado y da un rango con los errores observados. Todo se calcula en tu navegador; ningún dato sale de esta página.</p>
+<div class="sim">
 <div>
-<h3>Instalar y proyectar</h3>
+<label for="sv">% de equipos, procesos o personas que usan IA (uno por período, del más viejo al más nuevo)</label>
+<textarea id="sv">4 5 5 7 8 9 11 12 14 15 18 19 21 23 24 27 28 30</textarea>
+<p class="note">Ejemplo ilustrativo: 18 meses de una organización ficticia.</p>
+<div class="row">
+<div><label for="sf">Frecuencia</label><select id="sf"><option value="12">Mensual</option><option value="4">Trimestral</option><option value="1">Anual</option></select></div>
+<div><label for="sh">Horizonte</label><select id="sh"><option>6</option><option selected>12</option><option>24</option></select></div>
+<div><label for="si">Sector de referencia (Eurostat)</label><select id="si"><option value="">Ninguno</option></select></div>
+</div>
+<button id="sGo" style="margin-top:14px">Proyectar</button>
+</div>
+<div>
+<svg id="cSim" class="chart" role="img" aria-label="Serie de la organización y su proyección"></svg>
+<div class="leg"><span><i></i>Tu serie</span><span><i style="background:var(--acc)"></i>Proyección</span><span><i style="background:var(--acc);opacity:.25;height:10px"></i>Rango 80%</span></div>
+<div class="res" id="sRes" aria-live="polite"></div>
+</div>
+</div>
+<div class="grid2" style="margin-top:30px">
+<div>
+<h3>Con tus datos, en Python</h3>
 <div class="code"><button data-c="c1">Copiar</button><pre id="c1">pip install "eca[mcp] @ git+https://github.com/rainvare/ECA.git"
 
 import pandas as pd, eca
 s = pd.read_csv("adopcion.csv", parse_dates=["mes"]).set_index("mes")["pct"]
 p = eca.proyectar(s, horizonte=12, frecuencia="M")
-print(p.metodo, p.tabla)          # método elegido por backtest y rango 80%
-eca.oportunidades("Estudio contable de 40 personas", top=3)
-eca.posicionar(30, industria="Marketing y ventas")</pre></div>
-<h3>Con la API de IA de tu organización</h3>
-<div class="code"><button data-c="c2">Copiar</button><pre id="c2">export ECA_LLM_BASE_URL="http://localhost:11434/v1"
-export ECA_LLM_MODEL="llama3.1"
-export ECA_EMBED_MODEL="nomic-embed-text"
-eca clasificar procesos.txt --api</pre></div>
+print(p.metodo, p.tabla)
+eca.oportunidades("Estudio contable de 40 personas", top=3)</pre></div>
 </div>
 <div>
-<h3>Como servidor MCP</h3>
-<div class="code"><button data-c="c3">Copiar</button><pre id="c3">{"mcpServers": {"eca": {"command": "eca", "args": ["mcp"]}}}</pre></div>
-<div class="scroll"><table class="stack"><thead><tr><th>Herramienta</th><th>Qué hace</th></tr></thead><tbody>
-<tr><td><code>eca_proyectar_adopcion</code></td><td>Proyecta tu serie con backtest y rango del 80%</td></tr>
-<tr><td><code>eca_benchmark_industria</code></td><td>Investigación, empresas por país y GitHub de tu industria</td></tr>
-<tr><td><code>eca_oportunidades</code></td><td>Implementaciones posibles ordenadas por similitud con tu organización</td></tr>
-<tr><td><code>eca_clasificar_textos</code></td><td>Clasifica proyectos o procesos (palabras clave o tu API)</td></tr>
-<tr><td><code>eca_posicionar_organizacion</code></td><td>Te compara con tu sector en Eurostat</td></tr>
-</tbody></table></div>
+<h3>Con el asistente de IA de tu organización (MCP)</h3>
+<div class="code"><button data-c="c2">Copiar</button><pre id="c2">{"mcpServers": {"eca": {"command": "eca", "args": ["mcp"],
+  "env": {"ECA_LLM_BASE_URL": "http://localhost:11434/v1",
+          "ECA_LLM_MODEL": "llama3.1"}}}}</pre></div>
+<p class="note">Herramientas: proyectar adopción, benchmark de industria, oportunidades, clasificar textos y posicionarse frente al sector. La API de IA es opcional: funciona con cualquier endpoint compatible con OpenAI, incluido Ollama local.</p>
 </div>
 </div>
-<footer>
-<p style="margin-top:28px">Código y datos: <a href="https://github.com/rainvare/ECA">github.com/rainvare/ECA</a>. Fuentes: OpenAlex (CC0), Eurostat <code>isoc_eb_ain2</code>, AIDev v5 (CC-BY-4.0, Li, Zhang y Hassan), GitHub Innovation Graph (CC0). Datos hasta 2025 (investigación y empresas) y marzo de 2026 (GitHub).</p>
-</footer>
+<footer><p style="margin-top:24px">Código, datos, artículo y cuaderno reproducible: <a href="https://github.com/rainvare/ECA">github.com/rainvare/ECA</a> (Apache 2.0). Fuentes: OpenAlex (CC0), Eurostat <code>isoc_eb_ain2</code>, AIDev v5 (CC-BY-4.0, Li, Zhang y Hassan), GitHub Innovation Graph (CC0). Datos hasta 2025 (ciencia y empresas) y marzo de 2026 (GitHub).</p></footer>
 </div></section>
 
 <div class="tip" id="tip"></div>
 <script>const D=__DATOS__;</script>
 <script>
 {
-const $=s=>document.querySelector(s);
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const f1=v=>v==null?"–":(v>=10?v.toFixed(0):v>=1?v.toFixed(1):v.toFixed(2)).replace(".",",");
+const f1=v=>v==null||isNaN(v)?"–":v===0?"0":(v>=10?v.toFixed(0):v>=1?v.toFixed(1):v>=.1?v.toFixed(2):v.toFixed(3)).replace(".",",");
+const fx=(v,d=3)=>(v>=0?"+":"−")+Math.abs(v).toFixed(d).replace(".",",");
 const tip=$("#tip");
-const showTip=(e,h)=>{tip.innerHTML=h;tip.style.opacity=1;const x=Math.min(e.clientX+14,innerWidth-tip.offsetWidth-8);tip.style.left=x+"px";tip.style.top=(e.clientY+14)+"px"};
+const showTip=(e,h)=>{tip.innerHTML=h;tip.style.opacity=1;tip.style.left=Math.min(e.clientX+14,innerWidth-tip.offsetWidth-8)+"px";tip.style.top=(e.clientY+14)+"px"};
 const hideTip=()=>tip.style.opacity=0;
-const css=n=>getComputedStyle(document.body).getPropertyValue(n).trim();
+const press=(sel,el)=>{for(const b of $$(sel))b.setAttribute("aria-pressed",b===el)};
 
-/* gráfico de línea genérico en SVG */
-function line(svg,series,o){
+/* gráfico de línea con banda y cruz */
+function line(svg,get){
  const draw=()=>{
-  const W=svg.clientWidth,H=svg.clientHeight,m={l:44,r:16,t:14,b:28};
-  const xs=series.flatMap(s=>s.pts.map(p=>p[0])),x0=Math.min(...xs),x1=Math.max(...xs);
-  const y1=o.ymax,X=v=>m.l+(v-x0)/(x1-x0)*(W-m.l-m.r),Y=v=>H-m.b-(v/y1)*(H-m.t-m.b);
+  const o=get();const W=svg.clientWidth,H=svg.clientHeight,m={l:46,r:18,t:14,b:28};
+  if(!W)return;
+  const xs=o.series.flatMap(s=>s.pts.map(p=>p[0])),x0=Math.min(...xs),x1=Math.max(...xs);
+  const X=v=>m.l+(v-x0)/((x1-x0)||1)*(W-m.l-m.r),Y=v=>H-m.b-(v/o.ymax)*(H-m.t-m.b);
   let g="";
-  for(const t of o.yt){g+=`<line x1="${m.l}" x2="${W-m.r}" y1="${Y(t)}" y2="${Y(t)}" stroke="var(--line)"/><text x="${m.l-8}" y="${Y(t)+4}" text-anchor="end" font-size="12" fill="var(--soft)">${o.yf(t)}</text>`}
-  for(const t of o.xt){g+=`<text x="${X(t)}" y="${H-8}" text-anchor="middle" font-size="12" fill="var(--soft)">${o.xf(t)}</text>`}
-  if(o.band){const b=o.band;g+=`<path d="M${X(b[0][0])},${Y(b[0][1])} L${X(b[1][0])},${Y(b[1][1])} L${X(b[1][0])},${Y(b[1][2])} Z" fill="var(--acc)" opacity=".18"/>`}
-  for(const s of series){g+=`<path d="${s.pts.map((p,i)=>(i?"L":"M")+X(p[0])+","+Y(p[1])).join("")}" fill="none" stroke="${s.c}" stroke-width="2.2" ${s.dash?'stroke-dasharray="6 5"':""}/>`;
+  for(const t of o.yt)g+=`<line x1="${m.l}" x2="${W-m.r}" y1="${Y(t)}" y2="${Y(t)}" stroke="var(--line)"/><text x="${m.l-8}" y="${Y(t)+4}" text-anchor="end" font-size="12" fill="var(--soft)">${o.yf(t)}</text>`;
+  let lx=-1e9;for(const t of o.xt){if(X(t)-lx<42)continue;lx=X(t);g+=`<text x="${X(t)}" y="${H-8}" text-anchor="middle" font-size="12" fill="var(--soft)">${o.xf(t)}</text>`}
+  if(o.band&&o.band.length)g+=`<path d="M${o.band.map(b=>X(b[0])+","+Y(b[1])).join("L")}L${o.band.slice().reverse().map(b=>X(b[0])+","+Y(b[2])).join("L")}Z" fill="var(--acc)" opacity=".18"/>`;
+  for(const s of o.series){if(!s.pts.length)continue;g+=`<path d="${s.pts.map((p,i)=>(i?"L":"M")+X(p[0])+","+Y(p[1])).join("")}" fill="none" stroke="${s.c}" stroke-width="2.2" ${s.dash?'stroke-dasharray="6 5"':""}/>`;
    if(s.end){const p=s.pts[s.pts.length-1];g+=`<circle cx="${X(p[0])}" cy="${Y(p[1])}" r="5" fill="${s.c}" stroke="var(--bg)" stroke-width="2"/>`}}
-  g+=`<line id="${svg.id}X" y1="${m.t}" y2="${H-m.b}" stroke="var(--soft)" stroke-width="1" opacity="0"/><rect x="${m.l}" y="0" width="${W-m.l-m.r}" height="${H}" fill="transparent" class="hit"/>`;
+  g+=`<line class="cx" y1="${m.t}" y2="${H-m.b}" stroke="var(--soft)" opacity="0"/><rect class="hit" x="${m.l}" y="0" width="${Math.max(0,W-m.l-m.r)}" height="${H}" fill="transparent"/>`;
   svg.innerHTML=g;
-  const hit=svg.querySelector(".hit"),cx=svg.querySelector("#"+svg.id+"X");
-  hit.onmousemove=e=>{const r=svg.getBoundingClientRect(),v=x0+(e.clientX-r.left-m.l)/(W-m.l-m.r)*(x1-x0);
-   const k=o.snap(v);cx.setAttribute("x1",X(k));cx.setAttribute("x2",X(k));cx.setAttribute("opacity",1);showTip(e,o.tip(k))};
+  const hit=svg.querySelector(".hit"),cx=svg.querySelector(".cx");
+  hit.onmousemove=e=>{const r=svg.getBoundingClientRect(),v=x0+(e.clientX-r.left-m.l)/(W-m.l-m.r)*(x1-x0),k=o.snap(v);
+   cx.setAttribute("x1",X(k));cx.setAttribute("x2",X(k));cx.setAttribute("opacity",1);showTip(e,o.tip(k))};
   hit.onmouseleave=()=>{cx.setAttribute("opacity",0);hideTip()};
  };
- const ro=new ResizeObserver(draw);ro.observe(svg);
+ const ro=new ResizeObserver(draw);ro.observe(svg);return draw;
 }
+const ticks=max=>{const st=[.1,.2,.5,1,2,5,10,20,25,50].find(s=>max/s<=5)||100;const r=[];for(let t=0;t<=max+1e-9;t+=st)r.push(+t.toFixed(2));return r};
 
 /* 1. global */
-const gs=Object.entries(D.global.serie).map(([k,v])=>[+k,v]);
-const last=gs[gs.length-1];
-line($("#chartGlobal"),[{pts:gs,c:"var(--ink)"},{pts:[last,[2030,D.global.p2030]],c:"var(--acc)",dash:1,end:1}],
- {ymax:12,yt:[0,3,6,9,12],yf:t=>t+"%",xt:[1995,2000,2005,2010,2015,2020,2025,2030],xf:t=>t,
-  band:[[2025,last[1],last[1]],[2030,D.global.p10,D.global.p90]],
-  snap:v=>Math.max(1995,Math.min(2030,Math.round(v))),
-  tip:k=>k<=2025?`<b>${k}</b>: ${f1(D.global.serie[k])}% de los trabajos`:`<b>2030</b> (proyección): ~${f1(D.global.p2030)}%<br>rango 80%: ${f1(D.global.p10)}–${f1(D.global.p90)}%`});
+const gs=Object.entries(D.global.serie).map(([k,v])=>[+k,v]),gl=gs[gs.length-1];
+line($("#cGlobal"),()=>({series:[{pts:gs,c:"var(--ink)"},{pts:[gl,[2030,D.global.p2030]],c:"var(--acc)",dash:1,end:1}],
+ ymax:13,yt:[0,3,6,9,12],yf:t=>t+"%",xt:[1995,2000,2005,2010,2015,2020,2025,2030],xf:t=>t,band:[[2025,gl[1],gl[1]],[2030,D.global.p10,D.global.p90]],
+ snap:v=>Math.max(1995,Math.min(2030,Math.round(v))),
+ tip:k=>k<=2025?`<b>${k}</b>: ${f1(D.global.serie[k])}% de los trabajos`:k===2030?`<b>2030</b>: escenario central ~${f1(D.global.p2030)}%<br>rango 80%: ${f1(D.global.p10)}–${f1(D.global.p90)}%`:`<b>${k}</b>: proyección`}));
 
-/* 2. campos: dumbbell en escala log */
+/* 2. historia */
+const FL=D.flujo;
+const flujo=()=>{const svg=$("#flujo"),W=svg.clientWidth,H=svg.clientHeight;if(!W)return;
+ const narrow=W<600,bw=narrow?Math.min(170,W*.46):Math.min(230,W*.24),bh=74;
+ const pos=narrow?{c:[8,12],g:[W-bw-8,(H-bh)/2],e:[8,H-bh-12]}:{c:[W*.03,H*.12],g:[W*.5-bw/2,H*.58],e:[W*.97-bw,H*.12]};
+ const ctr=k=>[pos[k][0]+bw/2,pos[k][1]+bh/2];
+ const arr=(a,b,txt,id)=>{const[x1,y1]=ctr(a),[x2,y2]=ctr(b),mx=(x1+x2)/2,my=(y1+y2)/2,w=Math.min(170,txt.length*7.2+20);
+  return `<g class="nodo" tabindex="0" data-k="${id}"><line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="currentColor" stroke-width="2" stroke-dasharray="7 6" opacity=".8"/><rect x="${mx-w/2}" y="${my-14}" width="${w}" height="28" rx="14" fill="var(--ink)" stroke="var(--acc)"/><text x="${mx}" y="${my+5}" text-anchor="middle" font-size="12.5" fill="currentColor">${txt}</text></g>`};
+ const node=(k,t,s)=>`<g class="nodo" tabindex="0" data-k="${k}"><rect x="${pos[k][0]}" y="${pos[k][1]}" width="${bw}" height="${bh}" rx="12" fill="color-mix(in srgb,var(--bg) 12%,var(--ink))" stroke="currentColor" stroke-width="1.5"/><text x="${pos[k][0]+14}" y="${pos[k][1]+30}" font-family="Space Grotesk" font-size="18" fill="currentColor">${t}</text><text x="${pos[k][0]+14}" y="${pos[k][1]+52}" font-size="12" fill="currentColor" opacity=".75">${s}</text></g>`;
+ svg.innerHTML=arr("c","e","ρ 0,22 · no anticipa","ce")+arr("g","e","ρ 0,45 · p ≈ 0,09","ge")+arr("c","g","otra lógica","cg")
+  +node("c","Ciencia","OpenAlex 1995–2025")+node("g","Desarrollo","GitHub · 7,7 M PRs")+node("e","Empresas","Eurostat 2021–2025");
+ for(const n of svg.querySelectorAll(".nodo")){const f=()=>{$("#flujoDet").innerHTML=FL[n.dataset.k]};n.onclick=f;n.onkeydown=e=>{if(e.key==="Enter")f()};n.onmouseenter=f}};
+$("#flujoDet").innerHTML=FL.ce;
+const roF=new ResizeObserver(flujo);roF.observe($("#flujo"));
+
+/* 3. explorador */
+const DS=D.disc,YR=D.anios;let dsel=Math.max(0,DS.findIndex(d=>d.n==="Education")),ddef="o";
+$("#ld").innerHTML=DS.map(d=>`<option value="${esc(d.n)}">`).join("");
+const DEF={o:"Cualquier mención: el trabajo tiene IA entre sus hasta 3 temas. Es la medida principal del proyecto.",h:"Como herramienta: el tema principal del trabajo es esta disciplina y la IA aparece como tema secundario. Descarta los trabajos cuyo centro es la IA.",b:"Como objeto: el tema principal es la IA y el trabajo toca esta disciplina. Se expresa relativo al volumen de la disciplina."};
+const drawDisc=line($("#cDisc"),()=>{const d=DS[dsel],s=d[ddef],p=d.p[ddef];const pts=YR.map((y,i)=>[y,s[i]]);const mx=Math.max(...s,p[2]);
+ return {series:[{pts,c:"var(--ink)"},{pts:[pts[pts.length-1],[2030,p[0]]],c:"var(--acc)",dash:1,end:1}],ymax:mx*1.08||1,yt:ticks(mx*1.05),yf:t=>f1(t)+"%",
+  xt:[1995,2000,2005,2010,2015,2020,2025,2030],xf:t=>t,band:[[2025,s[s.length-1],s[s.length-1]],[2030,p[1],p[2]]],snap:v=>Math.max(1995,Math.min(2030,Math.round(v))),
+  tip:k=>k<=2025?`<b>${k}</b>: ${f1(s[YR.indexOf(k)])}%`:`<b>2030</b>: ${f1(p[0])}% (rango ${f1(p[1])}–${f1(p[2])}%)`}});
+const showDisc=()=>{const d=DS[dsel],s=d[ddef],p=d.p[ddef],i20=YR.indexOf(2020);
+ $("#dNom").textContent=d.n;$("#dCampo").textContent=`${d.c} · ${d.w.toLocaleString("es")} trabajos en 2025`;
+ $("#dFig").innerHTML=[[f1(s[i20])+"%","2020"],[f1(s[s.length-1])+"%","2025"],[f1(p[0])+"%","2030 (central)"],[f1(p[1])+"–"+f1(p[2])+"%","rango 80%"]].map(([a,b])=>`<div><b>${a}</b><span>${b}</span></div>`).join("");
+ $("#dDef").textContent=DEF[ddef];
+ const cv=D.conv.filter(x=>x[0]===dsel||x[1]===dsel).slice(0,6);
+ $("#dConv").innerHTML=cv.length?`<h3 style="font-size:16px;margin-top:12px">Convergencias que el H-JEPA anticipa hacia 2029</h3><table><tbody>${cv.map(x=>`<tr><td>${esc(DS[x[0]===dsel?x[1]:x[0]].n)}</td><td class="n">puesto ${x[3]}</td></tr>`).join("")}</tbody></table><p class="note">Pares que hoy co-ocurren menos de lo esperable por azar, ordenados por puntaje; no es una probabilidad.</p>`:"";
+ drawDisc()};
+$("#qd").onchange=()=>{const i=DS.findIndex(d=>d.n.toLowerCase()===$("#qd").value.trim().toLowerCase());if(i>=0){dsel=i;showDisc()}};
+for(const b of $$("[data-d]"))b.onclick=()=>{ddef=b.dataset.d;press("[data-d]",b);showDisc()};
+showDisc();
 const LX=v=>(Math.log10(Math.max(v,.05))-Math.log10(.05))/(Math.log10(100)-Math.log10(.05))*100;
-const axis=(el,ticks,fn)=>{el.innerHTML=`<i></i><div>${ticks.map(t=>`<span style="left:${fn(t)}%">${String(t).replace(".",",")}%</span>`).join("")}</div><i></i>`};
-axis($("#axCampos"),[.1,.3,1,3,10,30],LX);
-$("#dbCampos").innerHTML=D.campos.map(c=>{const[n,a,b,p,lo,hi]=c;return `<span>${esc(n)}</span><div class="tr" data-t="${esc(n)}: ${f1(a)}% (2020) → ${f1(b)}% (2025) → ${f1(p)}% (2030, rango ${f1(lo)}–${f1(hi)}%)">
-<div class="rg" style="left:${LX(lo)}%;width:${LX(hi)-LX(lo)}%"></div><div class="ln" style="left:${LX(Math.min(a,b))}%;width:${Math.abs(LX(b)-LX(a))}%"></div><div class="ln" style="left:${LX(b)}%;width:${LX(p)-LX(b)}%;background:var(--acc)"></div>
-<div class="dt" style="left:${LX(a)}%;background:#8fb3c0"></div><div class="dt" style="left:${LX(b)}%;background:var(--ink)"></div><div class="dt" style="left:${LX(p)}%;background:var(--acc)"></div></div><span class="v">${f1(p)}%</span>`}).join("");
-for(const el of document.querySelectorAll(".tr[data-t]")){el.onmousemove=e=>showTip(e,esc(el.dataset.t));el.onmouseleave=hideTip}
+const axis=(el,t,fn)=>{el.innerHTML=`<i></i><div>${t.map(x=>`<span style="left:${fn(x)}%">${String(x).replace(".",",")}%</span>`).join("")}</div><i></i>`};
+axis($("#axC"),innerWidth<600?[.1,1,10]:[.1,.3,1,3,10,30],LX);
+$("#dbC").innerHTML=D.campos.map(([n,a,b,p,lo,hi])=>`<span>${esc(n)}</span><div class="tr" data-t="${esc(n)}: ${f1(a)}% (2020) → ${f1(b)}% (2025) → ${f1(p)}% (2030, rango ${f1(lo)}–${f1(hi)}%)"><div class="rg" style="left:${LX(lo)}%;width:${LX(hi)-LX(lo)}%"></div><div class="ln" style="left:${LX(Math.min(a,b))}%;width:${Math.abs(LX(b)-LX(a))}%"></div><div class="ln" style="left:${LX(b)}%;width:${LX(p)-LX(b)}%;background:var(--acc)"></div><div class="dt" style="left:${LX(a)}%;background:var(--old)"></div><div class="dt" style="left:${LX(b)}%;background:var(--ink)"></div><div class="dt" style="left:${LX(p)}%;background:var(--acc)"></div></div><span class="v">${f1(p)}%</span>`).join("");
+for(const el of $$(".tr[data-t]")){el.onmousemove=e=>showTip(e,esc(el.dataset.t));el.onmouseleave=hideTip}
 
-/* 3. tabla de disciplinas */
-let todas=false;
-const tSub=()=>{const q=$("#q").value.trim().toLowerCase(),o=$("#ord").value;
- let r=D.sub.filter(x=>!q||x[0].toLowerCase().includes(q)||x[1].toLowerCase().includes(q));
- const key=x=>o==="d"?x[5]-x[4]:o==="m"?x[5]/Math.max(x[4],.01):x[+o];
- r=r.sort((a,b)=>key(b)-key(a));
- const v=todas||q?r:r.slice(0,25);
- $("#tSub tbody").innerHTML=v.map(x=>`<tr><td>${esc(x[0])}</td><td>${esc(x[1])}</td><td class="n">${f1(x[3])}%</td><td class="n">${f1(x[4])}%</td><td class="n"><b>${f1(x[5])}%</b></td><td class="n">${f1(x[6])}–${f1(x[7])}%</td><td class="n mult">×${(x[5]/Math.max(x[4],.01)).toFixed(1).replace(".",",")}</td></tr>`).join("");
- $("#mas").hidden=todas||!!q||r.length<=25;};
-$("#q").oninput=tSub;$("#ord").onchange=tSub;$("#mas").onclick=()=>{todas=true;tSub()};tSub();
+/* 4. arquitectura */
+const AR=D.arq;let paso=0;
+const arq=()=>{const svg=$("#arq"),W=svg.clientWidth,H=svg.clientHeight;if(!W)return;
+ const cols=W<640?2:4,rows=Math.ceil(AR.length/cols),gw=(W-16)/cols,gh=(H-10)/rows,bw=gw-26,bh=Math.min(66,gh-28);
+ let g=`<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="var(--soft)"/></marker></defs>`;
+ const P=i=>{const r=Math.floor(i/cols),c=r%2?cols-1-i%cols:i%cols;return[8+c*gw+13,5+r*gh+(gh-bh)/2]};
+ AR.forEach((a,i)=>{if(i<AR.length-1){const[x1,y1]=P(i),[x2,y2]=P(i+1);
+   g+=y1===y2?`<line x1="${x1<x2?x1+bw:x1}" y1="${y1+bh/2}" x2="${x1<x2?x2-3:x2+bw+3}" y2="${y2+bh/2}" stroke="var(--soft)" stroke-width="1.5" marker-end="url(#ah)"/>`:`<line x1="${x1+bw/2}" y1="${y1+bh}" x2="${x2+bw/2}" y2="${y2-3}" stroke="var(--soft)" stroke-width="1.5" marker-end="url(#ah)"/>`}});
+ AR.forEach((a,i)=>{const[x,y]=P(i);const max=Math.floor((bw-36)/7.2),l=[""];for(const w of a.c.split(" ")){if((l[l.length-1]+" "+w).trim().length>max&&l.length<2)l.push(w);else l[l.length-1]=(l[l.length-1]+" "+w).trim()}
+  g+=`<g class="b${i===paso?" on":""}" data-i="${i}" tabindex="0" role="button" aria-label="Paso ${i+1}: ${esc(a.c)}"><rect x="${x}" y="${y}" width="${bw}" height="${bh}" rx="10"/><text x="${x+12}" y="${y+24}" font-weight="700">${i+1}</text>${l.map((t,j)=>`<text x="${x+30}" y="${y+24+j*18}">${esc(t)}</text>`).join("")}</g>`});
+ svg.innerHTML=g;for(const b of svg.querySelectorAll(".b")){const f=()=>{paso=+b.dataset.i;showPaso()};b.onclick=f;b.onkeydown=e=>{if(e.key==="Enter")f()}}};
+const showPaso=()=>{$("#pTxt").innerHTML=`<b>${paso+1}. ${esc(AR[paso].t)}</b><p>${AR[paso].d}</p>`;$("#pNum").textContent=`Paso ${paso+1} de ${AR.length}`;arq()};
+$("#pPrev").onclick=()=>{paso=(paso+AR.length-1)%AR.length;showPaso()};$("#pNext").onclick=()=>{paso=(paso+1)%AR.length;showPaso()};
+const roA=new ResizeObserver(arq);roA.observe($("#arq"));showPaso();
 
-/* 4. H-JEPA */
-const hm=D.hjepa["Δ=5"],met=[["Katz","Katz (heurística)"],["Heurísticas (GBM)","Heurísticas (GBM)"],["JEPA plano","JEPA plano"],["H-JEPA","H-JEPA"],["H-JEPA + heurísticas","H-JEPA + heurísticas"]];
-$("#bHj").innerHTML=met.filter(([k])=>hm[k]).map(([k,l])=>{const v=hm[k].AUC;return `<div class="bar${k==="H-JEPA + heurísticas"?" hi":""}"><span>${l}</span><div class="t" style="width:${(v-.5)/.5*100}%"></div><span class="v">${v.toFixed(3).replace(".",",")}</span></div>`}).join("");
-$("#tConv tbody").innerHTML=D.conv_ia.map(x=>`<tr><td>${esc(x[0])}</td><td class="n">${x[1]}</td><td class="n">${x[2].toFixed(2).replace(".",",")}</td></tr>`).join("");
+/* 5. convergencias y rigor */
+const RG=D.rigor,CK=Object.keys(RG.cortes),CMP=["H-JEPA + heurísticas − Heurísticas (GBM)","H-JEPA − Katz"];let ck=0,pk=50;
+$("#convTit").textContent=D.convTitulo;
+const forest=()=>{const svg=$("#forest"),W=svg.clientWidth,H=svg.clientHeight;if(!W)return;const m={l:100,r:16,t:10,b:30};
+ const rows=CK.map(c=>RG.cortes[c].bootstrap[CMP[ck]]);const lo=Math.min(-.01,...rows.map(r=>r.ic95[0])),hi=Math.max(.01,...rows.map(r=>r.ic95[1]));
+ const X=v=>m.l+(v-lo)/(hi-lo)*(W-m.l-m.r),rh=(H-m.t-m.b)/rows.length;let g=`<line x1="${X(0)}" x2="${X(0)}" y1="${m.t}" y2="${H-m.b}" stroke="currentColor" opacity=".6"/>`;
+ const st=(hi-lo)>.08?.02:.01;for(let t=Math.ceil(lo/st)*st;t<=hi+1e-9;t+=st)g+=`<text x="${X(t)}" y="${H-8}" text-anchor="middle" font-size="12" fill="currentColor" opacity=".7">${fx(t,2)}</text>`;
+ rows.forEach((r,i)=>{const y=m.t+rh*i+rh/2,sig=r.ic95[0]>0;g+=`<text x="6" y="${y+4}" font-size="13" fill="currentColor">${esc(CK[i])}</text><line x1="${X(r.ic95[0])}" x2="${X(r.ic95[1])}" y1="${y}" y2="${y}" stroke="${sig?"var(--acc)":"currentColor"}" stroke-width="3"/><circle cx="${X(r.diff)}" cy="${y}" r="6" fill="${sig?"var(--acc)":"currentColor"}"/><rect x="0" y="${y-rh/2}" width="${W}" height="${rh}" fill="transparent" data-t="${esc(CK[i])}: diferencia ${fx(r.diff)} de AUC · IC95 [${fx(r.ic95[0])}, ${fx(r.ic95[1])}]"/>`});
+ svg.innerHTML=g;for(const r of svg.querySelectorAll("rect[data-t]")){r.onmousemove=e=>showTip(e,r.dataset.t);r.onmouseleave=hideTip}
+ const n=rows.filter(r=>r.ic95[0]>0).length;$("#forestNota").textContent=`En ${n} de ${rows.length} cortes el intervalo del 95% queda por encima de 0 (en rosa). Punto: diferencia observada; línea: intervalo del 95%.`};
+const roFo=new ResizeObserver(forest);roFo.observe($("#forest"));
+for(const b of $$("[data-k]"))b.onclick=()=>{ck=+b.dataset.k;press("[data-k]",b);forest()};
+const MET=["Katz","Heurísticas (GBM)","H-JEPA","H-JEPA + heurísticas"];
+const showPk=()=>{const key="P_at_"+pk;const prom=m=>CK.reduce((s,c)=>s+RG.cortes[c].metodos[m][key],0)/CK.length;const base=CK.reduce((s,c)=>s+RG.cortes[c].base_P,0)/CK.length;
+ $("#pk").innerHTML=MET.map(m=>{const v=prom(m);return `<div class="bar${m==="H-JEPA + heurísticas"?" hi":""}"><span>${m}</span><div class="t" style="width:${v/.3*100}%"></div><span class="v">${Math.round(v*100)}%</span></div>`}).join("");
+ $("#pkNota").textContent=`De las ${pk} convergencias mejor puntuadas, qué parte ocurrió de verdad en los 5 años siguientes (promedio de los ${CK.length} cortes). Al azar sería ${(base*100).toFixed(1).replace(".",",")}%.`};
+for(const b of $$("[data-p]"))b.onclick=()=>{pk=+b.dataset.p;press("[data-p]",b);showPk()};showPk();
+const AB=RG.ablaciones;
+$("#abl").innerHTML=Object.entries(AB).map(([k,v])=>`<div class="bar${k==="H-JEPA completo"?" hi":""}"><span>${esc(k)}</span><div class="t" style="width:${Math.max(0,(v.AUC_modelo-.5)/.5*100)}%"></div><span class="v">${v.AUC_modelo.toFixed(3).replace(".",",")}</span></div>`).join("")+`<p class="note">AUC del modelo solo, sin heurísticas (0,5 = azar). ${D.ablNota}</p>`;
 
-/* 5. empresas */
-const LE=v=>v/70*100;
-axis($("#axEu"),[0,20,40,60],LE);
-$("#dbEu").innerHTML=D.eu_sect.map(([n,a,b])=>`<span>${esc(n)}</span><div class="tr" data-t="${esc(n)}: ${f1(a)}% (2021) → ${f1(b)}% (2025)"><div class="ln" style="left:${LE(a)}%;width:${LE(b)-LE(a)}%;background:var(--ink)"></div><div class="dt" style="left:${LE(a)}%;background:#8fb3c0"></div><div class="dt" style="left:${LE(b)}%;background:var(--ink)"></div></div><span class="v">${f1(b)}%</span>`).join("");
-for(const el of document.querySelectorAll("#dbEu .tr")){el.onmousemove=e=>showTip(e,esc(el.dataset.t));el.onmouseleave=hideTip}
-const PN={DK:"Dinamarca",FI:"Finlandia",SE:"Suecia",BE:"Bélgica",LU:"Luxemburgo",NL:"Países Bajos",MT:"Malta",IE:"Irlanda",AT:"Austria",DE:"Alemania",SI:"Eslovenia",NO:"Noruega",FR:"Francia",CZ:"Chequia",ES:"España",EE:"Estonia",LT:"Lituania",HR:"Croacia",PT:"Portugal",SK:"Eslovaquia",IT:"Italia",CY:"Chipre",LV:"Letonia",EL:"Grecia",HU:"Hungría",BG:"Bulgaria",PL:"Polonia",RO:"Rumania",TR:"Turquía",RS:"Serbia",MK:"Macedonia del Norte",BA:"Bosnia",ME:"Montenegro",AL:"Albania",IS:"Islandia",CH:"Suiza",UK:"Reino Unido"};
-$("#pais").innerHTML=D.eu_paises.map(([c,v])=>`<div title="${esc(PN[c]||c)}: ${f1(v)}%"><span>${esc(c)}</span><div class="t" style="width:${v/45*100}%"></div><span>${f1(v)}%</span></div>`).join("");
+/* 6. empresas */
+const EU=D.eu,PN=D.paises;let pais="EU27_2020";
+const LE=v=>v/75*100;axis($("#axEu"),innerWidth<600?[0,25,50]:[0,25,50,75],LE);
+const showEu=()=>{const v=EU.v[pais]||{};$("#euTit").textContent=`Por sector · ${PN[pais]||pais}`;
+ const rows=EU.sect.map(([c,n])=>[n,v[c]]).filter(r=>r[1]&&r[1][3]!=null).map(([n,a])=>[n,a.find(x=>x!=null),a[3]]).sort((a,b)=>b[2]-a[2]);
+ $("#dbEu").innerHTML=rows.map(([n,a,b])=>`<span>${esc(n)}</span><div class="tr" data-t="${esc(n)}: ${f1(a)}% → ${f1(b)}% (2025)"><div class="ln" style="left:${LE(Math.min(a,b))}%;width:${Math.abs(LE(b)-LE(a))}%;background:var(--ink)"></div><div class="dt" style="left:${LE(a)}%;background:var(--old)"></div><div class="dt" style="left:${LE(b)}%;background:var(--ink)"></div></div><span class="v">${f1(b)}%</span>`).join("")||"<p class='note'>Sin datos por sector para este país.</p>";
+ for(const el of $$("#dbEu .tr")){el.onmousemove=e=>showTip(e,esc(el.dataset.t));el.onmouseleave=hideTip}};
+$("#pais").innerHTML=EU.tot.map(([c,v])=>`<button data-pa="${esc(c)}" aria-pressed="${c===pais}" title="${esc(PN[c]||c)}: ${f1(v)}%"><span>${esc(c==="EU27_2020"?"UE":c)}</span><span class="t" style="width:${v/45*100}%"></span><span>${f1(v)}%</span></button>`).join("");
+for(const b of $$("[data-pa]"))b.onclick=()=>{pais=b.dataset.pa;press("[data-pa]",b);showEu()};showEu();
 $("#tNeg tbody").innerHTML=Object.entries(D.neg_inv).sort((a,b)=>b[0]-a[0]).map(([y,r])=>`<tr><td>${y}</td><td class="n">${r.rho_nivel.toFixed(2).replace(".",",")}</td><td class="n">${r.p_nivel.toFixed(2).replace(".",",")}</td></tr>`).join("");
 
-/* 6. GitHub */
-$("#twin").innerHTML=D.gh.filter(x=>x[3]>=30).map(x=>`<span>${esc(x[0])}</span><div style="display:grid;gap:3px" title="${esc(x[0])}: ${f1(x[2])}% por librerías, ${f1(x[1])}% por títulos (${x[3]} repos con manifiesto)"><div class="t" style="width:${x[2]/40*100}%;background:var(--ink)"></div><div class="t" style="width:${x[1]/40*100}%;background:var(--acc)"></div></div><span class="v" style="text-align:right">${f1(x[2])}%</span>`).join("");
+/* 7. GitHub */
+$("#twin").innerHTML=D.gh.filter(x=>x[3]>=30).map(x=>`<span>${esc(x[0])}</span><div style="display:grid;gap:3px" title="${esc(x[0])}: ${f1(x[2])}% por librerías, ${f1(x[1])}% por títulos (${x[3]} repos con manifiesto)"><div class="t" style="width:${x[2]/40*100}%;background:var(--ink)"></div><div class="t" style="width:${x[1]/40*100}%;background:var(--acc)"></div></div><span style="text-align:right">${f1(x[2])}%</span>`).join("");
 const co=D.cohortes,ms=Object.keys(co.tasa).slice(1);
-line($("#chartCo"),[{pts:ms.map((m,i)=>[i,co.tasa[m]*100]),c:"var(--ink)"},{pts:ms.map((m,i)=>[i,co.fam["API de modelos de lenguaje"][m]*100]),c:"var(--acc)"}],
- {ymax:30,yt:[0,10,20,30],yf:t=>t+"%",xt:ms.map((m,i)=>i).filter(i=>i%2===0),xf:i=>ms[i].slice(2).replace("-","/"),
-  snap:v=>Math.max(0,Math.min(ms.length-1,Math.round(v))),
-  tip:i=>`<b>Cohorte ${ms[i]}</b> (${co.n[ms[i]]} repos)<br>Alguna librería de IA: ${f1(co.tasa[ms[i]]*100)}%<br>APIs de LLM: ${f1(co.fam["API de modelos de lenguaje"][ms[i]]*100)}%`});
-const ind=Object.keys(D.cruces).sort((a,b)=>(D.gh.find(x=>x[0]===b)?.[1]||0)-(D.gh.find(x=>x[0]===a)?.[1]||0));
-$("#hm").innerHTML=`<tr><th></th>${D.apps.map(a=>`<th>${esc(a)}</th>`).join("")}</tr>`+ind.map(i=>`<tr><td class="l">${esc(i)}</td>${D.apps.map(a=>{const[p,l]=D.cruces[i][a]||[0,0];const s=l>=1.5&&p>=15;return `<td class="c${s?" s":""}" style="background:color-mix(in srgb,var(--ink) ${Math.min(p,70)*1.2}%,transparent);color:${p>35?"var(--bg)":"var(--ink)"}" title="${esc(i)} × ${esc(a)}: ${p}% de sus repos con IA, lift ${String(l).replace(".",",")}">${p}</td>`}).join("")}</tr>`).join("");
+line($("#cCo"),()=>({series:[{pts:ms.map((m,i)=>[i,co.tasa[m]*100]),c:"var(--ink)"},{pts:ms.map((m,i)=>[i,co.fam["API de modelos de lenguaje"][m]*100]),c:"var(--acc)"}],
+ ymax:30,yt:[0,10,20,30],yf:t=>t+"%",xt:ms.map((m,i)=>i),xf:i=>ms[i].slice(2).replace("-","/"),snap:v=>Math.max(0,Math.min(ms.length-1,Math.round(v))),
+ tip:i=>`<b>Cohorte ${ms[i]}</b> (${co.n[ms[i]]} repos)<br>Alguna librería de IA: ${f1(co.tasa[ms[i]]*100)}%<br>APIs de LLM: ${f1(co.fam["API de modelos de lenguaje"][ms[i]]*100)}%`}));
+let hmM="t";const PRIOR=20;
+const hm=()=>{const C=D.cruces[hmM],cols=C.cols,base=C.base;const inds=Object.keys(C.v).sort((a,b)=>C.n[b]-C.n[a]);
+ $("#hm").innerHTML=`<tr><th></th>${cols.map(a=>`<th>${esc(a)}</th>`).join("")}</tr>`+inds.map(i=>{const n=C.n[i];return `<tr class="${n<15?"low":""}"><td class="l">${esc(i)} <small>n=${n}</small></td>${cols.map((a,j)=>{const k=C.v[i][j],raw=n?k/n:0,sh=(k+PRIOR*base[j])/(n+PRIOR),lift=sh/base[j],p=Math.round(sh*100),s=lift>=1.4&&n>=15;
+  return `<td class="c${s?" s":""}" style="background:color-mix(in srgb,var(--ink) ${Math.min(p,70)*1.2}%,transparent);color:${p>35?"var(--bg)":"var(--ink)"}" title="${esc(i)} × ${esc(a)}: ${p}% suavizado (crudo ${Math.round(raw*100)}%, ${k} de ${n} repos), lift ${lift.toFixed(1).replace(".",",")}">${p}</td>`}).join("")}</tr>`}).join("")};
+for(const b of $$("[data-m]"))b.onclick=()=>{hmM=b.dataset.m;press("[data-m]",b);hm()};hm();
 
-/* 7. implementaciones */
-const et=["todas","oportunidad","madura","temprana"];let sel="todas";
-const rc=()=>{$("#chips").innerHTML=et.map(e=>`<button aria-pressed="${e===sel}" data-e="${e}">${e[0].toUpperCase()+e.slice(1)}${e==="todas"?"":"s"}</button>`).join("");
- for(const b of document.querySelectorAll("#chips button"))b.onclick=()=>{sel=b.dataset.e;rc()};
- const ord={oportunidad:0,madura:1,temprana:2};
- $("#cards").innerHTML=D.impl.filter(i=>sel==="todas"||i.etapa===sel).sort((a,b)=>ord[a.etapa]-ord[b.etapa]).map(i=>`<article class="card"><span class="tag ${i.etapa}">${esc(i.etapa)}</span><span class="tag">${esc(i.industria)}</span><h3>${esc(i.implementacion)}</h3><p>${esc(i.evidencia)}</p><p style="margin-top:8px">${i.componentes.map(c=>`<span class="tag">${esc(c)}</span>`).join("")}</p></article>`).join("")};
-rc();
+/* 8. implementaciones */
+const ET=["todas","oportunidad","madura","temprana"];let et="todas";
+const inds=[...new Set(D.impl.map(i=>i.industria))].sort();$("#fInd").innerHTML+=inds.map(i=>`<option>${esc(i)}</option>`).join("");
+const cards=()=>{$("#chips").innerHTML=ET.map(e=>`<button aria-pressed="${e===et}" data-e="${e}">${e[0].toUpperCase()+e.slice(1)}${e==="todas"?"":"s"}</button>`).join("");
+ for(const b of $$("[data-e]"))b.onclick=()=>{et=b.dataset.e;cards()};const ind=$("#fInd").value,ord={oportunidad:0,madura:1,temprana:2};
+ const L=D.impl.filter(i=>(et==="todas"||i.etapa===et)&&(!ind||i.industria===ind)).sort((a,b)=>ord[a.etapa]-ord[b.etapa]);
+ $("#cards").innerHTML=L.map(i=>`<article class="card"><span class="tag ${i.etapa}">${esc(i.etapa)}</span><span class="tag">${esc(i.industria)}</span><h3>${esc(i.implementacion)}</h3><p>${esc(i.evidencia)}</p><p style="margin-top:8px">${i.componentes.map(c=>`<span class="tag">${esc(c)}</span>`).join("")}</p></article>`).join("")||"<p>No hay implementaciones con ese filtro.</p>"};
+$("#fInd").onchange=cards;cards();
 
-/* copiar */
-for(const b of document.querySelectorAll("[data-c]"))b.onclick=async()=>{try{await navigator.clipboard.writeText($("#"+b.dataset.c).textContent);b.textContent="Copiado"}catch(e){b.textContent="Seleccioná y copiá"}setTimeout(()=>b.textContent="Copiar",1800)};
+/* 9. evidencia */
+$("#evList").innerHTML=D.evidencia.map(([k,t,d])=>`<div class="${k}"><b>${esc(t)}</b><p>${d}</p></div>`).join("");
+
+/* 10. simulador: mismo método que eca.proyectar */
+const lg=p=>{p=Math.min(Math.max(p,1e-3),1-1e-3);return Math.log(p/(1-p))},il=x=>1/(1+Math.exp(-x));
+const slope=(y,k)=>{const s=y.slice(-k);if(s.length<2)return 0;const n=s.length,mx=(n-1)/2,my=s.reduce((a,b)=>a+b,0)/n;let a=0,b=0;s.forEach((v,i)=>{a+=(i-mx)*(v-my);b+=(i-mx)**2});return a/b};
+const pred=(y,h,m,k,pr)=>m==="persistencia"?y[y.length-1]:m==="tendencia"?y[y.length-1]+slope(y,k)*h:m==="amortiguada"?y[y.length-1]+.5*slope(y,k)*h:y[y.length-1]+(pr||0)*h;
+const quant=(a,q)=>{const s=[...a].sort((x,y)=>x-y),p=(s.length-1)*q,i=Math.floor(p);return s[i]+(s[Math.min(i+1,s.length-1)]-s[i])*(p-i)};
+function proyectar(vals,H,pr){const k=5,adv=[],v=vals.map(x=>x/100);
+ const y=v.map(lg),n=y.length,ms=["persistencia","tendencia","amortiguada"].concat(pr!=null?["sector"]:[]),err={};ms.forEach(m=>err[m]=[]);
+ for(let o=3;o<n;o++)for(let h=1;h<=Math.min(H,n-o);h++)for(const m of ms)err[m].push([pred(y.slice(0,o),h,m,k,pr)-y[o+h-1],h]);
+ const bt={};ms.forEach(m=>bt[m]=err[m].length?quant(err[m].map(e=>Math.abs(e[0])),.5):null);let m;
+ if(err.persistencia.length>=5&&n>=6)m=ms.reduce((a,b)=>bt[b]<bt[a]?b:a);else{m=pr!=null?"sector":"amortiguada";adv.push(`Serie corta (${n} puntos): se usa este método sin elegir por backtest.`)}
+ let q10=-.35,q90=.35;if(err[m].length>=8){const z=err[m].map(([e,h])=>-e/Math.sqrt(h));q10=quant(z,.1);q90=quant(z,.9)}else adv.push("Pocos errores de backtest: rango por defecto.");
+ const out=[];for(let h=1;h<=H;h++){const c=pred(y,h,m,k,pr);out.push([n-1+h,il(c)*100,il(c+q10*Math.sqrt(h))*100,il(c+q90*Math.sqrt(h))*100])}
+ return {m,bt,out,adv}}
+$("#si").innerHTML+=Object.keys(D.pendientes).map(k=>`<option>${esc(k)}</option>`).join("");
+let SIM={v:[],r:null};
+const drawSim=line($("#cSim"),()=>{const v=SIM.v,r=SIM.r;if(!r)return{series:[{pts:[[0,0],[1,0]],c:"var(--ink)"}],ymax:1,yt:[0],yf:t=>t,xt:[0],xf:t=>t,snap:()=>0,tip:()=>""};
+ const last=[v.length-1,v[v.length-1]],tot=v.length+r.out.length,mx=Math.max(...v,...r.out.map(o=>o[3]));
+ return {series:[{pts:v.map((x,i)=>[i,x]),c:"var(--ink)"},{pts:[last].concat(r.out.map(o=>[o[0],o[1]])),c:"var(--acc)",dash:1,end:1}],ymax:Math.min(100,mx*1.08),yt:ticks(Math.min(100,mx*1.05)),yf:t=>f1(t)+"%",
+  xt:Array.from({length:tot},(_,i)=>i),xf:i=>i<v.length?"t"+(i+1):"+"+(i-v.length+1),
+  band:[[last[0],last[1],last[1]]].concat(r.out.map(o=>[o[0],o[2],o[3]])),snap:x=>Math.max(0,Math.min(tot-1,Math.round(x))),
+  tip:i=>i<v.length?`Período ${i+1}: ${f1(v[i])}%`:(o=>`+${i-v.length+1}: ${f1(o[1])}% (rango ${f1(o[2])}–${f1(o[3])}%)`)(r.out[i-v.length])}});
+const NOMM={persistencia:"persistencia",tendencia:"curva S",amortiguada:"curva S amortiguada",sector:"pendiente del sector"};
+const sim=()=>{let v=$("#sv").value.split(/[\s;]+/).map(s=>parseFloat(s.replace(",","."))).filter(x=>!isNaN(x));
+ if(v.length<2){$("#sRes").textContent="Ingresá al menos 2 valores.";return}
+ if(Math.max(...v)<=1)v=v.map(x=>x*100);
+ const f=+$("#sf").value,ind=$("#si").value,pr=ind?D.pendientes[ind]/f:null,H=+$("#sh").value,r=proyectar(v,H,pr);SIM={v,r};drawSim();
+ const o=r.out[r.out.length-1];
+ $("#sRes").innerHTML=`<b>Método elegido: ${NOMM[r.m]}.</b> Dentro de ${H} períodos: <b>${f1(o[1])}%</b> (rango 80%: ${f1(o[2])}–${f1(o[3])}%).<br><span class="note">Error mediano de cada método al proyectar tu pasado (escala logit): ${Object.entries(r.bt).map(([k,b])=>`${NOMM[k]} ${b==null?"–":b.toFixed(2).replace(".",",")}`).join(" · ")}. ${r.adv.join(" ")}${r.m==="tendencia"?" La curva S no tiene techo explícito: a horizontes largos puede sobreestimar.":""}</span>`};
+$("#sGo").onclick=sim;sim();
+
+for(const b of $$("[data-c]"))b.onclick=async()=>{try{await navigator.clipboard.writeText($("#"+b.dataset.c).textContent);b.textContent="Copiado"}catch(e){b.textContent="Seleccioná y copiá"}setTimeout(()=>b.textContent="Copiar",1800)};
 }
 </script>
 </body>

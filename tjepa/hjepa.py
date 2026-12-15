@@ -87,14 +87,14 @@ class SeqPredictor(nn.Module):
 
 class HierarchicalGraphJEPA(nn.Module):
     def __init__(self, n_nodes, n_in, labels, dim=64, cdim=32, window=5,
-                 cwindow=8, horizons=(1, 3, 5), ema=0.99, lam=1.0):
+                 cwindow=8, horizons=(1, 3, 5), ema=0.99, lam=1.0, id_dim=0):
         super().__init__()
         self.labels = torch.tensor(labels, dtype=torch.long)
         self.K = int(labels.max()) + 1
         self.window, self.cwindow = window, cwindow
         self.horizons = list(horizons)
         self.lam, self.ema = lam, ema
-        self.ctx = GCNEncoder(n_nodes, n_in, out=dim)
+        self.ctx = GCNEncoder(n_nodes, n_in, id_dim=id_dim, out=dim)
         self.cctx = ClusterEncoder(self.K, dim, out=cdim)
         self.tgt, self.ctgt = copy.deepcopy(self.ctx), copy.deepcopy(self.cctx)
         for p in list(self.tgt.parameters()) + list(self.ctgt.parameters()):

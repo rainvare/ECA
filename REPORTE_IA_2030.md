@@ -114,3 +114,10 @@ empinada de la curva S.
 python -m tjepa.ai_projection        # backtests + proyección (≈10 min en CPU)
 python tjepa/plot_ia.py              # gráfico
 ```
+
+## Robustez de la medición
+
+Contar solo la IA usada como **herramienta** (tema principal = la disciplina, IA como tema
+secundario) da 2,4% en 2025 y 5,5% en 2030 (rango 3,5–12,3%). Contar la IA como **objeto** de
+estudio da 2,2% y 3,9% (2,5–9,4%). El orden de las disciplinas en 2030 coincide en ρ = 0,94 con
+la medida principal. Detalle en `outputs/robustez_resultados.json` y `outputs/robustez_definiciones.csv`.

@@ -11,6 +11,11 @@
 | **Pronóstico 2030** | [REPORTE_IA_2030.md](REPORTE_IA_2030.md): IA en la investigación por disciplina, con backtests |
 | **Implementaciones** | [IMPLEMENTACIONES_IA.md](IMPLEMENTACIONES_IA.md): catálogo por industria (maduras, oportunidades, tempranas) |
 | **GitHub** | [RESULTADOS_GITHUB.md](RESULTADOS_GITHUB.md) y [RESULTADOS_LIBRERIAS.md](RESULTADOS_LIBRERIAS.md): qué IA se construye en cada industria |
+| **Artículo** | [ARTICULO.md](ARTICULO.md): método, resultados, limitaciones y tres artículos posibles |
+| **Cuaderno** | [notebooks/ECA_reproducible.ipynb](notebooks/ECA_reproducible.ipynb): reproduce los resultados principales sin descargar nada |
+| **Rigor del H-JEPA** | `python -m tjepa.rigor`: 4 cortes temporales × 3 semillas, bootstrap pareado, Precision@K y ablaciones (`outputs/rigor_resultados.json`) |
+| **Robustez** | `python -m tjepa.robustez_medicion --analizar`: IA como herramienta y como objeto de estudio |
+| **Validación experta** | [validacion/](validacion/INSTRUCCIONES.md): kit a ciegas para que especialistas evalúen las convergencias pronosticadas. La clave de métodos está en `clave_metodos.csv`: no compartirla con quienes evalúan |
 | **Pruebas negativas** | [RESULTADOS_USO_EMPRESAS.md](RESULTADOS_USO_EMPRESAS.md): la investigación no anticipa la adopción empresarial |
 
 ```bash
@@ -100,6 +105,13 @@ de los saltos lejanos vienen de esas convergencias, así que hay señal que enco
 - **Co-ocurrencias anuales:** cuántos trabajos comparten los dos subcampos en cada año, sobre 367 millones de co-ocurrencias en total.
 - **Límite de la API:** OpenAlex devuelve como máximo 200 grupos por consulta, así que en los subcampos más conectados se pierden los pares más chicos desde su lado. Como la matriz se simetriza, el par suele recuperarse desde el otro subcampo.
 - **Qué cuenta como conexión:** el grafo real es muy denso (el 90% de los pares ya co-ocurrió alguna vez). Por eso dos subcampos se consideran **conectados** cuando, en los últimos 5 años, co-ocurren más de lo esperable por azar (lift ≥ 1, con al menos 20 trabajos). Un enlace nuevo es entonces una **convergencia emergente**.
+
+### Rigor: 4 cortes temporales (ver ARTICULO.md §4.2)
+
+Con cortes 2012, 2015, 2017 y 2019, H-JEPA + heurísticas supera a las heurísticas solas en los
+4 (+0,017 a +0,026 de AUC, IC95 por bootstrap por encima de cero). El H-JEPA solo no supera a un
+GBM con heurísticas en ningún corte. Ablaciones: los rasgos estructurales y el nivel de grupos
+aportan; el enmascarado de aristas no.
 
 ### Pastcasting real (cutoff 2017, 3 semillas, media ± desvío)
 

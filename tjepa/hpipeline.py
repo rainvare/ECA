@@ -19,22 +19,22 @@ from .pipeline import (candidates, link_existence, field_trend, heur_feats, heur
                        train_jepa)
 
 
-def prepare_all(W, smooth=3, min_count=1, link="count"):
+def prepare_all(W, smooth=3, min_count=1, link="count", proj_dim=32):
     E = link_existence(W, link, min_count)
     W = torch.tensor(W, dtype=torch.float32)
     T = W.shape[0]
     S = torch.stack([W[max(0, t - smooth + 1):t + 1].sum(0) for t in range(T)])
     cum = torch.cumsum(W, 0)
-    return dict(S=S, cum=cum, Ahat=normalize_adj(S), X=node_features(cum, S),
+    return dict(S=S, cum=cum, Ahat=normalize_adj(S), X=node_features(cum, S, proj_dim=proj_dim),
                 E=E)
 
 
-def train_hjepa(D, labels, cutoff, steps=3000, lr=2e-3, seed=0, log_every=500):
+def train_hjepa(D, labels, cutoff, steps=3000, lr=2e-3, seed=0, log_every=500, mask_rate=0.2, id_dim=0):
     torch.manual_seed(seed)
     rng = np.random.default_rng(seed)
     B, M = cluster_graphs(D["S"], labels)
     N = D["Ahat"].shape[-1]
-    m = HierarchicalGraphJEPA(N, D["X"].shape[-1], labels)
+    m = HierarchicalGraphJEPA(N, D["X"].shape[-1], labels, id_dim=id_dim)
     opt = torch.optim.AdamW([p for p in m.parameters() if p.requires_grad], lr=lr,
                             weight_decay=1e-4)
     L = max(m.window, m.cwindow)
@@ -42,7 +42,7 @@ def train_hjepa(D, labels, cutoff, steps=3000, lr=2e-3, seed=0, log_every=500):
     for step in range(steps):
         h_idx = int(rng.integers(len(m.horizons)))
         t = int(rng.integers(L - 1, cutoff - m.horizons[h_idx] + 1))
-        loss, parts = m.loss(D["Ahat"], D["X"], B, M, t, h_idx)
+        loss, parts = m.loss(D["Ahat"], D["X"], B, M, t, h_idx, mask_rate=mask_rate)
         opt.zero_grad()
         loss.backward()
         opt.step()
