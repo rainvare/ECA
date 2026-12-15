@@ -190,3 +190,7 @@ tjepa/
   multiseed.py  evaluación con varias semillas
 outputs/        resultados en JSON
 ```
+
+## Licencia
+
+El código se distribuye bajo la [licencia Apache 2.0](LICENSE). Los datos derivados conservan las licencias de sus fuentes: OpenAlex e Innovation Graph (CC0), AIDev (CC-BY-4.0, con atribución a Li, Zhang y Hassan) y Eurostat (reutilización con mención de la fuente).
